@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PULSO · Tablero</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a daily monitoring console for a legislator's office, dense and exact
+   IDEA a control-room board: today's topics plotted by how loud they are and how close to her agenda
+   PICTURE a 2x2 matrix (intensidad x cercanía) with each topic placed as a chip, the top-right cell lit
+   COLOUR deep green #00463c band, white panels, lime #c9ec8f for opportunity, coral #ff6f59 for alerts
+   TYPE Inter Tight 700 + Inter
+   LAYOUT laptop: header band with date and KPIs, matrix wide left + "para hoy" right, then topics table, then Ocaña/searches/coverage in three columns; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#eef3f0,#08130f);--panel:light-dark(#ffffff,#0f201b);--ink:light-dark(#10211d,#e8f1ec);--mute:light-dark(#566a63,#9fb3ab);--line:light-dark(#dbe5e0,#20372f);--deep:light-dark(#00463c,#062f29);--lime:#c9ec8f;--coral:#ff6f59;--mint:#7fd1b9}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 max(3vw,16px)}
+header{background:var(--deep);color:#f2faf4;padding:20px 0 22px}
+.hrow{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:40px;height:40px;flex:none}
+h1{font-size:clamp(26px,3.2vw,36px)}
+.sub{color:#bcd8cc;font-size:14px;margin-top:4px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#dff0e6;background:#ffffff14;padding:8px 14px;border-radius:999px}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 #c9ec8f88;animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px #c9ec8f00}100%{box-shadow:0 0 0 0 #c9ec8f00}}
+@media(prefers-reduced-motion:reduce){.live i{animation:none}}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.kpi{background:#ffffff12;border-radius:12px;padding:14px 16px}
+.kpi b{display:block;font-family:"Inter Tight";font-size:clamp(26px,3vw,34px);line-height:1;color:var(--lime)}
+.kpi span{font-size:13px;color:#cfe5d9}
+main{padding:20px 0 40px}
+.grid{display:grid;gap:16px}
+.g-top{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.g-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.panel h2{font-size:19px;margin-bottom:4px}
+.note{color:var(--mute);font-size:13px;margin:0 0 12px}
+.matrix{display:grid;grid-template-columns:28px minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr) 26px;gap:8px;min-height:360px}
+.ax{color:var(--mute);font-size:13px;display:flex;align-items:center;justify-content:center}
+.ax.y{writing-mode:vertical-rl;transform:rotate(180deg)}
+.cell{border-radius:10px;background:color-mix(in srgb,var(--line) 45%,transparent);padding:10px;display:flex;flex-direction:column;gap:6px}
+.cell h3{font-size:13px;font-family:Inter;font-weight:600;color:var(--mute)}
+.cell.hot{background:color-mix(in srgb,var(--lime) 38%,var(--panel));}
+.cell.hot h3{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:5px 9px;font-size:13px;line-height:1.3;cursor:pointer;text-align:left;color:var(--ink);font-family:inherit;min-height:32px}
+.chip:hover,.chip:focus-visible{border-color:var(--deep);outline:none;box-shadow:0 0 0 2px var(--mint)}
+.today{display:grid;gap:10px}
+.op{border-left:4px solid var(--lime);padding:8px 0 8px 12px}
+.op h3{font-size:16px;margin-bottom:4px}
+.op p{margin:0;color:var(--mute);font-size:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+.filters button,.filters input{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:0 14px;font:inherit;font-size:14px;cursor:pointer}
+.filters input{border-radius:10px;cursor:text;flex:1 1 200px;font-size:16px}
+.filters button[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.t b{display:block;font-size:15px}
+td.t span{color:var(--mute);font-size:13px}
+.tag{display:inline-block;font-size:12px;padding:3px 8px;border-radius:999px;white-space:nowrap;font-weight:600}
+.alta{background:color-mix(in srgb,var(--coral) 22%,transparent)}
+.media{background:color-mix(in srgb,#f2c94c 30%,transparent)}
+.baja{background:color-mix(in srgb,var(--line) 70%,transparent)}
+.c-alta{background:color-mix(in srgb,var(--lime) 55%,transparent)}
+tr.sel{background:color-mix(in srgb,var(--mint) 18%,transparent)}
+.src a{font-size:13px;white-space:nowrap}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.list li{padding-bottom:10px;border-bottom:1px solid var(--line)}
+.list li:last-child{border:0}
+.list small{color:var(--mute);display:block;font-size:13px}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 4.5em;gap:4px 10px;font-size:13px}
+.bar .tr{grid-column:1/-1;height:8px;border-radius:4px;background:var(--line)}
+.bar .tr i{display:block;height:100%;border-radius:4px;background:var(--deep)}
+.bar em{font-style:normal;text-align:right;color:var(--mute);white-space:nowrap}
+.cov h3{font-size:14px;margin:8px 0 6px;font-family:Inter}
+.cov ul{margin:0;padding-left:18px;font-size:14px}
+.cov .no li{color:var(--mute)}
+.err{background:color-mix(in srgb,var(--coral) 18%,var(--panel));border-radius:10px;padding:14px;margin-bottom:16px;display:none}
+footer{color:var(--mute);font-size:13px;padding:0 0 28px}
+@media(max-width:900px){.g-top,.g-3{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.matrix{min-height:0;grid-template-columns:22px minmax(0,1fr) minmax(0,1fr)}.cell{padding:8px}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0;display:flex;gap:10px}.stack td::before{content:attr(data-l);min-width:6.5em;color:var(--mute);font-size:13px}.stack td.t::before{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="hrow">
+      <div class="brand">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#ffffff18"/><circle cx="20" cy="20" r="12" fill="none" stroke="#c9ec8f" stroke-opacity=".5"/><path d="M4 21h8l3-7 5 14 4-10 2 3h10" fill="none" stroke="#c9ec8f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>
+          <h1>PULSO · Temas del día</h1>
+          <div class="sub">Equipo Graciela Ocaña · Medios, búsquedas y redes</div>
+        </div>
+      </div>
+      <span class="live"><i></i><span id="upd">Cargando…</span></span>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="err" id="err">No se pudieron cargar los datos del día. Probá recargar la página.</div>
+
+    <div class="grid g-top">
+      <section class="panel">
+        <h2>Mapa de temas</h2>
+        <p class="note">Cada tema según cuánto se habla y cuánto se acerca a la agenda de Ocaña. Tocá uno para verlo en la tabla.</p>
+        <div class="matrix" id="matrix"></div>
+      </section>
+      <section class="panel">
+        <h2>Para mover hoy</h2>
+        <p class="note">Temas con conversación y cercanía alta o media, con un ángulo sugerido.</p>
+        <div class="today" id="today"></div>
+      </section>
+    </div>
+
+    <section class="panel" style="margin-top:16px">
+      <h2>Todos los temas</h2>
+      <div class="filters" id="filters">
+        <input id="q" type="search" placeholder="Buscar tema o fuente" aria-label="Buscar tema o fuente">
+      </div>
+      <div class="scroll">
+        <table class="stack">
+          <thead><tr><th>Tema</th><th>Categoría</th><th>Intensidad</th><th>Cercanía</th><th>Fuentes</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="grid g-3" style="margin-top:16px">
+      <section class="panel">
+        <h2>Ocaña en medios y redes</h2>
+        <p class="note">Menciones y publicaciones de los últimos días.</p>
+        <ul class="list" id="ocana"></ul>
+      </section>
+      <section class="panel">
+        <h2>Búsquedas en alza</h2>
+        <p class="note">Google Argentina, tráfico aproximado del día.</p>
+        <div class="bars" id="bus"></div>
+      </section>
+      <section class="panel cov">
+        <h2>Cobertura de hoy</h2>
+        <h3>Incluye</h3><ul id="inc"></ul>
+        <h3>Todavía no incluye</h3><ul class="no" id="falta"></ul>
+      </section>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap">Intensidad y cercanía son valoraciones del relevamiento, no mediciones de opinión pública. Cada tema enlaza a su fuente.</div></footer>
+
+<script>
+{
+  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const url=u=>/^https?:\/\//.test(u||'')?esc(u):'#';
+  const fmt=n=>Number(n).toLocaleString('es-AR');
+  let D=null,cat='Todas',sel=null;
+  const $=id=>document.getElementById(id);
+
+  function renderRows(){
+    const q=$('q').value.trim().toLowerCase();
+    const list=D.temas.filter(t=>(cat==='Todas'||t.categoria===cat)&&(!q||(t.titulo+' '+t.resumen+' '+t.fuentes.map(f=>f.n).join(' ')).toLowerCase().includes(q)));
+    $('rows').innerHTML=list.length?list.map(t=>`<tr id="r-${esc(t.id)}" class="${t.id===sel?'sel':''}"><td class="t" data-l="Tema"><b>${esc(t.titulo)}</b><span>${esc(t.resumen)}</span></td><td data-l="Categoría">${esc(t.categoria)}</td><td data-l="Intensidad"><span class="tag ${esc(t.intensidad)}">${esc(t.intensidad)}</span></td><td data-l="Cercanía"><span class="tag ${t.cercania==='alta'?'c-alta':esc(t.cercania)}">${esc(t.cercania)}</span></td><td class="src" data-l="Fuentes">${t.fuentes.map(f=>`<a href="${url(f.u)}" target="_blank" rel="noopener">${esc(f.n)}</a>`).join('<br>')}</td></tr>`).join(''):'<tr><td colspan="5" class="note">No hay temas con ese filtro.</td></tr>';
+  }
+
+  function render(){
+    $('upd').textContent='Actualizado: '+D.actualizado;
+    const hot=D.temas.filter(t=>t.intensidad!=='baja'&&t.cercania==='alta').length;
+    const k=[[D.temas.length,'temas relevados hoy'],[hot,'oportunidades directas'],[D.ocana.length,'menciones de Ocaña'],[D.fuentesCount||new Set(D.temas.flatMap(t=>t.fuentes.map(f=>f.n))).size,'fuentes consultadas']];
+    $('kpis').innerHTML=k.map(x=>`<div class="kpi"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('');
+
+    const inQ=(i,c)=>D.temas.filter(t=>(i==='alta'?t.intensidad==='alta':t.intensidad!=='alta')&&(c==='alta'?t.cercania==='alta':t.cercania!=='alta'));
+    const cell=(i,c,label,hotc)=>`<div class="cell${hotc?' hot':''}"><h3>${label}</h3><div class="chips">${inQ(i,c).map(t=>`<button class="chip" data-id="${esc(t.id)}">${esc(t.titulo)}</button>`).join('')||'<span class="note">Sin temas</span>'}</div></div>`;
+    $('matrix').innerHTML=`<div class="ax y">Más conversación ↑</div>${cell('alta','otra','Se habla mucho, lejos de la agenda')}${cell('alta','alta','Se habla mucho y es agenda propia',true)}<div class="ax y">Menos ↓</div>${cell('baja','otra','Menor conversación, lejos de la agenda')}${cell('baja','alta','Agenda propia, para instalar')}<div></div><div class="ax">Lejos de la agenda</div><div class="ax">Cerca de la agenda →</div>`;
+
+    const ops=D.temas.filter(t=>t.cercania!=='baja'&&t.intensidad!=='baja').sort((a,b)=>(a.cercania==='alta'?0:1)-(b.cercania==='alta'?0:1)).slice(0,4);
+    $('today').innerHTML=ops.map(t=>`<div class="op"><h3>${esc(t.titulo)}</h3><p>${esc(t.angulo)}</p></div>`).join('');
+
+    const cats=['Todas',...new Set(D.temas.map(t=>t.categoria))];
+    $('filters').insertAdjacentHTML('afterbegin',cats.map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)}</button>`).join(''));
+    renderRows();
+
+    $('ocana').innerHTML=D.ocana.map(o=>`<li><a href="${url(o.u)}" target="_blank" rel="noopener">${esc(o.titulo)}</a><small>${esc(o.medio)} · ${esc(o.fecha)}</small></li>`).join('');
+    const max=Math.max(...D.busquedas.map(b=>b.v));
+    $('bus').innerHTML=D.busquedas.map(b=>`<div class="bar"><span>${esc(b.t)}</span><em>${fmt(b.v)}+</em><div class="tr"><i style="width:${Math.max(3,Math.sqrt(b.v/max)*100).toFixed(1)}%"></i></div></div>`).join('');
+    $('inc').innerHTML=D.cobertura.incluye.map(x=>`<li>${esc(x)}</li>`).join('');
+    $('falta').innerHTML=D.cobertura.falta.map(x=>`<li>${esc(x)}</li>`).join('');
+  }
+
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-c]');
+    if(b){cat=b.dataset.c;document.querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===cat));renderRows();return}
+    const c=e.target.closest('.chip');
+    if(c){sel=c.dataset.id;cat='Todas';$('q').value='';document.querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.c==='Todas'));renderRows();const r=$('r-'+sel);if(r)r.scrollIntoView({behavior:'smooth',block:'center'})}
+  });
+  $('q').addEventListener('input',renderRows);
+
+  fetch('data.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;render()}).catch(()=>{$('err').style.display='block';$('upd').textContent='Sin datos'});
+}
+</script>
+</body>
+</html>

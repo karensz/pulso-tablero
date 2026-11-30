@@ -1,0 +1,36 @@
+{
+  "fecha": "2026-11-30",
+  "actualizado": "Lunes 30 de noviembre de 2026, 13:00",
+  "temas": [
+    {"id":"jubilados","titulo":"Jubilados: otro bono de $70.000 sin aumento","categoria":"Economía","intensidad":"alta","cercania":"alta","resumen":"El bono para jubilados se repite sin actualización y la discusión por los haberes sigue abierta. Se cruza con el pedido de Ocaña para derogar las jubilaciones de privilegio.","angulo":"Contrastar el bono congelado con las jubilaciones de privilegio que siguen vigentes.","fuentes":[{"n":"El Destape","u":"https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-30-noviembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-202611307148"}]},
+    {"id":"adorni","titulo":"Funcionarias de Adorni usaron tarjetas del Estado en comercios gamer y del hogar","categoria":"Transparencia","intensidad":"media","cercania":"alta","resumen":"Denuncia sobre el uso de tarjetas corporativas del Estado para compras personales en el área del jefe de Gabinete.","angulo":"Tema propio de Ocaña: control del gasto y lucha contra la corrupción. Pedido de informes o propuesta de control.","fuentes":[{"n":"Noticias Argentinas","u":"https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-30-de-noviembre-de-2026_a6b0d3eb08632576061968e6d?output=amp"}]},
+    {"id":"extraordinarias","titulo":"Sesiones extraordinarias en el Congreso, del 1 al 31 de diciembre","categoria":"Política nacional","intensidad":"alta","cercania":"media","resumen":"El Gobierno formalizó la convocatoria. La ley de soberanía sobre Malvinas es la prioridad, tras el fallo adverso del Tribunal del Derecho del Mar por Sea Lion.","angulo":"Seguir qué proyectos entran al temario y cuáles tocan a la Ciudad.","fuentes":[{"n":"La Nación","u":"https://www.lanacion.com.ar/sociedad/convocan-a-sesiones-extraordinarias-para-diciembre-se-firma-la-mayor-inversion-privada-de-la-nid30112026/"},{"n":"El Despertador","u":"https://eldespertador.substack.com/p/el-despertador-30-de-noviembre-2026"}]},
+    {"id":"lng","titulo":"Argentina LNG: YPF, ENI y XRG firman la mayor inversión privada de la historia","categoria":"Economía","intensidad":"alta","cercania":"baja","resumen":"El proyecto para exportar gas de Vaca Muerta desde Río Negro prevé desembolsos por US$50.750 millones hasta 2050.","angulo":"Tema de agenda nacional; poca relación directa con la agenda porteña.","fuentes":[{"n":"La Nación","u":"https://www.lanacion.com.ar/sociedad/convocan-a-sesiones-extraordinarias-para-diciembre-se-firma-la-mayor-inversion-privada-de-la-nid30112026/"}]},
+    {"id":"recesion","titulo":"La inversión cayó 7,9% en octubre y la desocupación crece como preocupación","categoria":"Economía","intensidad":"media","cercania":"media","resumen":"Nuevos indicadores de actividad negativos y el desempleo aparece como principal preocupación.","angulo":"Puente con la gestión en barrios: empleo, comercio de cercanía, pymes porteñas.","fuentes":[{"n":"El Destape","u":"https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-30-noviembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-202611307148"}]},
+    {"id":"espana","titulo":"Milei celebra el triunfo del PP y Vox en España","categoria":"Política nacional","intensidad":"alta","cercania":"baja","resumen":"El Presidente festejó en redes la derrota de Pedro Sánchez. Tema muy comentado en X.","angulo":"Conversación de alto volumen sin vínculo con la agenda del despacho. Conviene no entrar.","fuentes":[{"n":"En Perspectiva","u":"https://enperspectiva.uy/en-perspectiva-programa/noticias-del-lunes-30-de-noviembre-de-2026/"},{"n":"La Nación","u":"https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-dijo-que-la-argentina-tuvo-un-mes-de-julio-muy-malo-nid30112026/"}]},
+    {"id":"eeuu","titulo":"El embajador de EE.UU. expresó apoyo \"total\" a la continuidad de Milei","categoria":"Política nacional","intensidad":"media","cercania":"baja","resumen":"Peter Lamelas habló de las presidenciales de 2027 antes del acto de firma de Argentina LNG.","angulo":"Ruido electoral 2027; seguir reacciones de la oposición.","fuentes":[{"n":"Hoy Día","u":"https://hoydia.com.ar/politica/nacional/el-embajador-de-estados-unidos-manifesto-su-apoyo-total-al-gobierno-de-milei/"}]},
+    {"id":"micaela","titulo":"Perpetua para Néstor Pavón por el femicidio de Micaela García","categoria":"Sociedad","intensidad":"media","cercania":"media","resumen":"Una de las búsquedas en alza del día en Google Argentina.","angulo":"Agenda de género y Ley Micaela; posible mensaje de acompañamiento.","fuentes":[{"n":"Google Trends AR","u":"https://trends.google.com/trending?geo=AR"}]},
+    {"id":"sub17","titulo":"Argentina Sub-17 vs. México en octavos del Mundial","categoria":"Deportes","intensidad":"alta","cercania":"baja","resumen":"La búsqueda con más tráfico del día en Google Argentina (más de 10.000).","angulo":"Conversación masiva y transversal; sirve para un saludo, no para agenda.","fuentes":[{"n":"Google Trends AR","u":"https://trends.google.com/trending?geo=AR"}]}
+  ],
+  "ocana": [
+    {"titulo":"Pidió a Milei derogar las jubilaciones de privilegio de políticos y jueces","fecha":"23/11","medio":"Examedia (entrevista en A24)","u":"https://examedia.com.ar/portada/post/88290982"},
+    {"titulo":"Avanza en la Legislatura el mapa de riesgo para adultos mayores, en la comisión que preside","fecha":"25/11","medio":"Parlamentario","u":"https://www.parlamentario.com/2026/11/25/__trashed/"},
+    {"titulo":"En X: más espacios públicos para personas mayores, con el ejemplo de Villa del Parque","fecha":"reciente","medio":"@gracielaocana","u":"https://twitter.com/gracielaocana"}
+  ],
+  "busquedas": [
+    {"t":"Argentina Sub-17 vs. México","v":10000},
+    {"t":"EPEC (cortes de luz en Córdoba)","v":1000},
+    {"t":"Micaela García","v":500},
+    {"t":"Frente frío","v":500},
+    {"t":"Pareja (caso Corrientes)","v":500},
+    {"t":"Marcelo González","v":200},
+    {"t":"Dólar blue","v":200},
+    {"t":"Xuxa","v":200},
+    {"t":"Criptomoneda","v":100},
+    {"t":"Recibo de sueldo","v":100}
+  ],
+  "cobertura": {
+    "incluye":["Medios nacionales (La Nación, El Destape, Noticias Argentinas, Ámbito, Parlamentario y otros)","Búsquedas en alza de Google Argentina","Cuenta pública de X de Graciela Ocaña","Agenda de la Legislatura porteña"],
+    "falta":["Tendencias de X por hora (requiere API o herramienta de escucha)","Instagram y Facebook del despacho (requiere acceso de Meta)","TikTok (requiere herramienta de escucha)"]
+  }
+}
