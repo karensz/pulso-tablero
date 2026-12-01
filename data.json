@@ -1,36 +1,337 @@
 {
-  "fecha": "2026-11-30",
-  "actualizado": "Lunes 30 de noviembre de 2026, 13:00",
-  "temas": [
-    {"id":"jubilados","titulo":"Jubilados: otro bono de $70.000 sin aumento","categoria":"Economía","intensidad":"alta","cercania":"alta","resumen":"El bono para jubilados se repite sin actualización y la discusión por los haberes sigue abierta. Se cruza con el pedido de Ocaña para derogar las jubilaciones de privilegio.","angulo":"Contrastar el bono congelado con las jubilaciones de privilegio que siguen vigentes.","fuentes":[{"n":"El Destape","u":"https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-30-noviembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-202611307148"}]},
-    {"id":"adorni","titulo":"Funcionarias de Adorni usaron tarjetas del Estado en comercios gamer y del hogar","categoria":"Transparencia","intensidad":"media","cercania":"alta","resumen":"Denuncia sobre el uso de tarjetas corporativas del Estado para compras personales en el área del jefe de Gabinete.","angulo":"Tema propio de Ocaña: control del gasto y lucha contra la corrupción. Pedido de informes o propuesta de control.","fuentes":[{"n":"Noticias Argentinas","u":"https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-30-de-noviembre-de-2026_a6b0d3eb08632576061968e6d?output=amp"}]},
-    {"id":"extraordinarias","titulo":"Sesiones extraordinarias en el Congreso, del 1 al 31 de diciembre","categoria":"Política nacional","intensidad":"alta","cercania":"media","resumen":"El Gobierno formalizó la convocatoria. La ley de soberanía sobre Malvinas es la prioridad, tras el fallo adverso del Tribunal del Derecho del Mar por Sea Lion.","angulo":"Seguir qué proyectos entran al temario y cuáles tocan a la Ciudad.","fuentes":[{"n":"La Nación","u":"https://www.lanacion.com.ar/sociedad/convocan-a-sesiones-extraordinarias-para-diciembre-se-firma-la-mayor-inversion-privada-de-la-nid30112026/"},{"n":"El Despertador","u":"https://eldespertador.substack.com/p/el-despertador-30-de-noviembre-2026"}]},
-    {"id":"lng","titulo":"Argentina LNG: YPF, ENI y XRG firman la mayor inversión privada de la historia","categoria":"Economía","intensidad":"alta","cercania":"baja","resumen":"El proyecto para exportar gas de Vaca Muerta desde Río Negro prevé desembolsos por US$50.750 millones hasta 2050.","angulo":"Tema de agenda nacional; poca relación directa con la agenda porteña.","fuentes":[{"n":"La Nación","u":"https://www.lanacion.com.ar/sociedad/convocan-a-sesiones-extraordinarias-para-diciembre-se-firma-la-mayor-inversion-privada-de-la-nid30112026/"}]},
-    {"id":"recesion","titulo":"La inversión cayó 7,9% en octubre y la desocupación crece como preocupación","categoria":"Economía","intensidad":"media","cercania":"media","resumen":"Nuevos indicadores de actividad negativos y el desempleo aparece como principal preocupación.","angulo":"Puente con la gestión en barrios: empleo, comercio de cercanía, pymes porteñas.","fuentes":[{"n":"El Destape","u":"https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-30-noviembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-202611307148"}]},
-    {"id":"espana","titulo":"Milei celebra el triunfo del PP y Vox en España","categoria":"Política nacional","intensidad":"alta","cercania":"baja","resumen":"El Presidente festejó en redes la derrota de Pedro Sánchez. Tema muy comentado en X.","angulo":"Conversación de alto volumen sin vínculo con la agenda del despacho. Conviene no entrar.","fuentes":[{"n":"En Perspectiva","u":"https://enperspectiva.uy/en-perspectiva-programa/noticias-del-lunes-30-de-noviembre-de-2026/"},{"n":"La Nación","u":"https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-dijo-que-la-argentina-tuvo-un-mes-de-julio-muy-malo-nid30112026/"}]},
-    {"id":"eeuu","titulo":"El embajador de EE.UU. expresó apoyo \"total\" a la continuidad de Milei","categoria":"Política nacional","intensidad":"media","cercania":"baja","resumen":"Peter Lamelas habló de las presidenciales de 2027 antes del acto de firma de Argentina LNG.","angulo":"Ruido electoral 2027; seguir reacciones de la oposición.","fuentes":[{"n":"Hoy Día","u":"https://hoydia.com.ar/politica/nacional/el-embajador-de-estados-unidos-manifesto-su-apoyo-total-al-gobierno-de-milei/"}]},
-    {"id":"micaela","titulo":"Perpetua para Néstor Pavón por el femicidio de Micaela García","categoria":"Sociedad","intensidad":"media","cercania":"media","resumen":"Una de las búsquedas en alza del día en Google Argentina.","angulo":"Agenda de género y Ley Micaela; posible mensaje de acompañamiento.","fuentes":[{"n":"Google Trends AR","u":"https://trends.google.com/trending?geo=AR"}]},
-    {"id":"sub17","titulo":"Argentina Sub-17 vs. México en octavos del Mundial","categoria":"Deportes","intensidad":"alta","cercania":"baja","resumen":"La búsqueda con más tráfico del día en Google Argentina (más de 10.000).","angulo":"Conversación masiva y transversal; sirve para un saludo, no para agenda.","fuentes":[{"n":"Google Trends AR","u":"https://trends.google.com/trending?geo=AR"}]}
-  ],
-  "ocana": [
-    {"titulo":"Pidió a Milei derogar las jubilaciones de privilegio de políticos y jueces","fecha":"23/11","medio":"Examedia (entrevista en A24)","u":"https://examedia.com.ar/portada/post/88290982"},
-    {"titulo":"Avanza en la Legislatura el mapa de riesgo para adultos mayores, en la comisión que preside","fecha":"25/11","medio":"Parlamentario","u":"https://www.parlamentario.com/2026/11/25/__trashed/"},
-    {"titulo":"En X: más espacios públicos para personas mayores, con el ejemplo de Villa del Parque","fecha":"reciente","medio":"@gracielaocana","u":"https://twitter.com/gracielaocana"}
-  ],
-  "busquedas": [
-    {"t":"Argentina Sub-17 vs. México","v":10000},
-    {"t":"EPEC (cortes de luz en Córdoba)","v":1000},
-    {"t":"Micaela García","v":500},
-    {"t":"Frente frío","v":500},
-    {"t":"Pareja (caso Corrientes)","v":500},
-    {"t":"Marcelo González","v":200},
-    {"t":"Dólar blue","v":200},
-    {"t":"Xuxa","v":200},
-    {"t":"Criptomoneda","v":100},
-    {"t":"Recibo de sueldo","v":100}
-  ],
-  "cobertura": {
-    "incluye":["Medios nacionales (La Nación, El Destape, Noticias Argentinas, Ámbito, Parlamentario y otros)","Búsquedas en alza de Google Argentina","Cuenta pública de X de Graciela Ocaña","Agenda de la Legislatura porteña"],
-    "falta":["Tendencias de X por hora (requiere API o herramienta de escucha)","Instagram y Facebook del despacho (requiere acceso de Meta)","TikTok (requiere herramienta de escucha)"]
+ "fecha": "2026-12-01",
+ "actualizado": "Martes 1 de diciembre de 2026, 12:39",
+ "temas": [
+  {
+   "id": "fal-jubilaciones",
+   "titulo": "Entra en vigencia el FAL, el fondo para despidos de la reforma laboral",
+   "categoria": "Economía",
+   "intensidad": "alta",
+   "cercania": "alta",
+   "resumen": "Tras varias postergaciones empezó a regir el Fondo de Asistencia Laboral. Desde la oposición señalan que se financia con aportes que hoy van al sistema previsional.",
+   "angulo": "Pedir precisiones sobre el impacto en el financiamiento de las jubilaciones y contrastarlo con el costo de los regímenes de privilegio.",
+   "fuentes": [
+    {
+     "n": "Página/12",
+     "u": "https://www.pagina12.com.ar/2026/11/30/milei-pone-en-marcha-el-fondo-para-despidos-y-reduce-los-recursos-que-financian-las-jubilaciones/"
+    },
+    {
+     "n": "El Destape",
+     "u": "https://www.eldestapeweb.com/politica/fondo-despidos-masivos-esta-vigente-mes-podra-aplicarse-fal-20261217052"
+    }
+   ]
+  },
+  {
+   "id": "jubilados-diciembre",
+   "titulo": "Jubilados: calendario de diciembre con aumento, bono y aguinaldo",
+   "categoria": "Economía",
+   "intensidad": "media",
+   "cercania": "alta",
+   "resumen": "ANSES difundió las fechas de cobro de diciembre, que combinan haber actualizado, bono y medio aguinaldo; también hubo cambios en el cronograma.",
+   "angulo": "Servicio para adultos mayores: difundir fechas y recordar el reclamo por actualizar el bono.",
+   "fuentes": [
+    {
+     "n": "A24",
+     "u": "https://www.a24.com/previsional/anses-publico-el-calendario-pagos-diciembre-2026-auh-jubilaciones-y-el-aguinaldo-n1621604"
+    },
+    {
+     "n": "El Cronista",
+     "u": "https://www.cronista.com/informacion-gral/anses-atraso-el-calendario-de-pagos-de-diciembre-2026-cuando-cobran-jubilados-pensionados-auh-y-suaf/"
+    }
+   ]
+  },
+  {
+   "id": "adorni-tarjetas",
+   "titulo": "Tarjetas del Estado usadas en comercios gamer y del hogar en el área de Adorni",
+   "categoria": "Transparencia",
+   "intensidad": "media",
+   "cercania": "alta",
+   "resumen": "Sigue circulando la denuncia sobre funcionarias de la Jefatura de Gabinete que habrían usado tarjetas corporativas del Estado para compras ajenas a la función.",
+   "angulo": "Agenda propia de control del gasto: proponer reglas de rendición pública de las tarjetas corporativas, también en la Ciudad.",
+   "fuentes": [
+    {
+     "n": "Noticias Argentinas",
+     "u": "https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-1-de-diciembre-de-2026_a6b0e9233030b36cd439e5e20"
+    }
+   ]
+  },
+  {
+   "id": "presupuesto-universidades",
+   "titulo": "Presupuesto 2027: Milei no descarta vetar los fondos universitarios",
+   "categoria": "Política nacional",
+   "intensidad": "alta",
+   "cercania": "media",
+   "resumen": "Con media sanción en Diputados, la oposición elevó las partidas para universidades y el Presidente dijo que podría vetar ese punto para sostener el equilibrio fiscal.",
+   "angulo": "Hablar de prioridades del gasto: dónde ajustar primero (privilegios, gastos políticos) antes que en educación y salud.",
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "u": "https://www.lanacion.com.ar/politica/milei-dijo-que-podria-vetar-el-financiamiento-universitario-en-el-presupuesto-2027-vamos-a-respetar-nid30112026/"
+    },
+    {
+     "n": "El Destape",
+     "u": "https://www.eldestapeweb.com/politica/presupuesto-2027-javier-milei-no-descarto-vetar-financiamiento-universidades-20261219853"
+    }
+   ]
+  },
+  {
+   "id": "extraordinarias-paso",
+   "titulo": "Extraordinarias: suspensión de las PASO y reforma electoral",
+   "categoria": "Política nacional",
+   "intensidad": "alta",
+   "cercania": "media",
+   "resumen": "Desde hoy rigen las sesiones extraordinarias con el Presupuesto, la reforma electoral que suspende las PASO y la ley de soberanía; el oficialismo negocia apoyos.",
+   "angulo": "Posicionarse sobre reglas electorales y transparencia del financiamiento de campañas, y su réplica en la Ciudad.",
+   "fuentes": [
+    {
+     "n": "Noticias Argentinas",
+     "u": "https://noticiasargentinas.com/politica/el-senado-sesionara--manana-con-la-suspension-de-las-paso-y-la-ley-de-ludopatia-como-ejes-centrales_a6b076749790b0872f31c5332"
+    },
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/politica/2026/12/01/apuro-por-las-paso-y-presupuesto-universitario-el-oficialismo-negocia-y-expone-la-falta-de-un-sistema-de-alianzas/"
+    }
+   ]
+  },
+  {
+   "id": "afa",
+   "titulo": "AFA: nuevas revelaciones sobre comisiones y contratos",
+   "categoria": "Transparencia",
+   "intensidad": "media",
+   "cercania": "media",
+   "resumen": "Entre lo más leído aparecen notas sobre una comisión que cobraría la esposa del tesorero Toviggino por partidos de la Selección y un contrato de indumentaria arbitral adjudicado a socios.",
+   "angulo": "Pedir transparencia en entidades que manejan fondos públicos y derechos de transmisión, sin prejuzgar.",
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-se-refirio-a-las-elecciones-2027-y-aseguro-que-voy-nid01122026/"
+    }
+   ]
+  },
+  {
+   "id": "armado-2027",
+   "titulo": "Armado 2027: Milei dice que buscará la reelección y Larreta abre la puerta a hablar con Cristina",
+   "categoria": "Política nacional",
+   "intensidad": "alta",
+   "cercania": "media",
+   "resumen": "El Presidente afirmó que será candidato y reelecto; el PRO discute su relación con LLA y Rodríguez Larreta dijo que no descarta reunirse con Cristina Kirchner.",
+   "angulo": "Marcar perfil propio en la Ciudad: alianzas con programa y control, no solo cargos.",
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-se-refirio-a-las-elecciones-2027-y-aseguro-que-voy-nid01122026/"
+    },
+    {
+     "n": "El Destape",
+     "u": "https://www.eldestapeweb.com/politica/macri-reunio-consejo-nacional-pro-definiciones-tension-pactar-lla-avance-bullrich-20261130225340"
+    },
+    {
+     "n": "Noticias Argentinas",
+     "u": "https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-1-de-diciembre-de-2026_a6b0e9233030b36cd439e5e20"
+    }
+   ]
+  },
+  {
+   "id": "lng",
+   "titulo": "Argentina LNG: firmado el acuerdo de YPF, ENI y XRG",
+   "categoria": "Economía",
+   "intensidad": "alta",
+   "cercania": "baja",
+   "resumen": "Se firmó la inversión para licuar y exportar gas de Vaca Muerta desde Río Negro, presentada como la mayor inversión privada del país.",
+   "angulo": "Bajo perfil; si se aborda, pedir transparencia en contratos e incentivos del RIGI.",
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "u": "https://www.lanacion.com.ar/economia/argentina-lng-manana-firma-la-mayor-inversion-privada-de-la-historia-argentina-nid29112026/"
+    },
+    {
+     "n": "Noticias Argentinas",
+     "u": "https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-1-de-diciembre-de-2026_a6b0e9233030b36cd439e5e20"
+    }
+   ]
+  },
+  {
+   "id": "dolar",
+   "titulo": "Advertencias de crisis cambiaria y salida de depósitos",
+   "categoria": "Economía",
+   "intensidad": "media",
+   "cercania": "baja",
+   "resumen": "Un analista de Wall Street pronosticó tensiones cambiarias y los bancos pidieron al BCRA dólares en billetes para abastecer cajeros; es búsqueda en alza.",
+   "angulo": "Seguir sin opinar; vincular solo si impacta en precios de medicamentos o haberes.",
+   "fuentes": [
+    {
+     "n": "iProfesional",
+     "u": "https://www.iprofesional.com/finanzas/470518-guru-de-wall-street-robin-brooks-asegura-que-habra-crisis-cambiaria-en-argentina-y-explico-por-que"
+    },
+    {
+     "n": "Noticias Argentinas",
+     "u": "https://noticiasargentinas.com/economia/salida-de-depositos--los-bancos-le-pidieron-us--200-millones-en-billetes-al-bcra-para-abastecer-cajas-y-cajeros_a6b0a1b9ca19c06437a52962f"
+    }
+   ]
+  },
+  {
+   "id": "malvinas",
+   "titulo": "Malvinas: fallo adverso en el Tribunal del Mar y vuelo no autorizado",
+   "categoria": "Internacional",
+   "intensidad": "media",
+   "cercania": "baja",
+   "resumen": "El tribunal rechazó frenar la exploración petrolera británica y el Gobierno denunció un vuelo sin autorización entre Punta Arenas y las islas; avanza la ley de soberanía.",
+   "angulo": "Tema de consenso amplio; respaldo institucional al reclamo de soberanía si se pregunta.",
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "u": "https://www.lanacion.com.ar/politica/el-tribunal-del-mar-rechazo-el-reclamo-argentino-para-frenar-la-explotacion-petrolera-en-malvinas-nid28112026/"
+    },
+    {
+     "n": "Noticias Argentinas",
+     "u": "https://noticiasargentinas.com/politica/el-gobierno-denuncio-una-operacion-aerea-no-autorizada-entre-punta-arenas-y-malvinas_a6b0de47d86325760619f340e"
+    }
+   ]
+  },
+  {
+   "id": "tunel-villa-luro",
+   "titulo": "La Ciudad habilitó el túnel de Irigoyen en Villa Luro",
+   "categoria": "Ciudad",
+   "intensidad": "baja",
+   "cercania": "media",
+   "resumen": "Se inauguró un paso bajo nivel en Villa Luro que elimina un cruce ferroviario, con homenajes a Vélez.",
+   "angulo": "Gestión barrial: relevar reclamos de vecinos sobre otros pasos a nivel pendientes y plazos de obra.",
+   "fuentes": [
+    {
+     "n": "Perfil",
+     "u": "https://www.perfil.com/ciudad-de-buenos-aires/abrio-el-tunel-fortin-de-villa-luro-de-la-calle-irigoyen-un-paso-bajo-nivel-clave-para-los-vecinos-del-barrio-az9Il4V4bHsb"
+    },
+    {
+     "n": "MDZ",
+     "u": "https://www.mdzol.com/sociedad/2026/12/1/con-la-presencia-de-carlos-bianchi-y-homenajes-a-velez-la-ciudad-inauguro-un-nuevo-tunel-en-villa-luro-1999102.html"
+    }
+   ]
+  },
+  {
+   "id": "maradona",
+   "titulo": "Video inédito de los intentos de reanimar a Maradona",
+   "categoria": "Sociedad",
+   "intensidad": "media",
+   "cercania": "baja",
+   "resumen": "Se difundió una grabación de los momentos en que intentaron reanimar a Diego Maradona, en el marco de la causa por su muerte.",
+   "angulo": "Evitar; si surge, hablar de controles en la internación domiciliaria y calidad de atención en salud.",
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "u": "https://www.lanacion.com.ar/seguridad/la-muerte-de-maradona-un-video-inedito-muestra-los-intentos-desesperados-para-reanimar-al-astro-nid01122026/"
+    }
+   ]
+  },
+  {
+   "id": "colapinto",
+   "titulo": "Colapinto cierra el año en el Gran Premio de Abu Dabi",
+   "categoria": "Deportes",
+   "intensidad": "alta",
+   "cercania": "baja",
+   "resumen": "Es la búsqueda más fuerte del día: el piloto argentino corre este fin de semana la última fecha de la temporada de Fórmula 1.",
+   "angulo": "Solo acompañamiento en redes, sin uso político.",
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/deportes/2026/12/01/franco-colapinto-saldra-a-pista-este-fin-de-semana-por-ultima-vez-en-el-ano-en-el-gran-premio-de-abu-dhabi-de-formula-1-todo-lo-que-hay-que-saber/"
+    }
+   ]
+  },
+  {
+   "id": "dutil",
+   "titulo": "Ana Paula Dutil responde por las fotos con Emanuel Ortega",
+   "categoria": "Espectáculos",
+   "intensidad": "media",
+   "cercania": "baja",
+   "resumen": "La empresaria publicó un descargo tras la difusión de fotos que la vinculan con el cantante; es tendencia en búsquedas.",
+   "angulo": "Sin ángulo para el despacho.",
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "u": "https://www.infobae.com/teleshow/2026/12/01/lo-juro-por-mis-cuatro-hijos-el-descargo-de-ana-paula-dutil-tras-las-fotos-que-la-vinculan-con-emanuel-ortega/"
+    }
+   ]
   }
+ ],
+ "ocana": [
+  {
+   "titulo": "Le pidió a Milei derogar la ley de jubilaciones de privilegio",
+   "fecha": "23/11",
+   "medio": "El Intransigente",
+   "u": "https://elintransigente.com/2026/11/23/graciela-ocana-le-pidio-javier-milei-derogar-ley-jubilaciones-privilegio/"
+  },
+  {
+   "titulo": "Pidió derogar el régimen de privilegio para la política y la Justicia",
+   "fecha": "23/11",
+   "medio": "Examedia (entrevista en A24)",
+   "u": "https://examedia.com.ar/portada/post/88290982"
+  },
+  {
+   "titulo": "Avanza en la Legislatura el mapa de riesgo para adultos mayores, en la comisión que preside",
+   "fecha": "25/11",
+   "medio": "Parlamentario",
+   "u": "https://www.parlamentario.com/2026/11/25/__trashed/"
+  },
+  {
+   "titulo": "Cuenta pública en X (no se pudieron leer sus publicaciones en esta actualización)",
+   "fecha": "—",
+   "medio": "@gracielaocana",
+   "u": "https://x.com/gracielaocana"
+  }
+ ],
+ "busquedas": [
+  {
+   "t": "gran premio de abu dabi",
+   "v": 1000
+  },
+  {
+   "t": "sorteo de viviendas ipv formosa 2026",
+   "v": 1000
+  },
+  {
+   "t": "diego maradona",
+   "v": 200
+  },
+  {
+   "t": "fal",
+   "v": 200
+  },
+  {
+   "t": "san luis",
+   "v": 200
+  },
+  {
+   "t": "aguas cordobesas",
+   "v": 200
+  },
+  {
+   "t": "crisis cambiaria",
+   "v": 100
+  },
+  {
+   "t": "ana paula dutil emanuel ortega",
+   "v": 100
+  },
+  {
+   "t": "estadio",
+   "v": 100
+  },
+  {
+   "t": "boletin oficial",
+   "v": 100
+  }
+ ],
+ "cobertura": {
+  "incluye": [
+   "Medios nacionales (La Nación, El Destape, Noticias Argentinas, Infobae, Página/12, Perfil, iProfesional, A24, El Cronista, El Intransigente, Parlamentario)",
+   "Búsquedas en alza de Google Argentina",
+   "Cuenta pública de X de Graciela Ocaña (sin lectura de publicaciones hoy)",
+   "Agenda de la Legislatura porteña"
+  ],
+  "falta": [
+   "Tendencias de X por hora (requiere API o herramienta de escucha)",
+   "Instagram y Facebook del despacho (requiere acceso de Meta)",
+   "TikTok (requiere herramienta de escucha)"
+  ]
+ }
 }
