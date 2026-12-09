@@ -1,21 +1,246 @@
 {
-  "fecha": "2026-12-08",
-  "actualizado": "Martes 8 de diciembre de 2026, 06:50",
+  "fecha": "2026-12-09",
+  "actualizado": "Miércoles 9 de diciembre de 2026, 06:51",
   "temas": [
-    {"id":"universidades-oferta-antes-del-10","titulo":"Fondos universitarios: el Gobierno arma una oferta formal antes de que el Senado retome el jueves 10","categoria":"Psicología y docencia","fecha":"07/12","intensidad":"alta","cercania":"alta","resumen":"Santilli se comprometió a presentar una propuesta escrita antes del 10, cuando la Comisión de Presupuesto del Senado vuelve a reunirse; en las negociaciones circulan cifras de entre $9 y $10 billones frente a los $11 billones de Diputados, y los rectores aceptarían un número menor si se respeta la ley de financiamiento como piso. Si hay cambios, el Senado votaría el 17 y Diputados el 22; sin acuerdo, crece la posibilidad de un veto parcial.","angulo":"Define el presupuesto de la UBA y de sus hospitales universitarios para 2027, y el clima del cierre de cuatrimestre.","fuentes":[{"n":"Diario Panorama","u":"https://www.diariopanorama.com/noticia/575422/gobierno-prepara-propuesta-para-universidades-objetivo-evitar-nuevo-veto-milei"},{"n":"Perfil","u":"https://www.perfil.com/politica/presupuesto-2027-las-universidades-aceptarian-discutir-un-numero-menor-a-11-billones-pero-con-la-ley-de-financiamiento-como-piso-aPCHw7U2JJeX"},{"n":"InfoPlatense","u":"https://www.infoplatense.com.ar/fondos-universitarios-presupuesto-2027-senado-negociacion-10-billones-bullrich-santilli/"}]},
-    {"id":"finales-diciembre-paro-docente","titulo":"Finales de diciembre: Capital Humano exige planes de contingencia y CONADU Histórica mantiene la no toma de exámenes","categoria":"Psicología y docencia","fecha":"03/12","intensidad":"media","cercania":"alta","resumen":"La Subsecretaría de Políticas Universitarias pidió a las universidades alternativas como mesas virtuales o reprogramadas y la conservación de la regularidad. CONADU Histórica impulsa suspender los finales en reclamo por la ley de financiamiento y una recomposición salarial.","angulo":"Impacta directamente en la organización de mesas y en la relación con estudiantes en el cierre del año académico.","fuentes":[{"n":"Todo Jujuy","u":"https://www.todojujuy.com/paro-docente-universitario-el-gobierno-pidio-garantizar-los-examenes-finales-diciembre-n299748"},{"n":"El Esquiú","u":"https://www.elesquiu.com/nacionales/2026/12/3/presupuesto-2027-y-universidades-la-negociacion-reservada-de-patricia-bullrich-con-rectores-y-la-orden-de-garantizar-examenes-605762.html"}]},
-    {"id":"salud-mental-reforma-pendiente-diputados","titulo":"La reforma de la Ley de Salud Mental queda para 2027: no figura en el temario de extraordinarias","categoria":"Psicología y docencia","fecha":"06/12","intensidad":"baja","cercania":"alta","resumen":"El proyecto que el Senado aprobó a fines de octubre, que habilita internaciones involuntarias sin autorización judicial previa y suma a psicólogos en esas decisiones, sigue pendiente en Diputados y no está entre los temas de diciembre.","angulo":"Confirma que el debate sobre la Ley 26.657 sigue abierto; útil para clases, supervisiones y posicionamientos profesionales.","fuentes":[{"n":"Chequeado","u":"https://chequeado.com/el-explicador/milei-convoco-a-sesiones-extraordinarias-2026-que-son-y-que-leyes-se-trataran-en-el-congreso/"},{"n":"Parlamentario","u":"https://www.parlamentario.com/2026/10/30/el-senado-dio-media-sancion-a-la-reforma-de-la-ley-de-salud-mental/"},{"n":"Letra P","u":"https://www.letrap.com.ar/congreso/ley-salud-mental-los-gobernadores-aceptaron-la-internacion-involuntaria-pero-exigen-presupuesto-n5427417"}]},
-    {"id":"pobreza-uca-milei-cgt","titulo":"Pobreza: Milei apunta contra el director del Observatorio de la UCA y la CGT sale a respaldarlo","categoria":"Política","fecha":"06/12","intensidad":"alta","cercania":"media","resumen":"El Observatorio de la Deuda Social ubicó la pobreza urbana en 43,4% y la indigencia en 9,8%; el Presidente descalificó a Agustín Salvia por un error en la ficha técnica, que el investigador reconoció sin que cambie los indicadores. La CGT difundió un comunicado en apoyo al estudio y cuestionó metodologías del INDEC.","angulo":"Debate sobre datos sociales que impacta en la demanda de atención en salud mental y en el discurso político de 2027.","fuentes":[{"n":"Diario Panorama","u":"https://www.diariopanorama.com/noticia/575349/cgt-respaldo-al-titular-uca-tras-criticas-javier-milei-informe-pobreza"},{"n":"Perfil","u":"https://www.perfil.com/economia/la-cgt-respaldo-a-la-uca-y-cuestiono-al-gobierno-por-sus-ataques-contra-agustin-salvia-atE1M0G8QybE"},{"n":"Letra P","u":"https://www.letrap.com.ar/letrae/economia-finanzas/con-mas-pobreza-no-hay-reeleccion-n5428772"}]},
-    {"id":"reforma-politica-paso-diputados","titulo":"Suspensión de las PASO: con dictamen en Diputados, el oficialismo apunta a sancionarla a mediados de diciembre","categoria":"Política","fecha":"02/12","intensidad":"media","cercania":"media","resumen":"Un plenario de comisiones firmó el dictamen de la reforma política con apoyo de LLA, PRO, UCR y Provincias Unidas, mientras el peronismo presentó uno de rechazo. El Gobierno espera reunir más de los 129 votos necesarios en sesiones previstas para el 15 y el 17.","angulo":"Define las reglas del calendario electoral de 2027 a nivel nacional.","fuentes":[{"n":"Letra P","u":"https://www.letrap.com.ar/congreso/reforma-politica-el-gobierno-avanzo-la-suspension-las-paso-y-busca-sancionarla-dos-semanas-n5428709"},{"n":"La Nación","u":"https://www.lanacion.com.ar/politica/el-congreso-sin-tregua-tres-leyes-encaminadas-y-una-agenda-de-milei-que-amenaza-con-desbordar-nid06122026/"}]},
-    {"id":"ciudad-presupuesto-2027-pro-lla","titulo":"Ciudad: Jorge Macri aprobó el Presupuesto 2027 con LLA, la UCR y el larretismo, y avanza la convergencia con los libertarios","categoria":"Política","fecha":"03/12","intensidad":"media","cercania":"media","resumen":"La Legislatura porteña aprobó el presupuesto por 38 a 22, con rebaja de ABL para la mayoría de las viviendas, baja de patentes y supresión de más de 20 áreas ministeriales. En paralelo, el PRO ratificó a Macri para 2027 y fija condiciones para una alianza con LLA.","angulo":"Marca prioridades de gasto en la Ciudad (salud y educación incluidas) y el mapa electoral porteño.","fuentes":[{"n":"Letra P","u":"https://www.letrap.com.ar/politica/legislatura-portena-el-oficialismo-acordo-recortes-y-la-baja-impuestos-lla-aprobar-el-presupuesto-n5428732"},{"n":"Perfil","u":"https://perfil.com/politica/aprobaron-el-presupuesto-2027-en-la-ciudad-con-acuerdo-del-pro-y-la-libertad-avanza-y-rechazo-del-peronismo-a8Oq03u7chH4"},{"n":"Noticias Argentinas","u":"https://noticiasargentinas.com/economia/wolff-respaldo-la-reeleccion-de-jorge-macri-y-marco-el-limite-del-pro-para-una-alianza-con-lla_a6b1570c35586ca2e46f8b825"}]},
-    {"id":"paridad-tierra-del-fuego-miercoles","titulo":"Paridad en Tierra del Fuego: sin dictamen, los bloques negocian hasta el miércoles 9","categoria":"Liderazgo de mujeres","fecha":"07/12","intensidad":"baja","cercania":"media","resumen":"La Comisión de Legislación General no logró las firmas para un dictamen de mayoría sobre paridad en la representación legislativa y pasó a cuarto intermedio. Tierra del Fuego sigue entre las pocas provincias sin ley de paridad.","angulo":"Caso actual sobre el acceso de mujeres a espacios de decisión política, útil para seguir la agenda de equidad.","fuentes":[{"n":"Radio Fueguina","u":"https://www.radiofueguina.com/2026/12/sin-dictamen-la-ley-de-paridad-pasa-al-miercoles/"},{"n":"La Licuadora","u":"https://www.lalicuadoratdf.com.ar/2026/12/no-se-me-antoja-votar-esto-myriam-martinez-se-nego-a-votar-el-dictamen-de-paridad-acotada-en-la-comision/"},{"n":"19640 Noticias","u":"https://19640noticias.com/contenido/105495/raul-von-der-thusen-paridad-genero-especulaciones-electorales-tierra-del-fuego"}]},
-    {"id":"casa-del-encuentro-informe-noviembre","titulo":"La Casa del Encuentro contó 268 víctimas fatales de violencia de género entre enero y noviembre","categoria":"Liderazgo de mujeres","fecha":"02/12","intensidad":"media","cercania":"media","resumen":"El observatorio registró 231 femicidios, 10 transfemicidios y 27 femicidios vinculados, además de 539 tentativas; más de la mitad de los agresores eran parejas o exparejas y la mayoría de los hechos ocurrió en la vivienda de la víctima.","angulo":"Datos actualizados para la clínica, la docencia y el debate sobre políticas de género.","fuentes":[{"n":"Perfil","u":"https://perfil.com/sociedad/violencia-de-genero-en-la-era-milei-268-victimas-fatales-desfinanciamiento-y-leyes-que-no-se-cumplen-aNMFp1U7HD6Y"}]},
-    {"id":"medicamentos-alto-costo-nuevo-reglamento","titulo":"Salud cambió el reglamento para entregar medicamentos a personas sin cobertura","categoria":"Salud","fecha":"04/12","intensidad":"media","cercania":"media","resumen":"La Resolución 1758/2026 reemplaza el régimen de asistencia farmacológica de la DINADIC para personas vulnerables sin obra social ni prepaga. Los tratamientos ya otorgados siguen vigentes, pero las renovaciones y ampliaciones deberán ajustarse a los nuevos formularios.","angulo":"Afecta a pacientes sin cobertura, incluidos los que usan psicofármacos, y a los equipos que gestionan esos trámites.","fuentes":[{"n":"El Esquiú","u":"https://www.elesquiu.com/nacionales/2026/12/4/salud-modifico-el-regimen-para-acceder-a-medicamentos-de-alto-costo-cuales-son-los-requisitos-y-los-plazos-605827.html"},{"n":"Ámbito","u":"https://www.ambito.com/informacion-general/cambian-las-reglas-que-el-estado-entregue-medicamentos-alto-costo-pacientes-cobertura-n6352441"}]},
-    {"id":"adios-troquel-enero-2027","titulo":"Desde el 1 de enero las farmacias dejan de recortar el troquel y registran la dispensa en forma digital","categoria":"Salud","fecha":"02/12","intensidad":"media","cercania":"baja","resumen":"Por la Resolución 638/2026, la entrega de medicamentos ambulatorios quedará registrada electrónicamente, con validación de cobertura en línea y token de identidad para quien retira. Es el paso siguiente a la receta electrónica.","angulo":"Cambio práctico para pacientes y profesionales que indican o acompañan tratamientos.","fuentes":[{"n":"Todo Jujuy","u":"https://www.todojujuy.com/las-farmacias-se-despiden-del-troquel-despues-decadas-n299652"},{"n":"Perfil","u":"https://perfil.com/economia/adios-a-los-troqueles-como-cambia-el-sistema-de-entrega-de-medicamentos-desde-enero-aB0Rl5B7gqhA"},{"n":"Canal 26","u":"https://www.canal26.com/general/2026/12/02/cambia-la-forma-de-retirar-medicamentos-como-sera-el-sistema-que-reemplazara-el-troquel-a-partir-de-enero-2027/"}]},
-    {"id":"calor-recomendaciones-clinicas","titulo":"Primeros calores: médicos del Hospital de Clínicas repasan cómo prevenir el golpe de calor","categoria":"Salud","fecha":"07/12","intensidad":"media","cercania":"baja","resumen":"Profesionales del hospital de la UBA recomiendan hidratarse con regularidad, evitar el sol entre las 10 y las 17 y cuidar especialmente a bebés, mayores de 65 y personas con enfermedades crónicas, y explican qué hacer ante signos de alarma.","angulo":"Mensaje sanitario de temporada con voz del hospital universitario de la UBA.","fuentes":[{"n":"El Esquiú (Noticias Argentinas)","u":"https://www.elesquiu.com/sociedad/2026/12/7/altas-temperaturas-advierten-sobre-el-riesgo-de-agotamiento-y-golpe-de-calor-606188.html"}]}
+    {
+      "id": "universidades-contrapropuesta-senado-10",
+      "titulo": "Fondos universitarios: la contrapropuesta de Santilli no llega y el Senado retoma el dictamen el jueves 10",
+      "categoria": "Psicología y docencia",
+      "fecha": "07/12",
+      "intensidad": "alta",
+      "cercania": "alta",
+      "resumen": "Hasta el lunes a la noche la Casa Rosada no había respondido la propuesta que Bullrich y los rectores presentaron la semana pasada; trascendió que la oferta oficial rondaría los $10 billones frente a los $11 billones aprobados en Diputados. La Comisión de Presupuesto del Senado vuelve a reunirse el jueves 10; el recinto votaría el 17 y, si hay cambios, Diputados el 22.",
+      "angulo": "Define con cuánto cuentan la UBA y sus hospitales universitarios en 2027 y si el conflicto se extiende al próximo ciclo lectivo.",
+      "fuentes": [
+        {
+          "n": "Letra P",
+          "u": "https://www.letrap.com.ar/congreso/universidades-diego-santilli-demora-la-contrapropuesta-y-los-rectores-piden-definiciones-n5428821/amp"
+        },
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/politica/2026/12/07/el-gobierno-prepara-la-propuesta-formal-para-las-universidades-con-el-objetivo-de-evitar-un-veto-presidencial-y-que-el-conflicto-escale/"
+        },
+        {
+          "n": "El Día",
+          "u": "https://eldia.com/politica-y-economia/conflicto-universitario-el-gobierno-prepara-una-oferta-antes-del-debate-mientras-siguen-las-protestas-politica-y-economia_1796676367"
+        }
+      ]
+    },
+    {
+      "id": "conadu-historica-sin-finales",
+      "titulo": "Conadu Histórica suspende los finales de diciembre y los no docentes marchan al Congreso el 17",
+      "categoria": "Psicología y docencia",
+      "fecha": "07/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "La federación resolvió no tomar exámenes finales en la mesa de diciembre, según el mandato de cada asociación de base, por la falta de aumento en noviembre: calcula una inflación de 353,9% contra subas salariales de 246,7% desde diciembre de 2023 y reclama una recomposición del 31%. Los no docentes harán paro con marcha al Congreso el jueves 17, el día previsto para la votación en el Senado.",
+      "angulo": "Impacta en el calendario de mesas y en la organización de cátedras a fin de año; útil para anticipar consultas de estudiantes.",
+      "fuentes": [
+        {
+          "n": "Uno Santa Fe",
+          "u": "https://www.unosantafe.com.ar/santa-fe/conflicto-universitario-no-habra-examenes-finales-diciembre-el-atraso-salarial-y-la-disputa-presupuestaria-n10296225.html"
+        },
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/politica/2026/12/03/el-gobierno-pidio-a-las-universidades-garantizar-examenes-finales-durante-el-paro-docente/"
+        }
+      ]
+    },
+    {
+      "id": "violencia-digital-adolescentes",
+      "titulo": "Violencia sexual digital: la historia de una joven cuya foto íntima circuló a los 14 años abre la conversación en escuelas",
+      "categoria": "Psicología y docencia",
+      "fecha": "09/12",
+      "intensidad": "baja",
+      "cercania": "media",
+      "resumen": "La Nación reconstruye el caso de una adolescente cuya imagen íntima se difundió en su ciudad y cómo, años después, dejó atrás la culpa y empezó a contar su experiencia en distintas provincias. Su relato llegó a colegios y abrió charlas entre cientos de adolescentes sobre la violencia digital.",
+      "angulo": "Material para clínica con adolescentes y para trabajar en docencia la culpa, la revictimización y la prevención en ámbitos educativos.",
+      "fuentes": [
+        {
+          "n": "La Nación",
+          "u": "https://www.lanacion.com.ar/comunidad/tengo-tu-foto-a-los-14-anos-una-imagen-intima-suya-se-difundio-por-toda-su-ciudad-y-anos-despues-su-nid09122026/"
+        }
+      ]
+    },
+    {
+      "id": "paso-calendario-gobernadores",
+      "titulo": "Suspensión de las PASO: el oficialismo apunta a sesionar el 16 en Diputados y depende de los gobernadores",
+      "categoria": "Política",
+      "fecha": "08/12",
+      "intensidad": "alta",
+      "cercania": "media",
+      "resumen": "La Libertad Avanza tiene 14 días hábiles de extraordinarias y la reforma electoral es su prioridad en Diputados: le faltan unos 13 votos para el quórum y busca sumar a bloques de Córdoba, Santa Fe, Salta, Misiones, Catamarca y Tucumán. La Cámara Electoral fijó el 31 de diciembre como límite para definir la suspensión; el 22 queda como fecha alternativa.",
+      "angulo": "Define el calendario electoral de 2027, también para la Ciudad, y el clima político de las próximas semanas.",
+      "fuentes": [
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/politica/2026/12/08/el-calendario-aprieta-a-la-libertad-avanza-y-el-futuro-de-las-paso-queda-en-manos-de-gobernadores-con-agenda-propia/"
+        },
+        {
+          "n": "Letra P",
+          "u": "https://www.letrap.com.ar/congreso/reforma-politica-el-gobierno-avanzo-la-suspension-las-paso-y-busca-sancionarla-dos-semanas-n5428709"
+        }
+      ]
+    },
+    {
+      "id": "milei-congreso-lla-pilar",
+      "titulo": "Milei cierra el jueves el congreso de LLA bonaerense en Pilar con todo el Gabinete",
+      "categoria": "Política",
+      "fecha": "09/12",
+      "intensidad": "media",
+      "cercania": "baja",
+      "resumen": "El encuentro que organiza Sebastián Pareja en Pilar coincide con los tres años de gestión y funciona como largada anticipada de la campaña 2027 en la Provincia. Expone la interna entre el sector de Karina Milei y el de Santiago Caputo, y deja incómodo a Santilli, que impulsa eliminar las PASO mientras suena como candidato a gobernador.",
+      "angulo": "Ayuda a leer el reordenamiento oficialista de cara a 2027 y quién conduce el armado en el conurbano.",
+      "fuentes": [
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/politica/2026/12/09/milei-planea-llevar-a-todo-el-gabinete-al-acto-de-pareja-en-pilar-pero-no-convocara-a-la-militancia-violeta/"
+        }
+      ]
+    },
+    {
+      "id": "milei-kicillof-salario-minimo",
+      "titulo": "Milei cruzó a Kicillof por la idea bonaerense de subir el salario mínimo por decreto",
+      "categoria": "Política",
+      "fecha": "08/12",
+      "intensidad": "media",
+      "cercania": "baja",
+      "resumen": "El ministro bonaerense Carlos Bianco propuso llevar el salario mínimo de $366.000 a $500.000 por decreto; el Presidente respondió que los salarios deben seguir a la productividad y que ese esquema lleva a emisión e inflación. La semana pasada Kicillof, en Santa Fe, pidió unidad al peronismo y se ofreció para 2027.",
+      "angulo": "Termómetro de la polarización Nación-Provincia que va a marcar la agenda del año electoral.",
+      "fuentes": [
+        {
+          "n": "Contexto Tucumán",
+          "u": "https://www.contextotucuman.com/nota/430656/javier-milei-cuestiono-al-gobierno-de-axel-kicillof-por-la-propuesta-de-aumentar-los-salarios-por-decreto-con-ese-modelo-nos-estrellamos.html"
+        },
+        {
+          "n": "BAE Negocios",
+          "u": "https://www.baenegocios.com/politica/kicillof-en-santa-fe-pedido-de-unidad/"
+        }
+      ]
+    },
+    {
+      "id": "paridad-tdf-dia-clave",
+      "titulo": "Paridad en Tierra del Fuego: hoy vence el plazo para destrabar el dictamen",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "07/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "La comisión de Legislación General no reunió firmas para un dictamen de mayoría y los bloques tienen hasta este miércoles 9, cuando se reúne Labor Parlamentaria, para acercar posiciones. La discusión enfrenta un proyecto de paridad limitada a las listas legislativas con quienes piden paridad integral; Tierra del Fuego y Tucumán son las únicas provincias sin ley y rige un cupo del 30% de 1998.",
+      "angulo": "Caso testigo sobre cómo se negocia la paridad y qué alcance tiene (solo listas o también ejecutivos y otros cargos).",
+      "fuentes": [
+        {
+          "n": "Radio Fueguina",
+          "u": "https://www.radiofueguina.com/2026/12/sin-dictamen-la-ley-de-paridad-pasa-al-miercoles/"
+        },
+        {
+          "n": "La Licuadora",
+          "u": "https://www.lalicuadoratdf.com.ar/2026/12/no-se-me-antoja-votar-esto-myriam-martinez-se-nego-a-votar-el-dictamen-de-paridad-acotada-en-la-comision/"
+        }
+      ]
+    },
+    {
+      "id": "santa-fe-emergencia-violencia-genero",
+      "titulo": "Santa Fe: organizaciones feministas marchan hoy para pedir la emergencia en violencia de género",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "09/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "Asambleas de Rosario y de la capital santafesina convocan este miércoles frente a la Gobernación y la Legislatura para que la emergencia por dos años entre en extraordinarias, con más recursos territoriales, asistencia económica y patrocinio gratuito. Rechazan además el proyecto oficial sobre femicidios por considerarlo punitivo; según las organizaciones, en la provincia van 50 femicidios y transfemicidios en 2026.",
+      "angulo": "Muestra el debate entre respuestas punitivas y políticas de prevención y asistencia, con eje en recursos y abordaje integral.",
+      "fuentes": [
+        {
+          "n": "El Ciudadano",
+          "u": "https://elciudadanoweb.com/convocan-a-movilizar-en-rosario-y-santa-fe-por-la-emergencia-en-violencia-de-genero/"
+        }
+      ]
+    },
+    {
+      "id": "natacion-gorros-mensajes-mujeres",
+      "titulo": "Natación en Salta: suspenden a entrenadores por gorros con mensajes contra las mujeres",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "09/12",
+      "intensidad": "baja",
+      "cercania": "baja",
+      "resumen": "En la Copa Salta de Natación, un equipo de Gimnasia y Tiro compitió con gorros con frases contra las mujeres; hubo una denuncia por violencia simbólica y discriminación. La federación suspendió de forma preventiva al entrenador y a un colaborador y giró el caso al Tribunal de Penas.",
+      "angulo": "Ejemplo concreto de violencia simbólica en espacios formativos y del rol de las instituciones para sancionarla.",
+      "fuentes": [
+        {
+          "n": "Página/12",
+          "u": "https://www.pagina12.com.ar/2026/12/09/gorros-con-mensajes-contra-las-mujeres-la-federacion-suspendio-a-integrantes-del-cuerpo-tecnico/"
+        }
+      ]
+    },
+    {
+      "id": "sarampion-caso-importado-neuquen",
+      "titulo": "Sarampión: segundo caso importado del año en Neuquén y 157 personas en seguimiento",
+      "categoria": "Salud",
+      "fecha": "03/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "Un hombre de 51 años sin vacunar volvió de Cancún vía Ezeiza, pasó unas 28 horas en Buenos Aires y se confirmó sarampión; se sigue a pasajeros y contactos. En las Américas los casos de 2026 multiplican por 4,7 los del mismo período de 2025, y Salud recomienda revisar el carnet antes de viajar en vacaciones.",
+      "angulo": "Insumo para recomendar a estudiantes y pacientes que chequeen vacunas antes de los viajes de verano.",
+      "fuentes": [
+        {
+          "n": "Ministerio de Salud",
+          "u": "https://www.argentina.gob.ar/noticias/actualizacion-del-boletin-epidemiologico-nacional-de-la-semana-ndeg-46"
+        },
+        {
+          "n": "Pronto",
+          "u": "https://www.pronto.com.ar/salud/2026/12/3/confirman-el-segundo-caso-de-sarampion-importado-en-argentina-y-siguen-monitoreadas-157-personas-267071.html"
+        },
+        {
+          "n": "ConsultorSalud",
+          "u": "https://consultorsalud.com/sarampion-en-argentina-nuevo-caso-importado/"
+        }
+      ]
+    },
+    {
+      "id": "pami-medicamentos-diciembre",
+      "titulo": "PAMI: qué medicamentos tienen cobertura total y quiénes acceden al subsidio por razones sociales",
+      "categoria": "Salud",
+      "fecha": "08/12",
+      "intensidad": "media",
+      "cercania": "baja",
+      "resumen": "El programa cubre al 100% tratamientos como diabetes, oncología, VIH, hepatitis y trasplantes, y ofrece descuentos de 40% a 80% según el tipo de medicamento. El subsidio social exige ingresos por debajo de 1,5 haberes mínimos (tres si hay certificado de discapacidad) y otras condiciones patrimoniales.",
+      "angulo": "Información práctica para orientar a pacientes mayores o familiares con tratamientos crónicos.",
+      "fuentes": [
+        {
+          "n": "Ámbito",
+          "u": "https://ambito.com/informacion-general/programa-medicamentos-pami-cuales-son-gratis-y-cuales-tienen-80-descuento-n6352157"
+        }
+      ]
+    },
+    {
+      "id": "boletin-dengue-respiratorios",
+      "titulo": "Boletín epidemiológico: dengue en niveles bajos y virus respiratorios en descenso al arrancar el verano",
+      "categoria": "Salud",
+      "fecha": "01/12",
+      "intensidad": "baja",
+      "cercania": "baja",
+      "resumen": "El último boletín nacional registra 13 casos de dengue en la temporada, todos con antecedente de viaje, y un solo caso de chikungunya. Los virus respiratorios circulan poco: la gripe baja, el VSR sigue siendo el más frecuente en internados y el SARS-CoV-2 sube levemente sin superar el nivel del año pasado.",
+      "angulo": "Foto de base del sistema sanitario antes de la temporada de mosquitos y viajes.",
+      "fuentes": [
+        {
+          "n": "Ministerio de Salud",
+          "u": "https://www.argentina.gob.ar/noticias/actualizacion-del-boletin-epidemiologico-nacional-de-la-semana-ndeg-46"
+        }
+      ]
+    }
   ],
   "menciones": [],
   "sinMenciones": "No encontré menciones nuevas de Karen Borensztein en medios ni redes públicas en los últimos días.",
   "busquedas": [],
-  "cobertura": {"incluye":["Medios nacionales (La Nación, Perfil, Ámbito, Chequeado, Letra P, Noticias Argentinas, Parlamentario, Canal 26) y regionales (Diario Panorama, InfoPlatense, El Esquiú, Todo Jujuy, Radio Fueguina, La Licuadora, 19640 Noticias)","Fuentes oficiales y universitarias (Ministerio de Salud, Subsecretaría de Políticas Universitarias, Hospital de Clínicas UBA, Observatorio de la Deuda Social UCA)","Menciones públicas de tu nombre"],"falta":["Búsquedas en alza de Google Argentina (hoy no se pudo acceder)","Tendencias de X por hora","Tus redes propias (Instagram, LinkedIn, X)","TikTok"]}
+  "cobertura": {
+    "incluye": [
+      "Medios nacionales (Infobae, La Nación, Página/12, Ámbito, Letra P, BAE Negocios, El Día) y regionales (Uno Santa Fe, El Ciudadano, Contexto Tucumán, Radio Fueguina, La Licuadora, Pronto, ConsultorSalud)",
+      "Fuentes oficiales y universitarias (Ministerio de Salud, Boletín Epidemiológico Nacional, Congreso)",
+      "Menciones públicas de tu nombre"
+    ],
+    "falta": [
+      "Búsquedas en alza de Google Argentina (hoy solo devolvió una copia vieja, de octubre)",
+      "Tendencias de X por hora",
+      "Tus redes propias (Instagram, LinkedIn, X)",
+      "TikTok"
+    ]
+  }
 }
