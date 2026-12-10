@@ -1,243 +1,195 @@
 {
-  "fecha": "2026-12-09",
-  "actualizado": "Miércoles 9 de diciembre de 2026, 06:51",
+  "fecha": "2026-12-10",
+  "actualizado": "Jueves 10 de diciembre de 2026, 06:50",
   "temas": [
     {
-      "id": "universidades-contrapropuesta-senado-10",
-      "titulo": "Fondos universitarios: la contrapropuesta de Santilli no llega y el Senado retoma el dictamen el jueves 10",
+      "id": "cin-rechaza-9-3-billones-dictamen-hoy",
+      "titulo": "Universidades: el CIN rechazó los $9,3 billones y el Senado intenta dictaminar hoy a las 15",
       "categoria": "Psicología y docencia",
-      "fecha": "07/12",
+      "fecha": "09/12",
       "intensidad": "alta",
       "cercania": "alta",
-      "resumen": "Hasta el lunes a la noche la Casa Rosada no había respondido la propuesta que Bullrich y los rectores presentaron la semana pasada; trascendió que la oferta oficial rondaría los $10 billones frente a los $11 billones aprobados en Diputados. La Comisión de Presupuesto del Senado vuelve a reunirse el jueves 10; el recinto votaría el 17 y, si hay cambios, Diputados el 22.",
-      "angulo": "Define con cuánto cuentan la UBA y sus hospitales universitarios en 2027 y si el conflicto se extiende al próximo ciclo lectivo.",
+      "resumen": "Bullrich ofreció $9,3 billones para las universidades nacionales, por debajo de los $11 billones que votó Diputados; el Consejo Interuniversitario los consideró insuficientes y pide que el monto figure con asignación por universidad y no vía reasignaciones de Jefatura de Gabinete. La comisión de Presupuesto del Senado se reúne hoy a las 15 y el oficialismo apunta al recinto el 17, con la amenaza de veto parcial de fondo.",
+      "angulo": "Define el financiamiento de la UBA en 2027 y si el conflicto salarial docente se arrastra al próximo ciclo lectivo.",
       "fuentes": [
-        {
-          "n": "Letra P",
-          "u": "https://www.letrap.com.ar/congreso/universidades-diego-santilli-demora-la-contrapropuesta-y-los-rectores-piden-definiciones-n5428821/amp"
-        },
-        {
-          "n": "Infobae",
-          "u": "https://www.infobae.com/politica/2026/12/07/el-gobierno-prepara-la-propuesta-formal-para-las-universidades-con-el-objetivo-de-evitar-un-veto-presidencial-y-que-el-conflicto-escale/"
-        },
-        {
-          "n": "El Día",
-          "u": "https://eldia.com/politica-y-economia/conflicto-universitario-el-gobierno-prepara-una-oferta-antes-del-debate-mientras-siguen-las-protestas-politica-y-economia_1796676367"
-        }
+        {"n": "El Tribuno", "u": "https://www.eltribuno.com/nacionales/2026-12-9-22-8-0-universidades-rechazaron-la-oferta-del-gobierno-y-sigue-abierto-el-conflicto-por-el-presupuesto-2027"},
+        {"n": "iProfesional", "u": "https://www.iprofesional.com/politica/471555-presupuesto-el-gobierno-no-logra-acuerdo-con-universidades-y-veto-de-milei-sigue-latente"},
+        {"n": "Blog del Contador", "u": "https://blogdelcontador.com.ar/presupuesto-2027-senado-posterga-dictamen-universidades-10-diciembre/"}
       ]
     },
     {
-      "id": "conadu-historica-sin-finales",
-      "titulo": "Conadu Histórica suspende los finales de diciembre y los no docentes marchan al Congreso el 17",
+      "id": "erotizacion-ninas-ia-almada",
+      "titulo": "Una psicóloga advierte sobre la erotización de niñas en redes y la manipulación de imágenes con IA",
       "categoria": "Psicología y docencia",
-      "fecha": "07/12",
+      "fecha": "10/12",
       "intensidad": "media",
       "cercania": "alta",
-      "resumen": "La federación resolvió no tomar exámenes finales en la mesa de diciembre, según el mandato de cada asociación de base, por la falta de aumento en noviembre: calcula una inflación de 353,9% contra subas salariales de 246,7% desde diciembre de 2023 y reclama una recomposición del 31%. Los no docentes harán paro con marcha al Congreso el jueves 17, el día previsto para la votación en el Senado.",
-      "angulo": "Impacta en el calendario de mesas y en la organización de cátedras a fin de año; útil para anticipar consultas de estudiantes.",
+      "resumen": "En una columna, la psicóloga Sonia Almada sostiene que presentar la exposición sexualizada de niñas como \"empoderamiento\" o \"creación de contenido\" vuelve invisible una forma de explotación. Plantea que adultos y Estado deben tratarlas como víctimas y suma el daño que agrega la manipulación de imágenes con inteligencia artificial.",
+      "angulo": "Material para clase y consultorio sobre infancias, redes y violencia sexual digital, en línea con el tema que abrió La Nación ayer.",
       "fuentes": [
-        {
-          "n": "Uno Santa Fe",
-          "u": "https://www.unosantafe.com.ar/santa-fe/conflicto-universitario-no-habra-examenes-finales-diciembre-el-atraso-salarial-y-la-disputa-presupuestaria-n10296225.html"
-        },
-        {
-          "n": "Infobae",
-          "u": "https://www.infobae.com/politica/2026/12/03/el-gobierno-pidio-a-las-universidades-garantizar-examenes-finales-durante-el-paro-docente/"
-        }
+        {"n": "Infobae", "u": "https://infobae.com/salud/2026/12/10/la-erotizacion-de-las-ninas-en-la-cultura-del-exito-inmediato-y-los-riesgo-de-la-ia-en-la-manipulacion"}
       ]
     },
     {
-      "id": "violencia-digital-adolescentes",
-      "titulo": "Violencia sexual digital: la historia de una joven cuya foto íntima circuló a los 14 años abre la conversación en escuelas",
+      "id": "ia-apoyo-salud-mental-jovenes",
+      "titulo": "Uno de cada tres jóvenes ya usó un chatbot de IA como apoyo emocional",
       "categoria": "Psicología y docencia",
-      "fecha": "09/12",
-      "intensidad": "baja",
-      "cercania": "media",
-      "resumen": "La Nación reconstruye el caso de una adolescente cuya imagen íntima se difundió en su ciudad y cómo, años después, dejó atrás la culpa y empezó a contar su experiencia en distintas provincias. Su relato llegó a colegios y abrió charlas entre cientos de adolescentes sobre la violencia digital.",
-      "angulo": "Material para clínica con adolescentes y para trabajar en docencia la culpa, la revictimización y la prevención en ámbitos educativos.",
-      "fuentes": [
-        {
-          "n": "La Nación",
-          "u": "https://www.lanacion.com.ar/comunidad/tengo-tu-foto-a-los-14-anos-una-imagen-intima-suya-se-difundio-por-toda-su-ciudad-y-anos-despues-su-nid09122026/"
-        }
-      ]
-    },
-    {
-      "id": "paso-calendario-gobernadores",
-      "titulo": "Suspensión de las PASO: el oficialismo apunta a sesionar el 16 en Diputados y depende de los gobernadores",
-      "categoria": "Política",
-      "fecha": "08/12",
-      "intensidad": "alta",
-      "cercania": "media",
-      "resumen": "La Libertad Avanza tiene 14 días hábiles de extraordinarias y la reforma electoral es su prioridad en Diputados: le faltan unos 13 votos para el quórum y busca sumar a bloques de Córdoba, Santa Fe, Salta, Misiones, Catamarca y Tucumán. La Cámara Electoral fijó el 31 de diciembre como límite para definir la suspensión; el 22 queda como fecha alternativa.",
-      "angulo": "Define el calendario electoral de 2027, también para la Ciudad, y el clima político de las próximas semanas.",
-      "fuentes": [
-        {
-          "n": "Infobae",
-          "u": "https://www.infobae.com/politica/2026/12/08/el-calendario-aprieta-a-la-libertad-avanza-y-el-futuro-de-las-paso-queda-en-manos-de-gobernadores-con-agenda-propia/"
-        },
-        {
-          "n": "Letra P",
-          "u": "https://www.letrap.com.ar/congreso/reforma-politica-el-gobierno-avanzo-la-suspension-las-paso-y-busca-sancionarla-dos-semanas-n5428709"
-        }
-      ]
-    },
-    {
-      "id": "milei-congreso-lla-pilar",
-      "titulo": "Milei cierra el jueves el congreso de LLA bonaerense en Pilar con todo el Gabinete",
-      "categoria": "Política",
-      "fecha": "09/12",
-      "intensidad": "media",
-      "cercania": "baja",
-      "resumen": "El encuentro que organiza Sebastián Pareja en Pilar coincide con los tres años de gestión y funciona como largada anticipada de la campaña 2027 en la Provincia. Expone la interna entre el sector de Karina Milei y el de Santiago Caputo, y deja incómodo a Santilli, que impulsa eliminar las PASO mientras suena como candidato a gobernador.",
-      "angulo": "Ayuda a leer el reordenamiento oficialista de cara a 2027 y quién conduce el armado en el conurbano.",
-      "fuentes": [
-        {
-          "n": "Infobae",
-          "u": "https://www.infobae.com/politica/2026/12/09/milei-planea-llevar-a-todo-el-gabinete-al-acto-de-pareja-en-pilar-pero-no-convocara-a-la-militancia-violeta/"
-        }
-      ]
-    },
-    {
-      "id": "milei-kicillof-salario-minimo",
-      "titulo": "Milei cruzó a Kicillof por la idea bonaerense de subir el salario mínimo por decreto",
-      "categoria": "Política",
-      "fecha": "08/12",
-      "intensidad": "media",
-      "cercania": "baja",
-      "resumen": "El ministro bonaerense Carlos Bianco propuso llevar el salario mínimo de $366.000 a $500.000 por decreto; el Presidente respondió que los salarios deben seguir a la productividad y que ese esquema lleva a emisión e inflación. La semana pasada Kicillof, en Santa Fe, pidió unidad al peronismo y se ofreció para 2027.",
-      "angulo": "Termómetro de la polarización Nación-Provincia que va a marcar la agenda del año electoral.",
-      "fuentes": [
-        {
-          "n": "Contexto Tucumán",
-          "u": "https://www.contextotucuman.com/nota/430656/javier-milei-cuestiono-al-gobierno-de-axel-kicillof-por-la-propuesta-de-aumentar-los-salarios-por-decreto-con-ese-modelo-nos-estrellamos.html"
-        },
-        {
-          "n": "BAE Negocios",
-          "u": "https://www.baenegocios.com/politica/kicillof-en-santa-fe-pedido-de-unidad/"
-        }
-      ]
-    },
-    {
-      "id": "paridad-tdf-dia-clave",
-      "titulo": "Paridad en Tierra del Fuego: hoy vence el plazo para destrabar el dictamen",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "07/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "La comisión de Legislación General no reunió firmas para un dictamen de mayoría y los bloques tienen hasta este miércoles 9, cuando se reúne Labor Parlamentaria, para acercar posiciones. La discusión enfrenta un proyecto de paridad limitada a las listas legislativas con quienes piden paridad integral; Tierra del Fuego y Tucumán son las únicas provincias sin ley y rige un cupo del 30% de 1998.",
-      "angulo": "Caso testigo sobre cómo se negocia la paridad y qué alcance tiene (solo listas o también ejecutivos y otros cargos).",
-      "fuentes": [
-        {
-          "n": "Radio Fueguina",
-          "u": "https://www.radiofueguina.com/2026/12/sin-dictamen-la-ley-de-paridad-pasa-al-miercoles/"
-        },
-        {
-          "n": "La Licuadora",
-          "u": "https://www.lalicuadoratdf.com.ar/2026/12/no-se-me-antoja-votar-esto-myriam-martinez-se-nego-a-votar-el-dictamen-de-paridad-acotada-en-la-comision/"
-        }
-      ]
-    },
-    {
-      "id": "santa-fe-emergencia-violencia-genero",
-      "titulo": "Santa Fe: organizaciones feministas marchan hoy para pedir la emergencia en violencia de género",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "09/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "Asambleas de Rosario y de la capital santafesina convocan este miércoles frente a la Gobernación y la Legislatura para que la emergencia por dos años entre en extraordinarias, con más recursos territoriales, asistencia económica y patrocinio gratuito. Rechazan además el proyecto oficial sobre femicidios por considerarlo punitivo; según las organizaciones, en la provincia van 50 femicidios y transfemicidios en 2026.",
-      "angulo": "Muestra el debate entre respuestas punitivas y políticas de prevención y asistencia, con eje en recursos y abordaje integral.",
-      "fuentes": [
-        {
-          "n": "El Ciudadano",
-          "u": "https://elciudadanoweb.com/convocan-a-movilizar-en-rosario-y-santa-fe-por-la-emergencia-en-violencia-de-genero/"
-        }
-      ]
-    },
-    {
-      "id": "natacion-gorros-mensajes-mujeres",
-      "titulo": "Natación en Salta: suspenden a entrenadores por gorros con mensajes contra las mujeres",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "09/12",
-      "intensidad": "baja",
-      "cercania": "baja",
-      "resumen": "En la Copa Salta de Natación, un equipo de Gimnasia y Tiro compitió con gorros con frases contra las mujeres; hubo una denuncia por violencia simbólica y discriminación. La federación suspendió de forma preventiva al entrenador y a un colaborador y giró el caso al Tribunal de Penas.",
-      "angulo": "Ejemplo concreto de violencia simbólica en espacios formativos y del rol de las instituciones para sancionarla.",
-      "fuentes": [
-        {
-          "n": "Página/12",
-          "u": "https://www.pagina12.com.ar/2026/12/09/gorros-con-mensajes-contra-las-mujeres-la-federacion-suspendio-a-integrantes-del-cuerpo-tecnico/"
-        }
-      ]
-    },
-    {
-      "id": "sarampion-caso-importado-neuquen",
-      "titulo": "Sarampión: segundo caso importado del año en Neuquén y 157 personas en seguimiento",
-      "categoria": "Salud",
-      "fecha": "03/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "Un hombre de 51 años sin vacunar volvió de Cancún vía Ezeiza, pasó unas 28 horas en Buenos Aires y se confirmó sarampión; se sigue a pasajeros y contactos. En las Américas los casos de 2026 multiplican por 4,7 los del mismo período de 2025, y Salud recomienda revisar el carnet antes de viajar en vacaciones.",
-      "angulo": "Insumo para recomendar a estudiantes y pacientes que chequeen vacunas antes de los viajes de verano.",
-      "fuentes": [
-        {
-          "n": "Ministerio de Salud",
-          "u": "https://www.argentina.gob.ar/noticias/actualizacion-del-boletin-epidemiologico-nacional-de-la-semana-ndeg-46"
-        },
-        {
-          "n": "Pronto",
-          "u": "https://www.pronto.com.ar/salud/2026/12/3/confirman-el-segundo-caso-de-sarampion-importado-en-argentina-y-siguen-monitoreadas-157-personas-267071.html"
-        },
-        {
-          "n": "ConsultorSalud",
-          "u": "https://consultorsalud.com/sarampion-en-argentina-nuevo-caso-importado/"
-        }
-      ]
-    },
-    {
-      "id": "pami-medicamentos-diciembre",
-      "titulo": "PAMI: qué medicamentos tienen cobertura total y quiénes acceden al subsidio por razones sociales",
-      "categoria": "Salud",
-      "fecha": "08/12",
-      "intensidad": "media",
-      "cercania": "baja",
-      "resumen": "El programa cubre al 100% tratamientos como diabetes, oncología, VIH, hepatitis y trasplantes, y ofrece descuentos de 40% a 80% según el tipo de medicamento. El subsidio social exige ingresos por debajo de 1,5 haberes mínimos (tres si hay certificado de discapacidad) y otras condiciones patrimoniales.",
-      "angulo": "Información práctica para orientar a pacientes mayores o familiares con tratamientos crónicos.",
-      "fuentes": [
-        {
-          "n": "Ámbito",
-          "u": "https://ambito.com/informacion-general/programa-medicamentos-pami-cuales-son-gratis-y-cuales-tienen-80-descuento-n6352157"
-        }
-      ]
-    },
-    {
-      "id": "boletin-dengue-respiratorios",
-      "titulo": "Boletín epidemiológico: dengue en niveles bajos y virus respiratorios en descenso al arrancar el verano",
-      "categoria": "Salud",
       "fecha": "01/12",
-      "intensidad": "baja",
-      "cercania": "baja",
-      "resumen": "El último boletín nacional registra 13 casos de dengue en la temporada, todos con antecedente de viaje, y un solo caso de chikungunya. Los virus respiratorios circulan poco: la gripe baja, el VSR sigue siendo el más frecuente en internados y el SARS-CoV-2 sube levemente sin superar el nivel del año pasado.",
-      "angulo": "Foto de base del sistema sanitario antes de la temporada de mosquitos y viajes.",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "Un estudio publicado en JAMA Network Open con 1.500 jóvenes de 18 a 24 años en Estados Unidos encontró que el 34% recurrió alguna vez a un chatbot para su salud mental. Quienes lo usaron en el último mes mostraban más síntomas de depresión y ansiedad y no buscaban más ayuda profesional.",
+      "angulo": "Dato de referencia para pensar la consulta de pacientes jóvenes y para debatir con estudiantes el lugar de la IA en la clínica.",
       "fuentes": [
-        {
-          "n": "Ministerio de Salud",
-          "u": "https://www.argentina.gob.ar/noticias/actualizacion-del-boletin-epidemiologico-nacional-de-la-semana-ndeg-46"
-        }
+        {"n": "Infobae", "u": "https://www.infobae.com/salud/2026/12/01/1-de-cada-3-adultos-jovenes-ha-recurrido-alguna-vez-a-una-ia-para-el-cuidado-de-su-salud-mental/"}
+      ]
+    },
+    {
+      "id": "diputados-sesion-16-paso-malvinas",
+      "titulo": "Diputados: LLA pide sesión el 16 para suspender las PASO, con Ficha Limpia, Ley Malvinas y biocombustibles",
+      "categoria": "Política",
+      "fecha": "09/12",
+      "intensidad": "alta",
+      "cercania": "media",
+      "resumen": "El oficialismo pidió una sesión especial para el miércoles 16 al mediodía con la reforma política (suspensión de las PASO 2027 y Ficha Limpia), que ya juntó 39 firmas en comisión con PRO, UCR, MID y parte de Provincias Unidas. La Ley Malvinas llega con dudas incluso dentro de LLA, y los biocombustibles se sumaron para asegurar los votos de Santa Fe y Córdoba.",
+      "angulo": "Marca las reglas con las que se llega a las elecciones de 2027, a nivel nacional y en la Ciudad.",
+      "fuentes": [
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/09/diputados-abrira-las-sesiones-extraordinarias-con-la-suspension-de-las-paso-y-la-ley-malvinas-como-temas-principales/"}
+      ]
+    },
+    {
+      "id": "legislatura-portena-informe-sanchez-zinny",
+      "titulo": "Legislatura porteña: Sánchez Zinny defendió la gestión y hoy cierra el año con el régimen penal juvenil",
+      "categoria": "Política",
+      "fecha": "09/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "En su informe de gestión, el jefe de Gabinete porteño destacó seguridad, la licitación de la línea F y obras en 83 centros de salud, e informó la supresión de unos 9.000 puestos estatales. La oposición cuestionó la caída del empleo y preguntas sin responder; la sesión de cierre de hoy incluiría el traspaso del régimen penal juvenil.",
+      "angulo": "Agenda porteña con impacto directo en salud y educación en la Ciudad, y en adolescentes en conflicto con la ley penal.",
+      "fuentes": [
+        {"n": "Ámbito", "u": "https://www.ambito.com/politica/legislatura-portena-el-jefe-gabinete-reafirmo-el-rumbo-jorge-macri-pero-enfrento-criticas-la-economia-n6354135"},
+        {"n": "Pura Ciudad", "u": "https://www.puraciudad.com.ar/gabriel-sanchez-zinny-presento-el-informe-de-gestion-de-jorge-macri-ante-la-legislatura-portena/"}
+      ]
+    },
+    {
+      "id": "pro-lla-alianza-ciudad",
+      "titulo": "PRO y LLA en la Ciudad: el macrismo acepta negociar, pero con Jorge Macri como candidato",
+      "categoria": "Política",
+      "fecha": "06/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "Waldo Wolff dijo que el PRO puede acordar con La Libertad Avanza para 2027, pero que el candidato a jefe de Gobierno debe ser Jorge Macri; no descartó fórmula compartida ni una interna. El presupuesto porteño 2027 ya salió con votos de LLA, la UCR y el larretismo.",
+      "angulo": "Anticipa el mapa electoral porteño de 2027.",
+      "fuentes": [
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/06/desde-el-pro-marcan-la-cancha-ante-una-posible-alianza-con-lla-en-la-ciudad-de-buenos-aires-el-candidato-nuestro-es-jorge-macri/"},
+        {"n": "Letra P", "u": "https://www.letrap.com.ar/politica/legislatura-portena-el-oficialismo-acordo-recortes-y-la-baja-impuestos-lla-aprobar-el-presupuesto-n5428732"}
+      ]
+    },
+    {
+      "id": "clara-garcia-reelecta-santa-fe",
+      "titulo": "Clara García, reelecta al frente de Diputados de Santa Fe: la primera mujer en presidir la Cámara",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "09/12",
+      "intensidad": "baja",
+      "cercania": "media",
+      "resumen": "En la sesión preparatoria, la Cámara santafesina reeligió como presidenta a la socialista Clara García, primera mujer en ese cargo, para el período que arranca en febrero de 2027. Sonia Martorano sigue como vicepresidenta segunda.",
+      "angulo": "Caso concreto de mujeres en la conducción de un cuerpo legislativo, útil para hablar de liderazgo y continuidad.",
+      "fuentes": [
+        {"n": "Diario Castellanos", "u": "https://diariocastellanos.com.ar/provinciales/2026/12/09/clara-garcia-tenemos-una-enorme-respondablidad-que-no-podemos-ni-vamos-a-delegar.htm"}
+      ]
+    },
+    {
+      "id": "paridad-tierra-del-fuego-sesion",
+      "titulo": "Paridad en Tierra del Fuego: sin dictamen de mayoría, la Legislatura sesiona hoy con el tema en vilo",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "09/12",
+      "intensidad": "baja",
+      "cercania": "media",
+      "resumen": "La comisión no logró dictamen de mayoría y pasó a cuarto intermedio hasta Labor Parlamentaria; los bloques buscan unificar cinco proyectos. Tierra del Fuego es una de las dos provincias sin ley de paridad, y la sesión ordinaria es hoy al mediodía.",
+      "angulo": "Termómetro de cuánto falta para la paridad en las listas a nivel provincial.",
+      "fuentes": [
+        {"n": "19640 Noticias", "u": "https://19640noticias.com/contenido/105474/paridad-genero-legislatura-tierra-del-fuego-cuarto-intermedio-consensos"},
+        {"n": "El Diario del Fin del Mundo", "u": "https://www.eldiariodelfindelmundo.com/noticias/2026/12/09/118997-jueves-de-doble-sesion"},
+        {"n": "La Licuadora", "u": "https://www.lalicuadoratdf.com.ar/2026/12/von-der-thusen-impulsa-la-paridad-de-genero-en-tierra-del-fuego-no-podemos-seguir-siendo-una-de-las-dos-provincias-que-no-la-tiene/"}
+      ]
+    },
+    {
+      "id": "femicidios-268-once-meses",
+      "titulo": "La Casa del Encuentro contó 268 femicidios entre enero y noviembre",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "02/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "El observatorio registró 268 víctimas en once meses, con 314 hijas e hijos sin madre y 539 tentativas. En más de la mitad de los casos el agresor era pareja o expareja, y solo el 15% de las agredidas había denunciado antes.",
+      "angulo": "Cifras actualizadas para clases, supervisión clínica y debates sobre equidad de género.",
+      "fuentes": [
+        {"n": "El1", "u": "https://el1.com.ar/sociedad/en-once-meses-de-2026-hubo-268-femicidios-en-argentina/"},
+        {"n": "0223", "u": "http://www.0223.com.ar/nota/2026-12-2-10-23-0-cada-29-horas-hay-una-victima-letal-de-violencia-de-genero-en-argentina"}
+      ]
+    },
+    {
+      "id": "alto-costo-resolucion-1758",
+      "titulo": "Medicamentos de alto costo: Salud fijó nuevos requisitos y plazos para quienes no tienen cobertura",
+      "categoria": "Salud",
+      "fecha": "04/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "La Resolución 1758/2026 reordena la cobertura nacional de fármacos cuyo valor iguala o supera un salario mínimo, para personas sin obra social ni prepaga. Exige receta electrónica de un efector público y fija plazos máximos para la evaluación social, la auditoría médica y la compra.",
+      "angulo": "Cambia el circuito de acceso para pacientes del sistema público con tratamientos caros.",
+      "fuentes": [
+        {"n": "Infobae", "u": "https://www.infobae.com/salud/2026/12/04/el-ministerio-de-salud-fijo-plazos-y-nuevos-controles-para-la-cobertura-de-medicamentos-de-alto-costo/"},
+        {"n": "El Esquiú", "u": "https://www.elesquiu.com/nacionales/2026/12/4/salud-modifico-el-regimen-para-acceder-a-medicamentos-de-alto-costo-cuales-son-los-requisitos-y-los-plazos-605827.html"}
+      ]
+    },
+    {
+      "id": "fin-del-troquel-2027",
+      "titulo": "Desde el 1 de enero se elimina el troquel y la dispensa de medicamentos pasa a ser digital",
+      "categoria": "Salud",
+      "fecha": "02/12",
+      "intensidad": "media",
+      "cercania": "baja",
+      "resumen": "El Ministerio de Salud anunció que las farmacias validarán cada entrega con un token digital conectado a obras sociales y prepagas, sin comprobantes en papel. El paciente podrá autorizar a otra persona a retirar sus medicamentos a distancia.",
+      "angulo": "Cambio práctico para pacientes con tratamientos crónicos, incluidos los psicofármacos.",
+      "fuentes": [
+        {"n": "Diario Crónica", "u": "https://www.diariocronica.com.ar/noticias/2026/12/02/181166-el-ministerio-de-salud-eliminara-el-troquel-de-los-medicamentos-desde-2027"},
+        {"n": "La Unión Digital", "u": "https://www.launion.digital/sociedad/adios-troquel-partir-1-enero-sistema-retirar-medicamentos-cambiara-n247312"}
+      ]
+    },
+    {
+      "id": "entre-rios-enfermeria-salud-mental",
+      "titulo": "Entre Ríos: protesta de enfermería y hoy marchan los trabajadores del Hospital Escuela de Salud Mental",
+      "categoria": "Salud",
+      "fecha": "09/12",
+      "intensidad": "baja",
+      "cercania": "media",
+      "resumen": "Enfermeros reclamaron ante el Ministerio de Salud entrerriano por la carga de 160 horas, pagos atrasados y una pérdida salarial que ATE estima entre 40% y 50%. Trabajadores del Hospital Escuela de Salud Mental se movilizan hoy para reabrir la mesa de diálogo con el ministro.",
+      "angulo": "Muestra la tensión de los equipos de salud mental públicos en las provincias.",
+      "fuentes": [
+        {"n": "Análisis Digital", "u": "https://www.analisisdigital.com.ar/provinciales/2026/12/09/crisis-en-salud-protestaron-enfermeros-en-el-ministerio-y-manana-se-movilizaran-trabajadores-de-salud-mental"}
       ]
     }
   ],
   "menciones": [],
   "sinMenciones": "No encontré menciones nuevas de Karen Borensztein en medios ni redes públicas en los últimos días.",
-  "busquedas": [],
+  "busquedas": [
+    {"t": "posiciones de arsenal contra real madrid", "v": 100000},
+    {"t": "psv - atlético madrid", "v": 50000},
+    {"t": "palmeiras - toluca", "v": 20000},
+    {"t": "paraguay", "v": 10000},
+    {"t": "jubilación", "v": 5000},
+    {"t": "dólar blue", "v": 5000},
+    {"t": "copa intercontinental de la fifa", "v": 5000},
+    {"t": "ricardo bochini", "v": 2000},
+    {"t": "germán paoloski", "v": 2000},
+    {"t": "inteligencia artificial", "v": 2000}
+  ],
   "cobertura": {
     "incluye": [
-      "Medios nacionales (Infobae, La Nación, Página/12, Ámbito, Letra P, BAE Negocios, El Día) y regionales (Uno Santa Fe, El Ciudadano, Contexto Tucumán, Radio Fueguina, La Licuadora, Pronto, ConsultorSalud)",
-      "Fuentes oficiales y universitarias (Ministerio de Salud, Boletín Epidemiológico Nacional, Congreso)",
+      "Medios nacionales (Infobae, Ámbito, iProfesional, Letra P, Diario Crónica) y regionales (El Tribuno, Diario Castellanos, 19640 Noticias, El Diario del Fin del Mundo, La Licuadora, Análisis Digital, El Esquiú, La Unión Digital, El1, 0223, Pura Ciudad)",
+      "Fuentes oficiales y universitarias (Ministerio de Salud, Congreso, Consejo Interuniversitario Nacional)",
+      "Búsquedas en alza de Google Argentina",
       "Menciones públicas de tu nombre"
     ],
     "falta": [
-      "Búsquedas en alza de Google Argentina (hoy solo devolvió una copia vieja, de octubre)",
       "Tendencias de X por hora",
       "Tus redes propias (Instagram, LinkedIn, X)",
       "TikTok"
