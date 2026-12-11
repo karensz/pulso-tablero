@@ -1,191 +1,218 @@
 {
-  "fecha": "2026-12-10",
-  "actualizado": "Jueves 10 de diciembre de 2026, 06:50",
+  "fecha": "2026-12-11",
+  "actualizado": "Viernes 11 de diciembre de 2026, 06:50",
   "temas": [
     {
-      "id": "cin-rechaza-9-3-billones-dictamen-hoy",
-      "titulo": "Universidades: el CIN rechazó los $9,3 billones y el Senado intenta dictaminar hoy a las 15",
-      "categoria": "Psicología y docencia",
-      "fecha": "09/12",
-      "intensidad": "alta",
-      "cercania": "alta",
-      "resumen": "Bullrich ofreció $9,3 billones para las universidades nacionales, por debajo de los $11 billones que votó Diputados; el Consejo Interuniversitario los consideró insuficientes y pide que el monto figure con asignación por universidad y no vía reasignaciones de Jefatura de Gabinete. La comisión de Presupuesto del Senado se reúne hoy a las 15 y el oficialismo apunta al recinto el 17, con la amenaza de veto parcial de fondo.",
-      "angulo": "Define el financiamiento de la UBA en 2027 y si el conflicto salarial docente se arrastra al próximo ciclo lectivo.",
-      "fuentes": [
-        {"n": "El Tribuno", "u": "https://www.eltribuno.com/nacionales/2026-12-9-22-8-0-universidades-rechazaron-la-oferta-del-gobierno-y-sigue-abierto-el-conflicto-por-el-presupuesto-2027"},
-        {"n": "iProfesional", "u": "https://www.iprofesional.com/politica/471555-presupuesto-el-gobierno-no-logra-acuerdo-con-universidades-y-veto-de-milei-sigue-latente"},
-        {"n": "Blog del Contador", "u": "https://blogdelcontador.com.ar/presupuesto-2027-senado-posterga-dictamen-universidades-10-diciembre/"}
-      ]
-    },
-    {
-      "id": "erotizacion-ninas-ia-almada",
-      "titulo": "Una psicóloga advierte sobre la erotización de niñas en redes y la manipulación de imágenes con IA",
+      "id": "senado-dictamen-presupuesto-universidades",
+      "titulo": "Presupuesto 2027: el Senado firmó dictamen con $9,3 billones para universidades",
       "categoria": "Psicología y docencia",
       "fecha": "10/12",
-      "intensidad": "media",
+      "intensidad": "alta",
       "cercania": "alta",
-      "resumen": "En una columna, la psicóloga Sonia Almada sostiene que presentar la exposición sexualizada de niñas como \"empoderamiento\" o \"creación de contenido\" vuelve invisible una forma de explotación. Plantea que adultos y Estado deben tratarlas como víctimas y suma el daño que agrega la manipulación de imágenes con inteligencia artificial.",
-      "angulo": "Material para clase y consultorio sobre infancias, redes y violencia sexual digital, en línea con el tema que abrió La Nación ayer.",
+      "resumen": "La comisión de Presupuesto del Senado dictaminó el proyecto con una partida universitaria de $9,3 billones, por debajo de los $11 billones que había votado Diputados. Algunos medios hablan de acuerdo con el CIN, mientras rectores y gremios docentes siguen objetando que el monto no tenga asignación clara por universidad; el recinto lo trataría el jueves 17 y, con los cambios, volvería a Diputados.",
+      "angulo": "Define cuánta plata tendrá la UBA en 2027 y el margen para la recomposición salarial docente.",
       "fuentes": [
-        {"n": "Infobae", "u": "https://infobae.com/salud/2026/12/10/la-erotizacion-de-las-ninas-en-la-cultura-del-exito-inmediato-y-los-riesgo-de-la-ia-en-la-manipulacion"}
+        {"n": "Parlamentario", "u": "https://www.parlamentario.com/2026/12/10/con-la-modificacion-de-las-partidas-universitarias-el-senado-firmo-el-dictamen-del-presupuesto-2027/"},
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/10/se-dictamino-el-presupuesto-2027-en-el-senado-y-se-aproxima-un-acuerdo-con-las-universidades/"},
+        {"n": "Agencia FARCO", "u": "https://agencia.farco.org.ar/2026/12/10/senado-gremios-y-rectores-rechazan-el-cambio-en-el-presupuesto-2027-que-ofrece-el-gobierno"}
       ]
     },
     {
-      "id": "ia-apoyo-salud-mental-jovenes",
-      "titulo": "Uno de cada tres jóvenes ya usó un chatbot de IA como apoyo emocional",
+      "id": "paro-docente-examenes-finales",
+      "titulo": "Paro docente universitario: el Gobierno exige garantizar los finales de diciembre",
+      "categoria": "Psicología y docencia",
+      "fecha": "03/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "CONADU Histórica anunció que no tomará exámenes finales en diciembre por la falta de aumento salarial y el incumplimiento de la ley de financiamiento universitario. La Subsecretaría de Políticas Universitarias pidió a las universidades que informen cómo garantizarán las mesas, con edificios abiertos o alternativas virtuales.",
+      "angulo": "Afecta directamente el cierre de cursada y las mesas de examen en las que ella participa como docente.",
+      "fuentes": [
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/03/el-gobierno-pidio-a-las-universidades-garantizar-examenes-finales-durante-el-paro-docente/"},
+        {"n": "Código Docente", "u": "https://codigodocente.com.ar/2026/11/27/paro-universitario-diciembre-conadu-historica-financiamiento/"}
+      ]
+    },
+    {
+      "id": "reforma-salud-mental-diputados-frenada",
+      "titulo": "Reforma de la Ley de Salud Mental: sigue en Diputados y crece el rechazo profesional",
       "categoria": "Psicología y docencia",
       "fecha": "01/12",
       "intensidad": "media",
       "cercania": "alta",
-      "resumen": "Un estudio publicado en JAMA Network Open con 1.500 jóvenes de 18 a 24 años en Estados Unidos encontró que el 34% recurrió alguna vez a un chatbot para su salud mental. Quienes lo usaron en el último mes mostraban más síntomas de depresión y ansiedad y no buscaban más ayuda profesional.",
-      "angulo": "Dato de referencia para pensar la consulta de pacientes jóvenes y para debatir con estudiantes el lugar de la IA en la clínica.",
+      "resumen": "Con media sanción del Senado desde fines de octubre, la reforma que flexibiliza las internaciones involuntarias y refuerza el rol del psiquiatra sigue sin tratamiento en Diputados. Colegios de psicólogos de varias provincias y equipos de salud la rechazan, y según sus críticos no se debatiría este año salvo en sesiones extraordinarias.",
+      "angulo": "Toca de lleno la práctica clínica, el trabajo interdisciplinario y el lugar de la psicología en los equipos de salud mental.",
       "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/salud/2026/12/01/1-de-cada-3-adultos-jovenes-ha-recurrido-alguna-vez-a-una-ia-para-el-cuidado-de-su-salud-mental/"}
+        {"n": "BVC Noticias", "u": "https://bvcnoticias.com.ar/2026/12/profesionales-de-la-salud-mental-rechazan-la-reforma-de-la-ley-y-convocan-a-una-jornada-en-plaza-rivadavia/"},
+        {"n": "Senado de la Nación", "u": "https://www.senado.gob.ar/prensa/24583/noticias"},
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/politica/con-cambios-de-ultimo-momento-el-senado-debate-la-reforma-a-la-ley-de-salud-mental-nid29102026/"}
       ]
     },
     {
-      "id": "diputados-sesion-16-paso-malvinas",
-      "titulo": "Diputados: LLA pide sesión el 16 para suspender las PASO, con Ficha Limpia, Ley Malvinas y biocombustibles",
+      "id": "jovenes-sin-atencion-psicologica",
+      "titulo": "Casi 8 de cada 10 jóvenes de barrios populares no recibió atención en salud mental",
+      "categoria": "Psicología y docencia",
+      "fecha": "03/11",
+      "intensidad": "baja",
+      "cercania": "alta",
+      "resumen": "Una encuesta del Instituto Periferias a 1.746 jóvenes de 16 a 25 años encontró que el 78% no tuvo atención en salud mental en los últimos meses y que más de la mitad no pide ayuda cuando se siente mal. La preocupación económica aparece como el principal malestar.",
+      "angulo": "Datos útiles para clases y para pensar la accesibilidad de la atención psicológica en jóvenes.",
+      "fuentes": [
+        {"n": "La Arena", "u": "https://www.laarena.com.ar/el-pais/el-78-de-los-jovenes-no-recibio-atencion-psicologica-20261130120"}
+      ]
+    },
+    {
+      "id": "milei-pilar-provincia-macri-stand-by",
+      "titulo": "Milei lanzó la pelea por la Provincia y Macri puso en pausa el acuerdo con LLA",
+      "categoria": "Política",
+      "fecha": "11/12",
+      "intensidad": "alta",
+      "cercania": "media",
+      "resumen": "En un congreso de La Libertad Avanza en Pilar, Milei se propuso ganar la provincia de Buenos Aires en 2027 y apuntó contra Kicillof, sin definir candidato. En paralelo, Mauricio Macri dijo que el acuerdo electoral entre el PRO y LLA está en suspenso.",
+      "angulo": "Marca el arranque del armado electoral 2027 en Provincia y Ciudad.",
+      "fuentes": [
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-brindo-un-acto-ante-su-militancia-y-los-invito-a-nid11122026/"}
+      ]
+    },
+    {
+      "id": "milei-uca-pobreza-salvia",
+      "titulo": "Choque Milei–UCA por la medición de pobreza del Observatorio de la Deuda Social",
       "categoria": "Política",
       "fecha": "09/12",
       "intensidad": "alta",
       "cercania": "media",
-      "resumen": "El oficialismo pidió una sesión especial para el miércoles 16 al mediodía con la reforma política (suspensión de las PASO 2027 y Ficha Limpia), que ya juntó 39 firmas en comisión con PRO, UCR, MID y parte de Provincias Unidas. La Ley Malvinas llega con dudas incluso dentro de LLA, y los biocombustibles se sumaron para asegurar los votos de Santa Fe y Córdoba.",
-      "angulo": "Marca las reglas con las que se llega a las elecciones de 2027, a nivel nacional y en la Ciudad.",
+      "resumen": "Milei endureció sus críticas a la UCA y a Agustín Salvia por el informe del ODSA que estima la pobreza en 43,4%, muy por encima del 32,3% del INDEC. Investigadores salieron a respaldar a Salvia y el Consejo Superior de la UCA analiza el tema hoy.",
+      "angulo": "Debate sobre autonomía universitaria y legitimidad de la investigación académica frente al poder político.",
       "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/09/diputados-abrira-las-sesiones-extraordinarias-con-la-suspension-de-las-paso-y-la-ley-malvinas-como-temas-principales/"}
+        {"n": "Diario Panorama", "u": "https://diariopanorama.com/noticia/575633/javier-milei-redoblo-sus-criticas-contra-uca-apunto-directamente-autoridades-universidad"},
+        {"n": "Perfil", "u": "https://www.perfil.com/noticias/amp/politica/la-uca-analiza-dar-un-respaldo-institucional-a-agustin-salvia-tras-los-ataques-del-gobierno-abpnT2Z9gXUp.phtml"}
       ]
     },
     {
-      "id": "legislatura-portena-informe-sanchez-zinny",
-      "titulo": "Legislatura porteña: Sánchez Zinny defendió la gestión y hoy cierra el año con el régimen penal juvenil",
+      "id": "legislatura-portena-ultima-sesion",
+      "titulo": "Legislatura porteña: última sesión del año con reformas judiciales y penal juvenil",
       "categoria": "Política",
-      "fecha": "09/12",
+      "fecha": "10/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "En su informe de gestión, el jefe de Gabinete porteño destacó seguridad, la licitación de la línea F y obras en 83 centros de salud, e informó la supresión de unos 9.000 puestos estatales. La oposición cuestionó la caída del empleo y preguntas sin responder; la sesión de cierre de hoy incluiría el traspaso del régimen penal juvenil.",
-      "angulo": "Agenda porteña con impacto directo en salud y educación en la Ciudad, y en adolescentes en conflicto con la ley penal.",
+      "resumen": "La Legislatura cerró el período ordinario aprobando la ampliación de la justicia laboral porteña, la digitalización del procedimiento de faltas y un régimen procesal penal juvenil alineado con la ley nacional. También dio aprobación inicial a cargadores para autos eléctricos en edificios nuevos.",
+      "angulo": "El régimen penal juvenil tiene impacto en equipos de salud mental y abordajes con adolescentes en la Ciudad.",
       "fuentes": [
-        {"n": "Ámbito", "u": "https://www.ambito.com/politica/legislatura-portena-el-jefe-gabinete-reafirmo-el-rumbo-jorge-macri-pero-enfrento-criticas-la-economia-n6354135"},
-        {"n": "Pura Ciudad", "u": "https://www.puraciudad.com.ar/gabriel-sanchez-zinny-presento-el-informe-de-gestion-de-jorge-macri-ante-la-legislatura-portena/"}
+        {"n": "Parlamentario", "u": "https://www.parlamentario.com/2026/12/10/la-legislatura-portena-cerro-el-ano-con-una-bateria-de-reformas-judiciales-ambientales-y-sociales/"},
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/sociedad/lo-voto-la-legislatura-en-la-ciudad-los-edificios-deberan-disponer-cargadores-para-autos-electricos-nid10122026/"}
       ]
     },
     {
-      "id": "pro-lla-alianza-ciudad",
-      "titulo": "PRO y LLA en la Ciudad: el macrismo acepta negociar, pero con Jorge Macri como candidato",
-      "categoria": "Política",
-      "fecha": "06/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "Waldo Wolff dijo que el PRO puede acordar con La Libertad Avanza para 2027, pero que el candidato a jefe de Gobierno debe ser Jorge Macri; no descartó fórmula compartida ni una interna. El presupuesto porteño 2027 ya salió con votos de LLA, la UCR y el larretismo.",
-      "angulo": "Anticipa el mapa electoral porteño de 2027.",
-      "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/06/desde-el-pro-marcan-la-cancha-ante-una-posible-alianza-con-lla-en-la-ciudad-de-buenos-aires-el-candidato-nuestro-es-jorge-macri/"},
-        {"n": "Letra P", "u": "https://www.letrap.com.ar/politica/legislatura-portena-el-oficialismo-acordo-recortes-y-la-baja-impuestos-lla-aprobar-el-presupuesto-n5428732"}
-      ]
-    },
-    {
-      "id": "clara-garcia-reelecta-santa-fe",
-      "titulo": "Clara García, reelecta al frente de Diputados de Santa Fe: la primera mujer en presidir la Cámara",
+      "id": "ohlala-lidernnials-2026",
+      "titulo": "Liderazgo femenino: perfiles de ejecutivas jóvenes y la brecha que persiste",
       "categoria": "Liderazgo de mujeres",
       "fecha": "09/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "OHLALÁ! presentó a seis mujeres que lideran en empresas como Booking, Google, Naranja X y Natura, junto con datos del Foro Económico Mundial: las mujeres ocupan el 32% de los cargos directivos y, al ritmo actual, la paridad tardaría unos 120 años.",
+      "angulo": "Material concreto sobre modelos de liderazgo y mentoría para charlas o talleres sobre mujeres en decisión.",
+      "fuentes": [
+        {"n": "OHLALÁ! / La Nación", "u": "https://www.somosohlala.com/lifestyle/liderazgo-femenino-6-mujeres-millennials-que-estan-cambiando-las-reglas-del-mundo-empresarial-nid09122026"}
+      ]
+    },
+    {
+      "id": "ufem-femicidios-caba-justicia",
+      "titulo": "Femicidios en la Ciudad: la Justicia tarda en promedio 26 meses en llegar a sentencia",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "08/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "Un informe de la UFEM, la unidad fiscal que dirige Mariela Labozzetta, muestra que seis de cada diez homicidios de mujeres en la Ciudad entre 2015 y 2025 fueron femicidios. Solo algo más de la mitad de las causas llegó a sentencia, con demoras que superan los dos años.",
+      "angulo": "Dato de política pública de género liderado por una fiscal; útil para la agenda de equidad y violencias.",
+      "fuentes": [
+        {"n": "Infobae", "u": "https://www.infobae.com/judiciales/2026/12/08/femicidios-en-la-ciudad-de-buenos-aires-cuanto-tarda-la-justicia-en-resolver-las-causas-y-cuantas-terminan-en-condena/"},
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/seguridad/en-la-ultima-decada-fueron-femicidios-seis-de-cada-diez-crimenes-con-mujeres-como-victimas-en-la-nid03122026/"}
+      ]
+    },
+    {
+      "id": "mumala-266-femicidios-2026",
+      "titulo": "MuMaLá contabiliza 266 femicidios en 2026, uno cada 29 horas",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "21/11",
       "intensidad": "baja",
       "cercania": "media",
-      "resumen": "En la sesión preparatoria, la Cámara santafesina reeligió como presidenta a la socialista Clara García, primera mujer en ese cargo, para el período que arranca en febrero de 2027. Sonia Martorano sigue como vicepresidenta segunda.",
-      "angulo": "Caso concreto de mujeres en la conducción de un cuerpo legislativo, útil para hablar de liderazgo y continuidad.",
+      "resumen": "El observatorio de MuMaLá registró 266 femicidios entre enero y el 20 de noviembre, la mayoría cometidos por parejas o exparejas y en la vivienda de la víctima. Solo una minoría de las víctimas había denunciado antes.",
+      "angulo": "Contexto de brechas y violencias de género, con datos para la práctica clínica y la docencia.",
       "fuentes": [
-        {"n": "Diario Castellanos", "u": "https://diariocastellanos.com.ar/provinciales/2026/12/09/clara-garcia-tenemos-una-enorme-respondablidad-que-no-podemos-ni-vamos-a-delegar.htm"}
+        {"n": "C5N", "u": "https://www.c5n.com/sociedad/alarmante-2026-hubo-un-femicidio-cada-29-horas-y-ya-son-266-las-victimas-violencia-genero-n254989"}
       ]
     },
     {
-      "id": "paridad-tierra-del-fuego-sesion",
-      "titulo": "Paridad en Tierra del Fuego: sin dictamen de mayoría, la Legislatura sesiona hoy con el tema en vilo",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "09/12",
-      "intensidad": "baja",
-      "cercania": "media",
-      "resumen": "La comisión no logró dictamen de mayoría y pasó a cuarto intermedio hasta Labor Parlamentaria; los bloques buscan unificar cinco proyectos. Tierra del Fuego es una de las dos provincias sin ley de paridad, y la sesión ordinaria es hoy al mediodía.",
-      "angulo": "Termómetro de cuánto falta para la paridad en las listas a nivel provincial.",
-      "fuentes": [
-        {"n": "19640 Noticias", "u": "https://19640noticias.com/contenido/105474/paridad-genero-legislatura-tierra-del-fuego-cuarto-intermedio-consensos"},
-        {"n": "El Diario del Fin del Mundo", "u": "https://www.eldiariodelfindelmundo.com/noticias/2026/12/09/118997-jueves-de-doble-sesion"},
-        {"n": "La Licuadora", "u": "https://www.lalicuadoratdf.com.ar/2026/12/von-der-thusen-impulsa-la-paridad-de-genero-en-tierra-del-fuego-no-podemos-seguir-siendo-una-de-las-dos-provincias-que-no-la-tiene/"}
-      ]
-    },
-    {
-      "id": "femicidios-268-once-meses",
-      "titulo": "La Casa del Encuentro contó 268 femicidios entre enero y noviembre",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "02/12",
+      "id": "sarampion-neuquen-416-contactos",
+      "titulo": "Sarampión: caso importado en Neuquén y 416 contactos bajo seguimiento en 14 provincias",
+      "categoria": "Salud",
+      "fecha": "11/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "El observatorio registró 268 víctimas en once meses, con 314 hijas e hijos sin madre y 539 tentativas. En más de la mitad de los casos el agresor era pareja o expareja, y solo el 15% de las agredidas había denunciado antes.",
-      "angulo": "Cifras actualizadas para clases, supervisión clínica y debates sobre equidad de género.",
+      "resumen": "Un hombre de 51 años sin vacunación documentada contrajo sarampión en México y las autoridades siguen a 416 contactos, 85 de ellos en la Ciudad. Por ahora no hay casos secundarios y las muestras analizadas en el Malbrán dieron negativo.",
+      "angulo": "Refuerza la agenda de vacunación y el impacto de los discursos antivacunas antes del verano.",
       "fuentes": [
-        {"n": "El1", "u": "https://el1.com.ar/sociedad/en-once-meses-de-2026-hubo-268-femicidios-en-argentina/"},
-        {"n": "0223", "u": "http://www.0223.com.ar/nota/2026-12-2-10-23-0-cada-29-horas-hay-una-victima-letal-de-violencia-de-genero-en-argentina"}
+        {"n": "Hola Salta", "u": "https://holasalta.com/post/sarampion-un-caso-importado-en-neuquen-activo-el-seguimiento-de-416-personas-en-el-pais/"},
+        {"n": "MDZ", "u": "https://www.mdzol.com/sociedad/2026/12/1/sarampion-la-fuerte-advertencia-de-mendoza-por-el-avance-de-los-discursos-antivacunas-1999152.html"}
       ]
     },
     {
-      "id": "alto-costo-resolucion-1758",
-      "titulo": "Medicamentos de alto costo: Salud fijó nuevos requisitos y plazos para quienes no tienen cobertura",
+      "id": "hospitales-nacionales-pierden-personal",
+      "titulo": "Hospitales nacionales perdieron 1.403 trabajadores desde 2023; el Bonaparte, casi la mitad",
+      "categoria": "Salud",
+      "fecha": "28/11",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "Según el informe de gestión enviado al Congreso, la planta de los hospitales nacionales bajó de unos 8.000 a 6.597 trabajadores, con el Hospital de salud mental Laura Bonaparte pasando de 670 a 363. El Garrahan también redujo fuerte sus consultas externas.",
+      "angulo": "El Bonaparte es un hospital clave de salud mental; el recorte afecta formación y atención.",
+      "fuentes": [
+        {"n": "Examedia / Perfil", "u": "https://examedia.com.ar/portada/post/88320706"}
+      ]
+    },
+    {
+      "id": "dengue-temporada-casos-importados",
+      "titulo": "Dengue: solo casos importados por ahora y recomendaciones para viajeros",
       "categoria": "Salud",
       "fecha": "04/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "La Resolución 1758/2026 reordena la cobertura nacional de fármacos cuyo valor iguala o supera un salario mínimo, para personas sin obra social ni prepaga. Exige receta electrónica de un efector público y fija plazos máximos para la evaluación social, la auditoría médica y la compra.",
-      "angulo": "Cambia el circuito de acceso para pacientes del sistema público con tratamientos caros.",
-      "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/salud/2026/12/04/el-ministerio-de-salud-fijo-plazos-y-nuevos-controles-para-la-cobertura-de-medicamentos-de-alto-costo/"},
-        {"n": "El Esquiú", "u": "https://www.elesquiu.com/nacionales/2026/12/4/salud-modifico-el-regimen-para-acceder-a-medicamentos-de-alto-costo-cuales-son-los-requisitos-y-los-plazos-605827.html"}
-      ]
-    },
-    {
-      "id": "fin-del-troquel-2027",
-      "titulo": "Desde el 1 de enero se elimina el troquel y la dispensa de medicamentos pasa a ser digital",
-      "categoria": "Salud",
-      "fecha": "02/12",
-      "intensidad": "media",
+      "intensidad": "baja",
       "cercania": "baja",
-      "resumen": "El Ministerio de Salud anunció que las farmacias validarán cada entrega con un token digital conectado a obras sociales y prepagas, sin comprobantes en papel. El paciente podrá autorizar a otra persona a retirar sus medicamentos a distancia.",
-      "angulo": "Cambio práctico para pacientes con tratamientos crónicos, incluidos los psicofármacos.",
+      "resumen": "El Ministerio de Salud informó 13 casos de dengue en la temporada, todos importados, mientras crecen en Brasil y la región andina. Recomienda repelente y consulta temprana ante fiebre, y señala que se distribuyeron casi todas las 170.000 dosis de vacuna compradas para 2026.",
+      "angulo": "Panorama sanitario de cara al verano y a las vacaciones.",
       "fuentes": [
-        {"n": "Diario Crónica", "u": "https://www.diariocronica.com.ar/noticias/2026/12/02/181166-el-ministerio-de-salud-eliminara-el-troquel-de-los-medicamentos-desde-2027"},
-        {"n": "La Unión Digital", "u": "https://www.launion.digital/sociedad/adios-troquel-partir-1-enero-sistema-retirar-medicamentos-cambiara-n247312"}
+        {"n": "Ministerio de Salud", "u": "https://www.argentina.gob.ar/noticias/recomendaciones-para-viajeros-ante-el-aumento-regional-de-casos-de-dengue"}
       ]
     },
     {
-      "id": "entre-rios-enfermeria-salud-mental",
-      "titulo": "Entre Ríos: protesta de enfermería y hoy marchan los trabajadores del Hospital Escuela de Salud Mental",
+      "id": "pami-deuda-hospitales-publicos",
+      "titulo": "PAMI debe $28.038 millones a hospitales públicos",
       "categoria": "Salud",
-      "fecha": "09/12",
+      "fecha": "26/11",
       "intensidad": "baja",
       "cercania": "media",
-      "resumen": "Enfermeros reclamaron ante el Ministerio de Salud entrerriano por la carga de 160 horas, pagos atrasados y una pérdida salarial que ATE estima entre 40% y 50%. Trabajadores del Hospital Escuela de Salud Mental se movilizan hoy para reabrir la mesa de diálogo con el ministro.",
-      "angulo": "Muestra la tensión de los equipos de salud mental públicos en las provincias.",
+      "resumen": "El Gobierno reconoció ante el Senado una deuda del PAMI con hospitales provinciales y municipales, buena parte sin cronograma de pago, además de saldos con clínicas concentrados en la Ciudad. En Neuquén, 3 de cada 10 internados en la salud pública tienen PAMI.",
+      "angulo": "Muestra la presión financiera sobre el sistema público y su efecto en la atención.",
       "fuentes": [
-        {"n": "Análisis Digital", "u": "https://www.analisisdigital.com.ar/provinciales/2026/12/09/crisis-en-salud-protestaron-enfermeros-en-el-ministerio-y-manana-se-movilizaran-trabajadores-de-salud-mental"}
+        {"n": "Perfil", "u": "https://www.perfil.com/politica/el-gobierno-reconocio-que-el-pami-acumula-una-deuda-de-28.038-millones-con-hospitales-publicos-de-todo-el-pais-aD0qh6m8LfqQ"},
+        {"n": "LM Neuquén", "u": "https://www.lmneuquen.com/neuquen/la-demanda-atencion-la-salud-publica-neuquen-alcanzo-un-record-el-30-las-camas-ocupadas-corresponde-afiliados-pami-n1264411"}
       ]
     }
   ],
   "menciones": [],
   "sinMenciones": "No encontré menciones nuevas de Karen Borensztein en medios ni redes públicas en los últimos días.",
   "busquedas": [
-    {"t": "posiciones de arsenal contra real madrid", "v": 100000},
-    {"t": "psv - atlético madrid", "v": 50000},
-    {"t": "palmeiras - toluca", "v": 20000},
-    {"t": "paraguay", "v": 10000},
-    {"t": "jubilación", "v": 5000},
-    {"t": "dólar blue", "v": 5000},
-    {"t": "copa intercontinental de la fifa", "v": 5000},
-    {"t": "ricardo bochini", "v": 2000},
-    {"t": "germán paoloski", "v": 2000},
-    {"t": "inteligencia artificial", "v": 2000}
+    {"t": "goty", "v": 20000},
+    {"t": "maximiliano kruger", "v": 10000},
+    {"t": "agustín marchesín", "v": 5000},
+    {"t": "luisa miguens", "v": 5000},
+    {"t": "influencer", "v": 5000},
+    {"t": "cabaña", "v": 5000},
+    {"t": "europa league", "v": 5000},
+    {"t": "josé luis moreno", "v": 2000},
+    {"t": "que paso en paraguay", "v": 2000},
+    {"t": "warriors - nuggets", "v": 2000}
   ],
   "cobertura": {
     "incluye": [
-      "Medios nacionales (Infobae, Ámbito, iProfesional, Letra P, Diario Crónica) y regionales (El Tribuno, Diario Castellanos, 19640 Noticias, El Diario del Fin del Mundo, La Licuadora, Análisis Digital, El Esquiú, La Unión Digital, El1, 0223, Pura Ciudad)",
-      "Fuentes oficiales y universitarias (Ministerio de Salud, Congreso, Consejo Interuniversitario Nacional)",
+      "Medios nacionales (La Nación, Infobae, Perfil, C5N, Parlamentario, Agencia FARCO, OHLALÁ!, MDZ, Diario Panorama, La Arena)",
+      "Fuentes oficiales y universitarias (Ministerio de Salud, Senado de la Nación)",
       "Búsquedas en alza de Google Argentina",
       "Menciones públicas de tu nombre"
     ],
