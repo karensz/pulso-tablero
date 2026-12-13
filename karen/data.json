@@ -1,202 +1,171 @@
 {
-  "fecha": "2026-12-12",
-  "actualizado": "Sábado 12 de diciembre de 2026, 07:05",
+  "fecha": "2026-12-13",
+  "actualizado": "Domingo 13 de diciembre de 2026, 07:10",
   "temas": [
     {
-      "id": "cin-acuerdo-presupuesto-universitario",
-      "titulo": "Universidades: el CIN confirmó un acuerdo con el Gobierno por $9,7 billones para 2027",
+      "id": "conadu-historica-paro-17-diciembre",
+      "titulo": "Universidades: CONADU Histórica sostiene la no toma de exámenes y para el 17 con marcha al Congreso",
+      "categoria": "Psicología y docencia",
+      "fecha": "12/12",
+      "intensidad": "alta",
+      "cercania": "alta",
+      "resumen": "El plenario de CONADU Histórica ratificó que no habrá mesas de examen en diciembre y convocó a un paro de 24 horas con movilización al Congreso el jueves 17, el mismo día en que el Senado tratará el Presupuesto 2027. Reclaman el cumplimiento de la Ley de Financiamiento Universitario y paritarias; docentes de la UBA ya habían cuestionado la oferta oficial.",
+      "angulo": "Impacta directo en el calendario de finales y en el salario docente; conviene anticipar cómo quedan las mesas en tus cátedras.",
+      "fuentes": [
+        {"n": "Examedia (vía Diario Nuevo Día)", "u": "https://www.examedia.com.ar/portada/post/88412261"},
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/10/docentes-de-la-uba-cuestionaron-la-oferta-del-gobierno-y-pidieron-que-cumpla-con-la-ley-de-financiamiento/"},
+        {"n": "iProfesional", "u": "https://www.iprofesional.com/politica/471555-presupuesto-el-gobierno-no-logra-acuerdo-con-universidades-y-veto-de-milei-sigue-latente"}
+      ]
+    },
+    {
+      "id": "falsa-psicologa-la-plata-colegio",
+      "titulo": "La Plata: la mujer acusada de ejercer como psicóloga sin título sigue libre y el Colegio apeló",
       "categoria": "Psicología y docencia",
       "fecha": "10/12",
-      "intensidad": "alta",
-      "cercania": "alta",
-      "resumen": "Los rectores del CIN cerraron con el Gobierno un paquete de unos $9,7 billones para 2027: $9,3 billones directos en el Presupuesto, casi todo asignado por universidad, más un componente indirecto. Cubriría desde enero la recomposición salarial prevista en la Ley de Financiamiento Universitario y gastos de funcionamiento; el CIN aclaró que no resuelve todos los reclamos y el proyecto todavía debe pasar por el recinto del Senado.",
-      "angulo": "Marca el piso de recursos de la UBA y de los salarios docentes para el año próximo; conviene seguir la reacción de los gremios.",
-      "fuentes": [
-        {"n": "Perfil", "u": "https://www.perfil.com/politica/los-rectores-del-cin-confirmaron-un-acuerdo-con-el-gobierno-por-97-billones-para-las-universidades-aQS6e1R8TL4f"},
-        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/11/el-dinero-esta-un-senador-de-lla-explico-de-donde-saldran-los-19-billones-adicionales-para-las-universidades/"},
-        {"n": "La Arena", "u": "https://www.laarena.com.ar/el-pais/universidad-acordaron-9-7-billones-para-el-2027-20261211080"}
-      ]
-    },
-    {
-      "id": "yacobitti-rector-uba",
-      "titulo": "Emiliano Yacobitti fue elegido rector de la UBA para 2027-2031",
-      "categoria": "Psicología y docencia",
-      "fecha": "11/12",
-      "intensidad": "alta",
-      "cercania": "alta",
-      "resumen": "La Asamblea Universitaria eligió a Yacobitti, hasta ahora vicerrector, con 176 votos sobre 236 asambleístas; asume el 10 de marzo de 2027 y Luis Brusco, exdecano de Medicina, sería vicerrector. En su primer discurso pidió que el Gobierno no vete la ley de financiamiento y propuso un espacio reformista amplio.",
-      "angulo": "Define la conducción de la universidad donde trabaja durante los próximos cuatro años.",
-      "fuentes": [
-        {"n": "Ámbito", "u": "https://ambito.com/politica/la-uba-eligio-emiliano-yacobitti-como-nuevo-rector-medio-la-disputa-fondos-el-gobierno-n6354988"},
-        {"n": "C5N", "u": "https://c5n.com/sociedad/emiliano-yacobitti-fue-elegido-nuevo-rector-la-uba-vamos-exigir-que-el-gobierno-no-vete-la-ley-n256808"},
-        {"n": "El Argentino Diario", "u": "https://elargentinodiario.com.ar/politica/11/12/2026/yacobitti-nuevo-rector-de-la-uba-lo-votaron-176-de-236-asambleistas/"}
-      ]
-    },
-    {
-      "id": "pba-capital-mundial-salud-mental",
-      "titulo": "La Provincia de Buenos Aires, Capital Mundial de la Salud Mental 2026-2029",
-      "categoria": "Psicología y docencia",
-      "fecha": "03/12",
       "intensidad": "media",
       "cercania": "alta",
-      "resumen": "La Federación Mundial para la Salud Mental distinguió a la Provincia por sus políticas de salud mental y adicciones, como la ampliación de guardias hospitalarias y la reducción de internaciones prolongadas. Kicillof recibió el reconocimiento en La Plata y pidió una ley contra la ludopatía.",
-      "angulo": "Contrasta con el debate nacional por la reforma de la Ley de Salud Mental y suma un caso para clase o consulta sobre modelos de atención comunitaria.",
+      "resumen": "Una mujer de 37 años investigada por ejercicio ilegal de la psicología, usurpación de título y estafa mantiene la eximición de prisión. El Colegio de Psicólogos (Distrito XI) constató que no tiene título ni matrícula, pidió su detención por riesgo de entorpecer la causa y ahora resuelve la Cámara.",
+      "angulo": "Caso testigo sobre matriculación, control profesional y confidencialidad; útil para conversar ética y regulación con estudiantes.",
       "fuentes": [
-        {"n": "La Tecla", "u": "https://www.latecla.info/171621-la-provincia-fue-declarada-capital-mundial-de-la-salud-mental"},
-        {"n": "Cadena Nueve", "u": "https://www.cadenanueve.com/2026/12/03/la-provincia-de-buenos-aires-fue-designada-capital-mundial-de-la-salud-mental-para-el-periodo-2026-2029/"}
+        {"n": "El Editor Platense", "u": "https://eleditorplatense.com/seguridad-y-justicia/la-falsa-psicologa-de-la-plata-seguira-libre-pese-al-pedido-para-detenerla-n19316e89-3341-4b77-b4fc-2039069b2292"},
+        {"n": "0221", "u": "https://www.0221.com.ar/la-plata/pidieron-detener-la-presunta-falsa-psicologa-la-plata-revelar-intimidades-una-menor-n138791"}
       ]
     },
     {
-      "id": "diciembre-malestar-salud-mental",
-      "titulo": "Diciembre y malestar: una psicóloga plantea la salud mental como responsabilidad colectiva",
+      "id": "unicef-salud-mental-adolescentes",
+      "titulo": "UNICEF: ansiedad, angustia y bullying en adolescentes alcanzan los niveles más altos de su serie",
       "categoria": "Psicología y docencia",
-      "fecha": "07/12",
-      "intensidad": "baja",
+      "fecha": "05/12",
+      "intensidad": "media",
       "cercania": "alta",
-      "resumen": "En una columna, la psicóloga Gabriela Dueñas (Premio Konex 2026) vincula el malestar de fin de año con la situación económica y critica tanto la medicalización sin escucha como la obligación de estar alegre en las fiestas. Sostiene que hace falta política pública y no solo respuestas individuales.",
-      "angulo": "Material de actualidad para pensar la consulta de fin de año y discutir enfoques en el aula.",
+      "resumen": "La décima ronda de la Encuesta Rápida de UNICEF muestra que más de un tercio de los chicos de 13 a 17 años dice sentirse ansioso y casi la mitad conoce a alguien que sufrió acoso escolar. La salud mental quedó entre sus tres principales preocupaciones, junto con las drogas y la pobreza; UNICEF aclara que no son diagnósticos clínicos.",
+      "angulo": "Datos recientes y citables para clases y para la práctica clínica con adolescentes y familias.",
       "fuentes": [
-        {"n": "Tiempo Argentino", "u": "https://www.tiempoar.com.ar/ta_article/la-indiferencia-tambien-enferma-diciembre-la-emergencia-en-salud-mental-y-el-festejo-como-una-forma-de-construir-lazos"}
+        {"n": "ReconquistaHOY", "u": "https://www.reconquistahoy.com/94257-unicef-alerto-por-el-deterioro-de-la-situacion-economica-de-los-hogares-con-ninos-el-aumento-del-bullying-y-el-malestar-adolescente"},
+        {"n": "Aire de Santa Fe", "u": "https://www.airedesantafe.com.ar/actualidad/salud-mental-adolescente-argentina-el-36-se-siente-ansioso-segun-unicef-n677510"}
       ]
     },
     {
-      "id": "milei-pilar-provincia-periodistas",
-      "titulo": "Milei lanzó la pelea por la Provincia y volvió a cargar contra periodistas",
+      "id": "diputados-paso-ley-malvinas-16-diciembre",
+      "titulo": "Semana clave en Diputados: suspensión de las PASO, Ley Malvinas y biocombustibles el miércoles 16",
       "categoria": "Política",
-      "fecha": "11/12",
+      "fecha": "13/12",
       "intensidad": "alta",
       "cercania": "media",
-      "resumen": "En un congreso de La Libertad Avanza en Pilar, Milei aseguró que el partido ganará la Provincia en 2027 y apuntó contra Kicillof, sin definir candidato. El mismo día, tras un fallo de Casación en la causa $LIBRA, trató a periodistas de \"sicarios\" en X, mientras la UCA respaldó formalmente a Agustín Salvia y su observatorio.",
-      "angulo": "Anticipa el clima de la campaña 2027 y la tensión del Gobierno con prensa y universidades.",
+      "resumen": "El oficialismo pidió sesión especial para el miércoles 16 con la reforma electoral que suspende las PASO 2027 e incluye Ficha Limpia, la Ley de Defensa de la Soberanía y cambios en biocombustibles. Con Milei de viaje al G20 hasta el viernes, aliados todavía tienen reparos y hay tensión interna por denuncias en torno al PAMI de Santa Cruz.",
+      "angulo": "Define las reglas electorales de 2027 y el clima político de fin de año.",
       "fuentes": [
-        {"n": "La Nación", "u": "https://lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-brindo-un-acto-ante-su-militancia-y-los-invito-a-nid11122026"}
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/13/las-ultimas-batallas-legislativas-del-ano-ponen-a-prueba-la-tregua-en-el-gobierno/"},
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/09/diputados-abrira-las-sesiones-extraordinarias-con-la-suspension-de-las-paso-y-la-ley-malvinas-como-temas-principales/"}
       ]
     },
     {
-      "id": "legislatura-bonaerense-presupuesto-kicillof",
-      "titulo": "Legislatura bonaerense: dictamen para el Presupuesto de Kicillof; la deuda podría ir a marzo",
+      "id": "senado-presupuesto-2027-17-diciembre",
+      "titulo": "El Senado vota el Presupuesto 2027 el jueves 17, con los fondos universitarios en el centro",
       "categoria": "Política",
-      "fecha": "11/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "Diputados bonaerenses firmaron dictamen de mayoría para el Presupuesto 2027 y la Ley Impositiva, con sesión prevista para el jueves 17. El pedido de endeudamiento también tiene dictamen, pero necesita dos tercios y podría quedar para marzo.",
-      "angulo": "Afecta el financiamiento de hospitales, salud mental y educación en la Provincia, vecina de su ámbito de trabajo.",
-      "fuentes": [
-        {"n": "Letra P", "u": "https://www.letrap.com.ar/conurbano/legislatura-bonaerense-axel-kicillof-logro-avanzar-el-presupuesto-y-la-ley-impositiva-n5428939"},
-        {"n": "ANDigital", "u": "https://www.andigital.com.ar/nota/145481/la-legislatura-bonaerense-comienza-a-debatir-el-presupuesto-2027-y-el-pedido-de-deuda-de-kicillof/"}
-      ]
-    },
-    {
-      "id": "expulsion-diputado-espanol-grupo-puebla",
-      "titulo": "El Gobierno impidió el ingreso de un diputado español que venía al Grupo de Puebla",
-      "categoria": "Política",
-      "fecha": "11/12",
-      "intensidad": "media",
-      "cercania": "baja",
-      "resumen": "Enrique Santiago, parlamentario de Izquierda Unida, fue rechazado en la frontera al llegar a Buenos Aires con el argumento de que sería un \"falso turista\". Su partido calificó la decisión de arbitraria y política; venía a un encuentro del Grupo de Puebla.",
-      "angulo": "Tema de agenda internacional del día que puede aparecer en conversaciones; impacto bajo en su trabajo.",
-      "fuentes": [
-        {"n": "Prensa Latina", "u": "https://www.prensa-latina.cu/2026/12/11/gobierno-argentino-expulsa-a-parlamentario-espanol/"}
-      ]
-    },
-    {
-      "id": "legislatura-portena-cierre-anio",
-      "titulo": "Legislatura porteña: última sesión del año con reformas judiciales y sociales",
-      "categoria": "Política",
-      "fecha": "10/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "La Legislatura de la Ciudad cerró el período con un paquete de reformas judiciales, ambientales y sociales, después de aprobar el Presupuesto 2027 de Jorge Macri con apoyo de LLA a comienzos de mes.",
-      "angulo": "Marco normativo porteño para 2027 que puede tocar servicios de salud y educación en la Ciudad.",
-      "fuentes": [
-        {"n": "Parlamentario", "u": "https://www.parlamentario.com/2026/12/10/la-legislatura-portena-cerro-el-ano-con-una-bateria-de-reformas-judiciales-ambientales-y-sociales/"},
-        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/03/con-el-apoyo-de-la-libertad-avanza-jorge-macri-logro-aprobar-el-presupuesto-2027-que-ajustes-tiene/"}
-      ]
-    },
-    {
-      "id": "premio-loreal-unesco-mujeres-ciencia",
-      "titulo": "Premio L'Oréal-UNESCO y CONICET: seis investigadoras argentinas distinguidas",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "01/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "Se entregó la edición 2026 del premio nacional \"Por las Mujeres en la Ciencia\", que reconoció a seis investigadoras, varias con proyectos ligados al ambiente. La cobertura siguió en medios universitarios esta semana.",
-      "angulo": "Referentes concretos de mujeres en ciencia para mentoría y para trabajar la brecha en la carrera académica.",
-      "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/america/ciencia-america/2026/12/01/por-las-mujeres-en-la-ciencia-en-una-ceremonia-historica-se-entrega-el-premio-nacional-loreal-unesco-a-investigadoras-argentinas/"},
-        {"n": "El Diario de las Universidades", "u": "https://eldiariodelasuniversidades.com.ar/2026/12/10/se-entrego-el-premio-nacional-loreal-unesco-por-las-mujeres-en-la-ciencia-en-colaboracion-con-el-conicet/"},
-        {"n": "El Destape", "u": "http://www.eldestapeweb.com/sociedad/orgullo-argentino-l-oreal-conicet-premiaron-seis-mujeres-cientificas-pais-esto-investigan-2026122124536"}
-      ]
-    },
-    {
-      "id": "liderazgo-femenino-ejecutivas-jovenes",
-      "titulo": "Liderazgo femenino: ejecutivas jóvenes y una brecha que vuelve a abrirse",
-      "categoria": "Liderazgo de mujeres",
       "fecha": "09/12",
-      "intensidad": "baja",
+      "intensidad": "alta",
       "cercania": "alta",
-      "resumen": "Una nota repasa perfiles de mujeres millennials que llegaron a puestos de conducción en empresas. El contexto: según Grant Thornton, la proporción global de mujeres en la alta dirección cayó a 32,9% en 2026, la primera baja en una década.",
-      "angulo": "Datos y casos útiles para mentoría y para hablar de la brecha en cargos de decisión.",
+      "resumen": "El recinto del Senado tiene previsto tratar el 17 el Presupuesto 2027 y el acuerdo comercial con Estados Unidos. La partida universitaria fue el principal punto de negociación y la posibilidad de un veto presidencial siguió sobre la mesa durante la semana.",
+      "angulo": "Lo que salga el 17 fija los recursos de la UBA y de la salud pública para 2027.",
       "fuentes": [
-        {"n": "OHLALÁ!", "u": "https://www.somosohlala.com/lifestyle/liderazgo-femenino-6-mujeres-millennials-que-estan-cambiando-las-reglas-del-mundo-empresarial-nid09122026"},
-        {"n": "Forbes Argentina", "u": "https://www.forbesargentina.com/liderazgo/las-mujeres-estan-perdiendo-terreno-puestos-liderazgo-primera-vez-una-decada-n99997"}
+        {"n": "iProfesional", "u": "https://www.iprofesional.com/politica/471555-presupuesto-el-gobierno-no-logra-acuerdo-con-universidades-y-veto-de-milei-sigue-latente"},
+        {"n": "Cholila Online", "u": "https://cholilaonline.ar/2026/12/presupuesto-2027-suspension-paso-ley-malvinas-sesiones-congreso-diciembre.html"}
       ]
     },
     {
-      "id": "femicidios-ciudad-tiempos-justicia",
-      "titulo": "Femicidios en la Ciudad: la Justicia tarda en promedio 26 meses en llegar a sentencia",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "08/12",
+      "id": "cels-informe-ciudad-jorge-macri",
+      "titulo": "Ciudad: un informe del CELS cuestiona la política de Jorge Macri con personas en situación de calle y desalojos",
+      "categoria": "Política",
+      "fecha": "12/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "Un relevamiento sobre causas de femicidio en la Ciudad muestra demoras de más de dos años hasta la sentencia. A nivel nacional, MuMaLá contabilizaba un femicidio cada 29 horas en lo que va de 2026.",
-      "angulo": "Insumo para el trabajo clínico con víctimas y para discutir respuestas institucionales con perspectiva de género.",
+      "resumen": "El informe \"Área restringida\" del CELS analiza desalojos, operativos en villas, venta ambulante y el trato a personas en situación de calle en la Ciudad, y sostiene que miles de personas, muchas de ellas niñas y niños, quedaron sin vivienda desde 2024. Contrasta el conteo oficial de personas en calle con el del censo popular.",
+      "angulo": "Agenda porteña con cruce en salud mental y vulnerabilidad social, a meses de un año electoral en CABA.",
       "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/judiciales/2026/12/08/femicidios-en-la-ciudad-de-buenos-aires-cuanto-tarda-la-justicia-en-resolver-las-causas-y-cuantas-terminan-en-condena/"},
-        {"n": "0223", "u": "http://www.0223.com.ar/nota/2026-12-2-10-23-0-cada-29-horas-hay-una-victima-letal-de-violencia-de-genero-en-argentina"}
+        {"n": "elDiarioAR", "u": "https://www.eldiarioar.com/sociedad/cels-denuncia-gobierno-jorge-macri-convirtio-expulsion-pobres-modelo-ciudad_1_13732347.html"}
       ]
     },
     {
-      "id": "sarampion-neuquen-contactos",
-      "titulo": "Sarampión: 416 contactos en seguimiento por un caso importado; las altas empiezan este fin de semana",
-      "categoria": "Salud",
+      "id": "rae-primera-directora",
+      "titulo": "Inés Fernández-Ordóñez será la primera mujer en dirigir la RAE en sus 313 años",
+      "categoria": "Liderazgo de mujeres",
       "fecha": "10/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "La filóloga y catedrática de la Universidad Autónoma de Madrid fue elegida directora de la Real Academia Española y asumirá en enero por cuatro años. En la misma votación otra académica quedó como primera vocal de la Junta de Gobierno.",
+      "angulo": "Ejemplo potente de una académica llegando a la conducción de una institución históricamente masculina.",
+      "fuentes": [
+        {"n": "Perfil", "u": "https://www.perfil.com/sociedad/ines-fernandez-ordonez-sera-la-primera-mujer-en-dirigir-la-rae-en-sus-313-anos-aCCgg5r3nr9w"},
+        {"n": "Forbes Argentina", "u": "https://www.forbesargentina.com/liderazgo/quien-ines-fernandez-ordonez-primera-mujer-dirigira-rae-sus-313-anos-historia-n104409/amp"}
+      ]
+    },
+    {
+      "id": "femicidios-semana-presupuesto-genero",
+      "titulo": "Cuatro femicidios en una semana y menos fondos para asistencia a víctimas en el Presupuesto 2027",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "12/12",
       "intensidad": "alta",
       "cercania": "media",
-      "resumen": "Un viajero que volvió de México sin vacunas confirmadas tuvo sarampión en Neuquén y activó el seguimiento de 416 personas en 14 provincias, 85 de ellas en CABA. Hasta ahora no hay casos secundarios y las altas de seguimiento se concentran desde el sábado 13.",
-      "angulo": "Recordatorio útil para la comunidad universitaria: verificar dos dosis de triple viral antes de viajar.",
+      "resumen": "En una sola semana de diciembre hubo cuatro femicidios cometidos por parejas o exparejas, y el Observatorio Adriana Zambrano contó 268 víctimas fatales de violencia de género hasta noviembre. Organizaciones como ELA advierten que las partidas de prevención y asistencia para 2027 caen fuerte frente a 2023.",
+      "angulo": "Equidad de género y salud mental se cruzan; datos útiles para clases y para posicionarte en el debate presupuestario.",
       "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/salud/ciencia/2026/12/10/alerta-por-sarampion-un-caso-en-neuquen-tras-un-viaje-al-exterior-activo-el-seguimiento-de-416-personas/"},
-        {"n": "El Destape", "u": "http://www.eldestapeweb.com/sociedad/alerta-sanitaria-caso-sarampion-hay-400-personas-todo-pais-peligro-contacto-enfermedad-20261210101909"},
+        {"n": "Tiempo Argentino", "u": "https://www.tiempoar.com.ar/ta_article/la-violencia-machista-no-baja-y-en-una-semana-hubo-cuatro-femicidios-en-la-argentina"},
+        {"n": "Perfil", "u": "https://perfil.com/sociedad/violencia-de-genero-en-la-era-milei-268-victimas-fatales-desfinanciamiento-y-leyes-que-no-se-cumplen-aNMFp1U7HD6Y"},
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/sociedad/presupuesto-2027-las-politicas-contra-la-violencia-de-genero-tendran-un-89-menos-de-fondos-que-en-nid27102026/"}
+      ]
+    },
+    {
+      "id": "sarampion-segundo-caso-neuquen",
+      "titulo": "Sarampión: Neuquén confirmó un segundo caso, contacto del primero importado",
+      "categoria": "Salud",
+      "fecha": "12/12",
+      "intensidad": "alta",
+      "cercania": "media",
+      "resumen": "La provincia confirmó un contagio en Centenario en un contacto estrecho del caso importado de México, hizo bloqueo vacunatorio casa por casa y amplió los puntos de vacunación con triple viral. El caso inicial había obligado a seguir más de 400 contactos en 14 provincias, en un año en que América concentra el aumento de casos.",
+      "angulo": "Primer contagio local tras el caso importado: conviene revisar esquemas propios y de tu entorno antes de las vacaciones.",
+      "fuentes": [
+        {"n": "Neuquén Informa (Gobierno de Neuquén)", "u": "https://www.neuqueninforma.gob.ar/noticias/2026/12/12/268795-confirman-segundo-caso-de-sarampion-y-refuerzan-politicas-sanitarias-para-evitar-nuevos-casos"},
         {"n": "Inforama", "u": "https://inforama.com.ar/actualidad/2026/12/11/sarampion-en-america-hubo-mas-de-58-000-casos-y-argentina-activo-controles-en-14-provincias/"}
       ]
     },
     {
-      "id": "pami-fraude-recetas-refuerzo",
-      "titulo": "PAMI en foco: fraude con recetas de insulina y refuerzo previsto en el Presupuesto",
+      "id": "salud-reestructura-anes-el-nino",
+      "titulo": "Salud reestructuró la ANES, eliminó 131 dependencias y reforzó antivenenos por El Niño",
       "categoria": "Salud",
-      "fecha": "11/12",
+      "fecha": "12/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "En Mar del Plata imputaron a cinco personas por una banda que habría emitido más de 8.000 recetas electrónicas falsas, sobre todo de insulina, con un perjuicio de más de $13 millones. En paralelo, un senador de LLA indicó que la partida que financia a las universidades también prevé $2,5 billones de refuerzo para PAMI.",
-      "angulo": "Muestra fallas de control en la receta electrónica y el peso del PAMI en el sistema de salud.",
+      "resumen": "En su balance semanal, el ministro Mario Lugones informó la nueva estructura de la ANES con un ahorro anual estimado, más producción de antivenenos en el Malbrán ante El Niño, camas nuevas de terapia intensiva para el Garrahan y un plan estratégico de Chagas.",
+      "angulo": "Muestra hacia dónde va la reorganización del sistema sanitario nacional.",
       "fuentes": [
-        {"n": "Infobae", "u": "https://infobae.com/sociedad/policiales/2026/12/11/una-denuncia-de-una-afiliada-desbarato-una-banda-que-defraudo-al-pami-por-mas-de-13-millones-con-recetas-falsas"},
-        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/11/el-dinero-esta-un-senador-de-lla-explico-de-donde-saldran-los-19-billones-adicionales-para-las-universidades/"}
+        {"n": "BAE Negocios", "u": "https://www.baenegocios.com/saludybienestar/salud-elimino-131-dependencias-y-proyecta-un-ahorro-anual-de-23-000-millones/"}
       ]
     },
     {
-      "id": "dengue-el-nino-alerta",
-      "titulo": "Dengue: El Niño fuerte reaviva la alerta para la temporada 2027",
+      "id": "garrahan-psiquiatra-sanciones",
+      "titulo": "Garrahan: denuncian que impidieron el ingreso a una psiquiatra en medio de sanciones a trabajadores",
       "categoria": "Salud",
-      "fecha": "06/12",
+      "fecha": "10/12",
       "intensidad": "media",
-      "cercania": "baja",
-      "resumen": "Especialistas advierten que un El Niño intenso podría favorecer al mosquito Aedes aegypti; un estudio en donantes de sangre estimó que la seroprevalencia en adultos pasó de 23% a 51% entre 2023 y 2025. Por ahora en el país solo hay casos importados.",
-      "angulo": "Contexto sanitario del verano, útil para prevención en el ámbito universitario.",
+      "cercania": "alta",
+      "resumen": "Según ATE, las autoridades del hospital no dejaron entrar a una psiquiatra con décadas en el área de salud mental, horas antes de una marcha por el Día de los Derechos Humanos. El conflicto se suma a cesantías y suspensiones anunciadas contra personal que protestó; el hospital no había respondido.",
+      "angulo": "Conflicto laboral que toca directo a equipos de salud mental infantojuvenil del hospital pediátrico de referencia.",
       "fuentes": [
-        {"n": "Ámbito", "u": "https://ambito.com/el-super-nino-enciende-las-alarmas-el-riesgo-una-nueva-expansion-del-dengue-argentina-n6353055"},
-        {"n": "Ministerio de Salud", "u": "https://www.argentina.gob.ar/noticias/recomendaciones-para-viajeros-ante-el-aumento-regional-de-casos-de-dengue"}
+        {"n": "Tiempo Argentino", "u": "https://www.tiempoar.com.ar/ta_article/denuncian-que-las-autoridades-del-garrahan-prohibieron-el-ingreso-a-una-psiquiatra-por-protestar"}
+      ]
+    },
+    {
+      "id": "troqueles-digitales-medicamentos",
+      "titulo": "Desde enero se eliminan los troqueles en farmacias y cambian reglas para medicamentos de alto costo",
+      "categoria": "Salud",
+      "fecha": "05/12",
+      "intensidad": "baja",
+      "cercania": "media",
+      "resumen": "El Ministerio de Salud anunció que desde el 1 de enero de 2027 los troqueles físicos se reemplazan por validación digital, y actualizó el reglamento para dar medicamentos de alto costo a personas sin cobertura. También difundió datos del último boletín de VIH.",
+      "angulo": "Cambio práctico que afectará a pacientes con tratamientos psicofarmacológicos y a sus recetas.",
+      "fuentes": [
+        {"n": "BAE Negocios", "u": "https://www.baenegocios.com/saludybienestar/lugones-presento-nuevas-medidas-sobre-vih-medicamentos-e-investigacion-clinica/"}
       ]
     }
   ],
@@ -205,12 +174,12 @@
   "busquedas": [],
   "cobertura": {
     "incluye": [
-      "Medios nacionales (La Nación, Infobae, Perfil, Ámbito, El Destape, C5N, Tiempo Argentino, Letra P, Parlamentario, OHLALÁ!, Forbes Argentina, La Arena, La Tecla)",
-      "Fuentes oficiales y universitarias (Ministerio de Salud, CIN, UBA vía cobertura de prensa)",
+      "Medios nacionales (Infobae, Perfil, La Nación, Tiempo Argentino, elDiarioAR, iProfesional, BAE Negocios, Forbes Argentina, El Editor Platense, 0221)",
+      "Fuentes oficiales y universitarias (Gobierno de Neuquén, Ministerio de Salud vía prensa, gremios docentes universitarios)",
       "Menciones públicas de tu nombre"
     ],
     "falta": [
-      "Búsquedas en alza de Google Argentina (hoy no se pudieron consultar)",
+      "Búsquedas en alza de Google Argentina (hoy solo devolvió datos viejos)",
       "Tendencias de X por hora",
       "Tus redes propias (Instagram, LinkedIn, X)",
       "TikTok"
