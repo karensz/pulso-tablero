@@ -1,210 +1,215 @@
 {
-  "fecha": "2026-12-16",
-  "actualizado": "Miércoles 16 de diciembre de 2026, 07:00",
+  "fecha": "2026-12-17",
+  "actualizado": "Jueves 17 de diciembre de 2026, 06:50",
   "temas": [
     {
-      "id": "paro-universitario-17-diciembre-senado",
-      "titulo": "Paro docente universitario y marcha al Congreso el jueves 17, el día que el Senado vota el Presupuesto 2027",
+      "id": "paro-universitario-marcha-17-diciembre",
+      "titulo": "Hoy paro docente universitario y marcha al Congreso mientras el Senado vota el Presupuesto 2027",
       "categoria": "Psicología y docencia",
       "fecha": "15/12",
       "intensidad": "alta",
       "cercania": "alta",
-      "resumen": "Conadu Histórica y otros gremios ratificaron un paro de 24 horas con movilización para el jueves 17 y sostienen la no toma de finales en diciembre. Cuestionan que el dictamen del Senado asigne $9,3 billones a las universidades, por debajo de los $11 billones que había votado Diputados, y que no fije aumentos ni salde la deuda por la ley de financiamiento.",
-      "angulo": "Afecta directamente el calendario de exámenes de diciembre en la UBA y el marco salarial docente de 2027.",
+      "resumen": "Gremios docentes universitarios sostienen para este jueves un paro de 24 horas con movilización al Congreso. El acuerdo que el Gobierno cerró con los rectores lleva el financiamiento a unos $9,3 billones, por debajo de los $11 billones que pedía el CIN, y no resuelve el reclamo salarial ni la ley de financiamiento.",
+      "angulo": "Impacta en las mesas de examen de diciembre en la UBA y en el horizonte salarial docente de 2027.",
       "fuentes": [
         {"n": "El Esquiú", "u": "https://elesquiu.com/sociedad/2026/12/15/paro-universitario-el-17-diciembre-ante-el-debate-del-presupuesto-2027-607170.html"},
         {"n": "Código Docente", "u": "https://codigodocente.com.ar/2026/12/14/paro-universitario-no-toma-examenes-conadu-historica-diciembre-2026/"},
-        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/03/el-gobierno-pidio-a-las-universidades-garantizar-examenes-finales-durante-el-paro-docente/"}
+        {"n": "La Capital", "u": "https://www.lacapital.com.ar/politica/presupuesto-universitario-bullrich-y-los-rectores-ratificaron-el-acuerdo-antes-la-sesion-del-senado-n10297796.html"}
       ]
     },
     {
-      "id": "reforma-ley-salud-mental-diputados-espera",
-      "titulo": "Reforma de la Ley de Salud Mental: con media sanción, sigue en comisiones de Diputados y fuera de la agenda de esta semana",
+      "id": "salud-mental-lideres-trabajo-telus",
+      "titulo": "Salud mental en el trabajo: 7 de cada 10 líderes temen que admitir un problema perjudique su carrera",
+      "categoria": "Psicología y docencia",
+      "fecha": "16/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "Un índice de Telus Health y Aon sobre 1.000 personas en roles de liderazgo en Argentina encontró que un tercio tiene riesgo alto de salud mental y que las preocupaciones financieras son la principal fuente de estrés. El riesgo es mayor en mujeres (39% contra 29% en varones) y en menores de 40 años.",
+      "angulo": "Datos útiles para la clínica con profesionales y para trabajar estigma y pedido de ayuda en contextos laborales.",
+      "fuentes": [
+        {"n": "La Radio 102.9", "u": "https://www.laradio1029.com.ar/2026/12/16/salud-mental-en-el-trabajo-el-dato-que-preocupa-en-argentina-y-que-muchos-jefes-prefieren-ocultar/"}
+      ]
+    },
+    {
+      "id": "congreso-salud-mental-ushuaia",
+      "titulo": "Unas 600 personas participaron del primer Congreso y Foro de Salud Mental en Ushuaia",
+      "categoria": "Psicología y docencia",
+      "fecha": "16/12",
+      "intensidad": "baja",
+      "cercania": "media",
+      "resumen": "El encuentro, impulsado por la Secretaría de Salud Mental fueguina, se organizó en ejes de experiencias comunitarias, clínica, prevención y políticas públicas con enfoque de derechos humanos.",
+      "angulo": "Muestra cómo las provincias sostienen el enfoque comunitario de la ley vigente; puede servir como referencia para docencia.",
+      "fuentes": [
+        {"n": "Sur54", "u": "https://www.sur54.com/noticias/2026/12/16/134458-unas-600-personas-participaron-del-1-congreso-y-foro-de-salud-mental-redes-politicas-y-desafios-en-el-fin-del-mundo"},
+        {"n": "El Diario del Fin del Mundo", "u": "https://www.eldiariodelfindelmundo.com/noticias/2026/12/16/119113-la-salud-mental-no-es-solo-un-tema-sanitario"}
+      ]
+    },
+    {
+      "id": "reforma-ley-salud-mental-diputados",
+      "titulo": "Reforma de la Ley de Salud Mental: sigue esperando en Diputados, sin fecha en extraordinarias",
       "categoria": "Psicología y docencia",
       "fecha": "14/12",
       "intensidad": "media",
       "cercania": "alta",
-      "resumen": "El proyecto aprobado por el Senado a fines de octubre no figura entre los temas que Diputados trata esta semana. Equipos de salud mental y organizaciones mantienen el rechazo a los cambios en internaciones involuntarias y al peso que se da a la mirada médica sobre el abordaje interdisciplinario.",
-      "angulo": "Toca de lleno la práctica clínica y el rol de psicólogas y psicólogos en los equipos; conviene seguir si entra en extraordinarias.",
+      "resumen": "El proyecto con media sanción del Senado de fines de octubre sigue en comisiones de Diputados. Equipos de salud mental mantienen el rechazo a los cambios en internaciones involuntarias, mientras la Provincia de Buenos Aires fue designada por la Federación Mundial de Salud Mental como capital mundial 2026-2029 por su modelo comunitario.",
+      "angulo": "Afecta directamente la práctica clínica y el lugar de la psicología en los equipos interdisciplinarios.",
       "fuentes": [
         {"n": "El Litoral", "u": "https://www.ellitoral.com/politica/camara-diputados-senado-nacion-carbono-salud-mental-comisiones-d_0_aaHlgSAGn9.html"},
-        {"n": "BVC Noticias", "u": "https://bvcnoticias.com.ar/2026/12/profesionales-de-la-salud-mental-rechazan-la-reforma-de-la-ley-y-convocan-a-una-jornada-en-plaza-rivadavia/"},
-        {"n": "La Nación", "u": "https://www.lanacion.com.ar/politica/con-cambios-de-ultimo-momento-el-senado-debate-la-reforma-a-la-ley-de-salud-mental-nid29102026/"}
+        {"n": "Parlamentario", "u": "https://www.parlamentario.com/2026/10/30/el-senado-dio-media-sancion-a-la-reforma-de-la-ley-de-salud-mental/"},
+        {"n": "Canal 26", "u": "https://www.canal26.com/politica/2026/12/03/la-provincia-de-buenos-aires-fue-declarada-capital-mundial-de-la-salud-mental-los-motivos-del-reconocimiento/"}
       ]
     },
     {
-      "id": "redes-autoestima-adolescentes-wurzburg",
-      "titulo": "Un estudio alemán muestra que la autoestima es más sensible a la aprobación social a fines de la adolescencia",
-      "categoria": "Psicología y docencia",
-      "fecha": "14/12",
-      "intensidad": "baja",
+      "id": "senado-vota-presupuesto-2027",
+      "titulo": "El Senado sesiona hoy desde las 11 para votar el Presupuesto 2027 con el acuerdo universitario",
+      "categoria": "Política",
+      "fecha": "16/12",
+      "intensidad": "alta",
       "cercania": "alta",
-      "resumen": "Investigadores de la Universidad de Würzburg publicaron en Nature Communications un trabajo con 141 personas de 10 a 40 años: las reacciones sociales inesperadas, positivas o negativas, movieron más la autoestima momentánea cerca de los 19-20 años. Los autores aclaran que no midieron efectos de largo plazo sobre la salud mental.",
-      "angulo": "Material actualizado para clases y para la clínica con adolescentes y jóvenes universitarios.",
+      "resumen": "El texto incorpora $9,3 billones para las universidades (90% para salarios) y la prórroga de la rebaja de aportes patronales, con un total cercano a $9,7 billones. Como el Senado lo modifica, vuelve a Diputados, que buscaría ratificarlo el martes 22.",
+      "angulo": "Define el marco presupuestario de la UBA y de todo el sistema universitario para el próximo año.",
       "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/america/mundo/2026/12/14/las-redes-sociales-moldean-la-autoestima-de-los-adolescentes-mas-que-la-de-cualquier-otro-grupo-etario/"}
+        {"n": "Noticias Argentinas / Noticias24", "u": "https://www.noticias24.com.ar/2026/12/16/senado-sesionara-para-aprobar-el-presupuesto-con-el-aumento-para-las-universidades/"},
+        {"n": "A24", "u": "https://www.a24.com/politica/el-senado-debate-este-jueves-el-presupuesto-2027-el-super-rigi-y-la-ley-hojarasca-n1626673"},
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/10/se-dictamino-el-presupuesto-2027-en-el-senado-y-se-aproxima-un-acuerdo-con-las-universidades/"}
       ]
     },
     {
-      "id": "psicologos-equipos-orientacion-escolar-pba",
-      "titulo": "El Colegio de Psicólogos bonaerense pide reconocer el cargo de psicólogo en los equipos de orientación escolar",
-      "categoria": "Psicología y docencia",
-      "fecha": "14/12",
-      "intensidad": "baja",
-      "cercania": "alta",
-      "resumen": "La entidad propuso crear cargos específicos de psicólogo en las escuelas bonaerenses para asistir a los equipos de orientación, a docentes y a estudiantes.",
-      "angulo": "Abre un debate sobre la inserción profesional de la psicología en el sistema educativo.",
+      "id": "senado-super-rigi-hojarasca-pliegos",
+      "titulo": "Súper RIGI, ley Hojarasca y pliegos judiciales completan la sesión; el acuerdo con EE.UU. pasa a febrero",
+      "categoria": "Política",
+      "fecha": "16/12",
+      "intensidad": "media",
+      "cercania": "baja",
+      "resumen": "Además del Presupuesto, el temario incluye el régimen de grandes inversiones, la derogación de leyes en desuso y vacantes judiciales. Los bloques aliados pidieron más tiempo para el acuerdo comercial con Estados Unidos y el apoyo a Hojarasca todavía se discute.",
+      "angulo": "Panorama del cierre del año legislativo y de cómo se ordenan las alianzas en el Senado.",
       "fuentes": [
-        {"n": "El Día", "u": "http://www.eldia.com/la-ciudad/psicologos-reclaman-cargos-en-las-escuelas-bonaerenses-para-asistir-a-equipos-de-orientacion-la-ciudad_1797206980"},
-        {"n": "25 Digital", "u": "https://www.25digital.com.ar/index.php/2026/12/14/psicologos-bonaerenses-proponen-reforzar-la-asistencia-a-docentes-y-alumnos/"}
+        {"n": "A24", "u": "https://www.a24.com/politica/el-senado-debate-este-jueves-el-presupuesto-2027-el-super-rigi-y-la-ley-hojarasca-n1626673"},
+        {"n": "Noticias Argentinas / Noticias24", "u": "https://www.noticias24.com.ar/2026/12/16/senado-sesionara-para-aprobar-el-presupuesto-con-el-aumento-para-las-universidades/"}
       ]
     },
     {
-      "id": "diputados-sesion-paso-ficha-limpia-hoy",
-      "titulo": "Diputados sesiona hoy desde las 12 para suspender las PASO 2027, sumar Ficha Limpia y tratar la ley de soberanía",
+      "id": "legislatura-portena-regimen-penal-juvenil",
+      "titulo": "Ciudad: la Legislatura cerró el año con el Régimen Penal Juvenil porteño y la ampliación del fuero laboral",
       "categoria": "Política",
       "fecha": "11/12",
-      "intensidad": "alta",
-      "cercania": "media",
-      "resumen": "La sesión especial pedida por La Libertad Avanza incluye la reforma electoral que ya aprobó el Senado, la ley de soberanía sobre Malvinas y el régimen de biocombustibles. El oficialismo necesita 129 votos; la oposición de Unión por la Patria, la izquierda y la Coalición Cívica anticipó rechazo a la reforma electoral.",
-      "angulo": "Define las reglas de la elección de 2027, nacional y porteña.",
-      "fuentes": [
-        {"n": "A24", "u": "https://www.a24.com/politica/diputados-sesionara-el-miercoles-debatir-la-reforma-electoral-la-ley-soberania-y-biocombustibles-n1625014"},
-        {"n": "Perfil", "u": "https://www.perfil.com/politica/diputados-el-gobierno-logro-firmar-dictamen-para-suspender-las-paso-y-ficha-limpia-aT40q5x6pL3Q"},
-        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/09/diputados-abrira-las-sesiones-extraordinarias-con-la-suspension-de-las-paso-y-la-ley-malvinas-como-temas-principales/"}
-      ]
-    },
-    {
-      "id": "senado-presupuesto-2027-jueves",
-      "titulo": "Senado: el jueves 17 se vota el Presupuesto 2027 con el acuerdo de fondos universitarios",
-      "categoria": "Política",
-      "fecha": "14/12",
-      "intensidad": "alta",
-      "cercania": "alta",
-      "resumen": "El oficialismo llega al recinto con un dictamen que redujo la partida universitaria votada en Diputados tras negociar con los rectores. Si hay cambios, el proyecto vuelve a la Cámara baja.",
-      "angulo": "Es la votación que cierra el financiamiento universitario del año próximo.",
-      "fuentes": [
-        {"n": "Tiempo Argentino", "u": "https://tiempoar.com.ar/ta_article/hubo-acuerdo-con-las-universidades-y-bullrich-aprovecho-para-volver-a-diferenciarse-de-milei"},
-        {"n": "Forbes Argentina", "u": "https://www.forbesargentina.com/today/presupuesto-2027-gobierno-consiguio-dictamen-senado-buscara-aprobarlo-proxima-semana-n104383"}
-      ]
-    },
-    {
-      "id": "inflacion-noviembre-1-5",
-      "titulo": "La inflación de noviembre fue 1,5%, la más baja de la gestión junto con mayo de 2025",
-      "categoria": "Política",
-      "fecha": "15/12",
-      "intensidad": "alta",
-      "cercania": "media",
-      "resumen": "El INDEC informó una suba de precios de 1,5% en noviembre, frente al 2,2% de octubre; acumula 28,3% en el año y 31,9% interanual. Milei y Caputo destacaron el dato y la baja de la inflación núcleo.",
-      "angulo": "Marco para las discusiones salariales docentes y los aranceles de la práctica privada.",
-      "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/economia/2026/12/15/milei-y-caputo-celebraron-el-dato-de-inflacion-de-noviembre-es-la-mas-baja-desde-mayo-de-2020/"}
-      ]
-    },
-    {
-      "id": "ciudad-ley-malvinas-escuelas",
-      "titulo": "Ciudad: la Legislatura hizo obligatoria la enseñanza de la causa Malvinas en todas las escuelas porteñas",
-      "categoria": "Política",
-      "fecha": "15/12",
-      "intensidad": "baja",
-      "cercania": "media",
-      "resumen": "La ley se aprobó por unanimidad en la última sesión ordinaria y alcanza a escuelas públicas y privadas de todos los niveles. El Ministerio de Educación porteño tiene 90 días para reglamentarla, con aplicación prevista desde el ciclo 2027 e instancias de capacitación docente.",
-      "angulo": "Cambio curricular en la Ciudad con impacto en la formación docente.",
-      "fuentes": [
-        {"n": "El Argentino", "u": "https://elargentino.com.ar/politica/15/12/2026/la-ciudad-hizo-obligatoria-la-ensenanza-de-la-causa-malvinas-en-las-escuelas/"}
-      ]
-    },
-    {
-      "id": "femicidios-emergencia-provincias",
-      "titulo": "Violencia de género: organizaciones reclaman la emergencia en Santa Fe y Salta avanza en prorrogar la suya",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "14/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "En Santa Fe, organizaciones insisten en declarar la emergencia porque el Ejecutivo solo incluyó su propio proyecto en extraordinarias. En Salta, comisiones del Senado provincial dictaminaron la prórroga por dos años. El último informe de MuMaLá contó 266 femicidios entre enero y el 20 de noviembre, uno cada 29 horas.",
-      "angulo": "Contexto para el trabajo clínico y docente sobre violencias y para la agenda de equidad.",
+      "resumen": "En la última sesión ordinaria se adecuó la normativa porteña a la baja de la edad de imputabilidad, con 57 votos y sin dictamen de comisión. También se amplió el fuero laboral a 80 juzgados y se creó una instancia de conciliación laboral obligatoria.",
+      "angulo": "El régimen penal juvenil abre preguntas sobre abordajes psicosociales con adolescentes en la Ciudad.",
       "fuentes": [
-        {"n": "Página/12", "u": "https://www.pagina12.com.ar/2026/12/14/violencia-de-genero-insistimos-una-y-otra-vez-estamos-en-emergencia/"},
-        {"n": "El Tintero de Salta", "u": "https://eltinterodesalta.com/contenido/11352/subieron-93-las-denuncias-y-el-senado-avanza-con-la-emergencia-por-violencia-de-"},
-        {"n": "Diario Mendoza", "u": "https://www.diariomendoza.com.ar/sociedad/femicidios-argentina-2026-asesinaron-una-mujer-cada-29-horas-ya-hay-266-victimas-n186528"}
+        {"n": "Letra P", "u": "https://www.letrap.com.ar/politica/la-legislatura-portena-cerro-el-ano-la-sancion-del-regimen-penal-juvenil-y-la-ampliacion-del-fuero-laboral-n5428929"},
+        {"n": "Perfil", "u": "https://perfil.com/politica/aprobaron-el-presupuesto-2027-en-la-ciudad-con-acuerdo-del-pro-y-la-libertad-avanza-y-rechazo-del-peronismo-a8Oq03u7chH4"}
       ]
     },
     {
-      "id": "liderazgo-femenino-millennials-brecha",
-      "titulo": "Liderazgo femenino: perfiles de líderes jóvenes y datos que muestran un freno en el acceso a la alta dirección",
+      "id": "wcd-decada-mujeres-directorios",
+      "titulo": "Women Corporate Directors cumplió diez años en el país: las mujeres en directorios pasaron de 9% a 18,38%",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "16/12",
+      "intensidad": "baja",
+      "cercania": "alta",
+      "resumen": "La red que impulsa la llegada de mujeres a los directorios de empresas hizo un balance de su década en la Argentina. Empezó con 12 integrantes y hoy suma más de 160, y en su formación creció la participación de varones.",
+      "angulo": "Caso concreto de mentoría y red entre pares para hablar de acceso a puestos de decisión.",
+      "fuentes": [
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/economia/negocios/cumplieron-una-decada-de-trabajo-para-que-mas-mujeres-lleguen-a-los-puestos-de-decision-de-las-nid16122026/"}
+      ]
+    },
+    {
+      "id": "femicidios-268-victimas-2026",
+      "titulo": "Violencia de género: 268 víctimas fatales en once meses y reclamos de emergencia en provincias",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "02/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "El observatorio de La Casa del Encuentro registró 268 víctimas fatales entre enero y noviembre, con más de 300 hijas e hijos que quedaron sin madre. Organizaciones de Santa Fe siguen reclamando que se declare la emergencia.",
+      "angulo": "Contexto para el trabajo clínico y docente sobre violencias y para la agenda de equidad.",
+      "fuentes": [
+        {"n": "Perfil", "u": "https://perfil.com/sociedad/violencia-de-genero-en-la-era-milei-268-victimas-fatales-desfinanciamiento-y-leyes-que-no-se-cumplen-aNMFp1U7HD6Y"},
+        {"n": "Página/12", "u": "https://www.pagina12.com.ar/2026/12/14/violencia-de-genero-insistimos-una-y-otra-vez-estamos-en-emergencia/"}
+      ]
+    },
+    {
+      "id": "mujeres-alta-direccion-retroceso",
+      "titulo": "Liderazgo femenino: la presencia de mujeres en la alta dirección registra su primera baja en una década",
       "categoria": "Liderazgo de mujeres",
       "fecha": "09/12",
       "intensidad": "baja",
       "cercania": "alta",
-      "resumen": "Ohlalá repasó trayectorias de seis líderes millennials argentinas. En paralelo, el informe Women in Business 2026 de Grant Thornton registró que la presencia de mujeres en la alta dirección bajó al 32,9%, la primera caída en una década, y que ellas tienen menos acceso a patrocinadores.",
-      "angulo": "Insumo directo para mentoría y para hablar de barreras en el camino al liderazgo.",
+      "resumen": "El informe Women in Business de Grant Thornton marcó una caída de mujeres en la alta dirección y menos acceso a patrocinadores. En la misma línea, el índice de Telus Health muestra mayor riesgo de salud mental en mujeres líderes.",
+      "angulo": "Insumo para mentoría y para pensar las barreras del camino al liderazgo.",
       "fuentes": [
-        {"n": "Ohlalá", "u": "https://www.somosohlala.com/lifestyle/liderazgo-femenino-6-mujeres-millennials-que-estan-cambiando-las-reglas-del-mundo-empresarial-nid09122026"},
-        {"n": "Forbes Argentina", "u": "https://www.forbesargentina.com/liderazgo/las-mujeres-estan-perdiendo-terreno-puestos-liderazgo-primera-vez-una-decada-n99997"}
+        {"n": "Forbes Argentina", "u": "https://www.forbesargentina.com/liderazgo/las-mujeres-estan-perdiendo-terreno-puestos-liderazgo-primera-vez-una-decada-n99997"},
+        {"n": "Ohlalá", "u": "https://www.somosohlala.com/lifestyle/liderazgo-femenino-6-mujeres-millennials-que-estan-cambiando-las-reglas-del-mundo-empresarial-nid09122026"}
       ]
     },
     {
-      "id": "premio-loreal-unesco-mujeres-ciencia",
-      "titulo": "Premio L'Oréal-UNESCO-CONICET: 20 años reconociendo a científicas argentinas",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "01/12",
-      "intensidad": "baja",
-      "cercania": "media",
-      "resumen": "Victoria Flexer ganó la categoría senior por su trabajo sobre recuperación de litio y agua en salmueras, y Luz María Manzo la de beca, por geoformas periglaciares en la Patagonia. En dos décadas el premio distinguió a 78 investigadoras.",
-      "angulo": "Ejemplos concretos de mujeres en ciencia para clases y espacios de mentoría.",
-      "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/america/ciencia-america/2026/12/01/por-las-mujeres-en-la-ciencia-en-una-ceremonia-historica-se-entrega-el-premio-nacional-loreal-unesco-a-investigadoras-argentinas/"},
-        {"n": "CONICET", "u": "https://www.conicet.gov.ar/premio-nacional-loreal-unesco-por-las-mujeres-en-la-ciencia-para-una-investigadora-que-busca-transformar-la-extraccion-de-litio/"}
-      ]
-    },
-    {
-      "id": "sarampion-casos-secundarios-dengue",
-      "titulo": "Sarampión: dos casos secundarios ligados al caso de Neuquén, uno en CABA; ya hay 19 casos importados de dengue",
+      "id": "sarampion-brote-neuquen-caba",
+      "titulo": "Sarampión: tres casos en la cadena de Neuquén, uno en CABA, y más de 400 contactos en seguimiento",
       "categoria": "Salud",
       "fecha": "15/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "El Boletín Epidemiológico Nacional sumó un residente porteño que compartió el vuelo con el caso índice y una enfermera de Neuquén que lo atendió. Salud envió 5.000 dosis de triple viral a Neuquén y prevé 30.000 más; los 19 casos de dengue confirmados tienen antecedente de viaje.",
-      "angulo": "Señal de alerta sobre coberturas de vacunación y vigilancia en la Ciudad.",
+      "resumen": "Salud de la Nación confirmó dos contagios ligados a un caso importado de México: una mujer de CABA y una enfermera neuquina. Las provincias refuerzan el pedido de completar la triple viral antes de viajar.",
+      "angulo": "Alerta sobre coberturas de vacunación en la Ciudad, útil para espacios educativos y de salud.",
       "fuentes": [
-        {"n": "ADN País", "u": "https://adnpais.com/notas/105992-Sarampion-y-dengue-en-Argentina-confirman-nuevos-casos-y-refuerzan-vacunas"},
-        {"n": "Todo Jujuy", "u": "https://www.todojujuy.com/alerta-sanitaria-sarampion-argentina-14-provincias-monitoreo-y-mas-400-personas-seguimiento-n300023"}
+        {"n": "Sitio Andino", "u": "https://www.sitioandino.com.ar/salud/nuevos-contagios-sarampion-el-pais-mendoza-refuerza-el-pedido-vacunacion-n5735598"},
+        {"n": "ADN País", "u": "https://adnpais.com/notas/105992-Sarampion-y-dengue-en-Argentina-confirman-nuevos-casos-y-refuerzan-vacunas"}
       ]
     },
     {
-      "id": "garrahan-sabotaje-gremios",
-      "titulo": "Garrahan: las autoridades investigan un posible sabotaje y ATE rechaza la acusación",
+      "id": "garrahan-sabotaje-sin-pruebas",
+      "titulo": "Garrahan: Lugones habló de posible sabotaje pero admitió que no hay pruebas; ATE lo rechaza",
       "categoria": "Salud",
       "fecha": "15/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "La dirección del hospital y el Ministerio de Salud analizan si una serie de roturas e inundaciones fueron deliberadas y lo vinculan con sanciones por una toma de 2025. Los gremios, encabezados por ATE, rechazaron la insinuación.",
-      "angulo": "Termómetro del conflicto en el principal hospital pediátrico del país.",
+      "resumen": "Tras filtraciones e inundaciones en áreas del hospital, el ministro difundió la sospecha y prometió investigar. Trabajadores atribuyen los problemas a obras mal hechas y denuncian falta de personal y sanciones a quienes protestan, entre ellas una psiquiatra.",
+      "angulo": "Conflicto en el principal hospital pediátrico del país, con impacto en equipos de salud mental infantojuvenil.",
       "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/14/nuevo-conflicto-en-el-hospital-garrahan-las-autoridades-denunciaron-un-posible-sabotaje-contra-las-instalaciones/"},
-        {"n": "El Argentino", "u": "https://elargentino.com.ar/politica/14/12/2026/el-garrahan-investiga-si-hubo-sabotajes-y-ate-cuestiona-la-sospecha/"},
-        {"n": "Hace Instantes", "u": "https://www.haceinstantes.com/noticias/2026/12/15/219742-autoridades-del-garrahan-advierten-sobre-actos-de-sabotaje-en-las-instalaciones"}
+        {"n": "Tiempo Argentino", "u": "https://www.tiempoar.com.ar/ta_article/lugones-denuncio-posibles-actos-de-sabotaje-en-el-garrahan-pero-admitio-que-no-hay-pruebas/"},
+        {"n": "Tiempo Argentino", "u": "https://www.tiempoar.com.ar/ta_article/denuncian-que-las-autoridades-del-garrahan-prohibieron-el-ingreso-a-una-psiquiatra-por-protestar/"}
       ]
     },
     {
-      "id": "vih-medicamentos-alto-costo",
-      "titulo": "Salud: bajan los diagnósticos de VIH y se endurecen los criterios del programa de medicamentos de alto costo",
+      "id": "dengue-super-nino-alerta",
+      "titulo": "Dengue: especialistas advierten que el \"Súper Niño\" puede favorecer otra temporada fuerte",
       "categoria": "Salud",
-      "fecha": "05/12",
+      "fecha": "06/12",
       "intensidad": "baja",
       "cercania": "baja",
-      "resumen": "El ministro Lugones presentó datos de VIH y cambios en el acceso a medicamentos de alto costo y en la investigación clínica.",
-      "angulo": "Cambios en programas sanitarios nacionales que pueden afectar a pacientes.",
+      "resumen": "Lluvias e inundaciones pueden multiplicar los criaderos del mosquito en el verano. Un estudio con donantes de sangre sugiere que la circulación real del virus fue muy superior a los casos notificados, aunque los autores piden cautela.",
+      "angulo": "Anticipa la agenda sanitaria del verano y la prevención en la Ciudad.",
       "fuentes": [
-        {"n": "BAE Negocios", "u": "https://www.baenegocios.com/saludybienestar/lugones-presento-nuevas-medidas-sobre-vih-medicamentos-e-investigacion-clinica/"}
+        {"n": "Ámbito", "u": "https://ambito.com/el-super-nino-enciende-las-alarmas-el-riesgo-una-nueva-expansion-del-dengue-argentina-n6353055"}
       ]
     }
   ],
   "menciones": [],
   "sinMenciones": "No encontré menciones nuevas de Karen Borensztein en medios ni redes públicas en los últimos días.",
-  "busquedas": [],
+  "busquedas": [
+    {"t": "tiempo de mañana", "v": 500000},
+    {"t": "16 de diciembre", "v": 50000},
+    {"t": "arosa sociedad cultural contra atlético de madrid", "v": 20000},
+    {"t": "mauro icardi", "v": 20000},
+    {"t": "campeón", "v": 20000},
+    {"t": "napoli - fiorentina", "v": 10000},
+    {"t": "psg", "v": 10000},
+    {"t": "daniel rossi", "v": 10000},
+    {"t": "indio solari", "v": 5000},
+    {"t": "el niño", "v": 5000}
+  ],
   "cobertura": {
-    "incluye": ["Medios nacionales (Infobae, La Nación, Perfil, Página/12, Tiempo Argentino, Forbes Argentina, A24, El Litoral y medios provinciales)", "Fuentes oficiales y universitarias (Boletín Epidemiológico Nacional, CONICET)", "Menciones públicas de tu nombre"],
-    "falta": ["Búsquedas en alza de Google Argentina (hoy no se pudo leer el feed)", "Tendencias de X por hora", "Tus redes propias (Instagram, LinkedIn, X)", "TikTok"]
+    "incluye": [
+      "Medios nacionales (Infobae, La Nación, Perfil, Página/12, Tiempo Argentino, Ámbito, A24, Letra P, Noticias Argentinas, Forbes Argentina, La Capital y medios provinciales)",
+      "Fuentes oficiales y universitarias (Congreso, Ministerio de Salud vía Boletín Epidemiológico, CIN)",
+      "Búsquedas en alza de Google Argentina",
+      "Menciones públicas de tu nombre"
+    ],
+    "falta": [
+      "Tendencias de X por hora",
+      "Tus redes propias (Instagram, LinkedIn, X)",
+      "TikTok"
+    ]
   }
 }
