@@ -1,215 +1,323 @@
 {
-  "fecha": "2026-12-19",
-  "actualizado": "Sábado 19 de diciembre de 2026, 06:55",
+  "fecha": "2026-12-20",
+  "actualizado": "Domingo 20 de diciembre de 2026, 06:55",
   "temas": [
     {
-      "id": "universidades-9-3-billones-salarios-enero",
-      "titulo": "Universidades: Diputados define el martes los $9,3 billones y el 90% iría a salarios desde enero",
+      "id": "universidades-recomposicion-34-enero",
+      "titulo": "Universidades: si Diputados sanciona el martes, los salarios docentes podrían subir hasta 34% en enero",
       "categoria": "Psicología y docencia",
       "fecha": "18/12",
       "intensidad": "alta",
       "cercania": "alta",
-      "resumen": "El Presupuesto 2027 que volvió del Senado fija $9,3 billones para las universidades, por debajo de los $11 billones que había votado Diputados. Según lo acordado con los rectores, nueve de cada diez pesos adicionales irían a recomponer salarios desde enero, con giro directo a cada casa de estudios y control parlamentario.",
-      "angulo": "Define cuánto podría recuperar su salario docente en la UBA a partir de enero; la votación final es el martes 22.",
+      "resumen": "El acuerdo entre el Gobierno y el CIN fija $9,3 billones para las universidades dentro del Presupuesto 2027. Los gremios esperan una recomposición de entre 30% y 34% para docentes y nodocentes desde enero, a definirse en paritarias.",
+      "angulo": "Impacta directo en su salario como docente de la UBA; la votación definitiva es el martes 22.",
       "fuentes": [
-        {"n": "El Liberal", "u": "https://www.elliberal.com.ar/nota/101507/2026/12/presupuesto-2027--el-oficialismo-confia-en-lograr-la-sancion-definitiva-el-martes-22"},
-        {"n": "Examedia", "u": "https://www.examedia.com.ar/portada/post/88452017"}
+        {
+          "n": "MDZ",
+          "u": "https://www.mdzol.com/politica/2026/12/18/el-acuerdo-por-el-presupuesto-2027-abrio-la-expectativa-de-una-recomposicion-salarial-universitaria-2003063.html"
+        },
+        {
+          "n": "FM 89.9",
+          "u": "https://fm899.com.ar/los-salarios-de-los-docentes-universitarios-tendran-una-recomposicion-del-34-si-se-aprueba-el-presupuesto-2027/"
+        }
       ]
     },
     {
-      "id": "salud-mental-reforma-fuera-ultima-sesion",
-      "titulo": "La reforma de la Ley de Salud Mental no figura en la última sesión del año en Diputados",
-      "categoria": "Psicología y docencia",
-      "fecha": "18/12",
-      "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "El temario de la sesión del martes 22 incluye Presupuesto, Súper RIGI, cabotaje, juego ilegal y mercado de carbono, pero no el proyecto que modifica la Ley 26.657, que tiene media sanción del Senado. Desde la Casa Rosada anticipan una segunda tanda de extraordinarias en febrero.",
-      "angulo": "Indica que el debate sobre la reforma pasaría a 2027, lo que da margen a las entidades profesionales para seguir incidiendo.",
-      "fuentes": [
-        {"n": "Parlamentario", "u": "https://www.parlamentario.com/2026/12/18/con-los-cambios-en-el-presupuesto-y-el-super-rigi-diputados-va-al-recinto-por-ultima-vez-en-el-ano/"},
-        {"n": "El Diario del Fin del Mundo", "u": "https://www.eldiariodelfindelmundo.com/noticias/2026/12/17/119133-preocupacion-por-la-reforma-de-la-ley-de-salud-mental"}
-      ]
-    },
-    {
-      "id": "fiestas-mesa-familiar-psicologo",
-      "titulo": "Fiestas y mesa familiar: un psicólogo propone poner límites antes del encuentro",
-      "categoria": "Psicología y docencia",
-      "fecha": "18/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "El psicólogo Alejandro Schujman sugiere no forzar la asistencia a reuniones que generan sufrimiento, acordar de antemano temas a evitar y no intentar resolver conflictos de años en pocos días. También plantea que las tradiciones familiares pueden cambiarse sin romper vínculos.",
-      "angulo": "Tema que suele aparecer en consulta en estas semanas y que circula en medios masivos.",
-      "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/salud/2026/12/18/navidad-y-ano-nuevo-las-recomendaciones-de-un-psicologo-para-evitar-discusiones-en-la-mesa-familiar/"},
-        {"n": "Rosario3", "u": "https://www.rosario3.com/informaciongeneral/entre-los-balances-personales-y-la-mesa-navidena-el-impacto-del-fin-de-ano-en-la-salud-mental-y-la-importancia-de-poner-limites-20261217-0023.html"}
-      ]
-    },
-    {
-      "id": "colegio-psicologos-entre-rios-asamblea",
-      "titulo": "Entre Ríos: críticas en el Colegio de Psicólogos por la asamblea anual pendiente",
+      "id": "gremios-universitarios-critican-acuerdo-cin",
+      "titulo": "Gremios docentes cuestionan que el acuerdo universitario se cerró sin los sindicatos",
       "categoria": "Psicología y docencia",
       "fecha": "17/12",
-      "intensidad": "baja",
-      "cercania": "media",
-      "resumen": "Tras la suspensión de la asamblea del 29 de noviembre por fallas en la plataforma de votación electrónica, el Consejo convocó a una prueba técnica sin decisiones vinculantes. Exautoridades y matriculados cuestionan la demora, ya que el estatuto exige realizar la asamblea en tiempo.",
-      "angulo": "Muestra los desafíos del voto a distancia en la vida institucional de los colegios profesionales.",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "Docentes y nodocentes hicieron un paro nacional contra el Presupuesto 2027 y sectores gremiales objetan que el CIN pactó con el Gobierno sin su participación. Sostienen que la partida queda por debajo del piso de $11 billones que pedían los rectores.",
+      "angulo": "Anticipa el clima de las paritarias de enero y posibles medidas al inicio del ciclo lectivo 2027.",
       "fuentes": [
-        {"n": "APF Digital", "u": "https://www.apfdigital.com.ar/noticias/2026/12/17/483355-criticas-en-el-colegio-de-psicologos-convocan-a-probar-la-plataforma-de-votacion-mientras-sigue-pendiente-la-asamblea"}
+        {
+          "n": "Examedia",
+          "u": "https://www.examedia.com.ar/portada/post/88431435"
+        },
+        {
+          "n": "MDZ",
+          "u": "https://www.mdzol.com/politica/2026/12/18/el-acuerdo-por-el-presupuesto-2027-abrio-la-expectativa-de-una-recomposicion-salarial-universitaria-2003063.html"
+        }
       ]
     },
     {
-      "id": "diputados-sesion-22-presupuesto-super-rigi",
-      "titulo": "Diputados sesiona el martes 22 para cerrar el Presupuesto 2027 y el Súper RIGI",
+      "id": "mesa-navidena-limites-asertivos",
+      "titulo": "Mesa navideña: psiquiatras recomiendan límites breves y asertivos ante preguntas incómodas",
+      "categoria": "Psicología y docencia",
+      "fecha": "20/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "Especialistas de INECO explican que el cansancio, el alcohol, el calor y los balances de fin de año bajan la regulación emocional. Proponen detectar la activación, no responder en caliente y sostener frases cortas para poner límites.",
+      "angulo": "Tema típico de consulta en diciembre; sirve como disparador para pacientes o para divulgación.",
+      "fuentes": [
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/salud/2026/12/20/como-evitar-discusiones-en-la-mesa-navidena-que-hacer-ante-preguntas-incomodas/"
+        }
+      ]
+    },
+    {
+      "id": "salud-mental-reforma-queda-para-2027",
+      "titulo": "La reforma de la Ley de Salud Mental, con media sanción del Senado, queda para 2027",
+      "categoria": "Psicología y docencia",
+      "fecha": "18/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "El proyecto que flexibiliza criterios de internación no entró en la última sesión del año de Diputados. Colegios y trabajadores de salud mental mantienen su rechazo y reclaman recursos para aplicar la ley vigente.",
+      "angulo": "Afecta de lleno la práctica clínica; conviene seguir si el Gobierno lo incluye en extraordinarias.",
+      "fuentes": [
+        {
+          "n": "Parlamentario",
+          "u": "https://www.parlamentario.com/2026/12/18/con-los-cambios-en-el-presupuesto-y-el-super-rigi-diputados-va-al-recinto-por-ultima-vez-en-el-ano/"
+        },
+        {
+          "n": "El Diario del Fin del Mundo",
+          "u": "https://www.eldiariodelfindelmundo.com/noticias/2026/12/17/119133-preocupacion-por-la-reforma-de-la-ley-de-salud-mental"
+        },
+        {
+          "n": "BVC Noticias",
+          "u": "https://bvcnoticias.com.ar/2026/12/profesionales-de-la-salud-mental-rechazan-la-reforma-de-la-ley-y-convocan-a-una-jornada-en-plaza-rivadavia/"
+        }
+      ]
+    },
+    {
+      "id": "diputados-martes-presupuesto-super-rigi",
+      "titulo": "Diputados vota el martes 22 la sanción definitiva del Presupuesto 2027 y el Súper RIGI",
+      "categoria": "Política",
+      "fecha": "18/12",
+      "intensidad": "alta",
+      "cercania": "alta",
+      "resumen": "Ambos proyectos volvieron del Senado con cambios, entre ellos el pacto con los rectores. El oficialismo confía en cerrar el año con la sanción definitiva en la sesión de las 15.",
+      "angulo": "Es la ley que define los fondos universitarios y sanitarios de 2027.",
+      "fuentes": [
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/politica/2026/12/18/el-oficialismo-busca-sancionar-el-presupuesto-2027-y-el-super-rigi-en-diputados-el-martes/"
+        },
+        {
+          "n": "elDiarioAR",
+          "u": "https://www.eldiarioar.com/politica/senado-aprobo-presupuesto-2027-pacto-universidades-ley-regresa-diputados_1_13745428.html"
+        }
+      ]
+    },
+    {
+      "id": "milei-cadena-nacional-martes",
+      "titulo": "Milei prepara una cadena nacional de cierre de año para el martes a las 20:30",
+      "categoria": "Política",
+      "fecha": "20/12",
+      "intensidad": "alta",
+      "cercania": "media",
+      "resumen": "El Gobierno mantiene en reserva el contenido del mensaje, que buscaría destacar la baja de la inflación y las reformas aprobadas, en medio de internas en el oficialismo. Desde la oposición se remarcan el empleo y los resultados del año.",
+      "angulo": "Puede traer anuncios con impacto en educación o salud; coincide con la votación del Presupuesto.",
+      "fuentes": [
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/politica/2026/12/20/entre-el-misterio-el-revanchismo-y-las-internas-milei-prepara-su-ultimo-mensaje-del-ano/"
+        },
+        {
+          "n": "El Destape",
+          "u": "http://www.eldestapeweb.com/politica/arbolito-tape-bosque-milei-cierra-buenas-noticias-ano-gran-fracaso-20261220000530"
+        }
+      ]
+    },
+    {
+      "id": "paro-cgt-lunes-21",
+      "titulo": "Paro de la CGT de cuatro horas el lunes 21, con demoras en accesos a la Ciudad",
       "categoria": "Política",
       "fecha": "18/12",
       "intensidad": "alta",
       "cercania": "media",
-      "resumen": "Martín Menem convocó a sesión el martes a las 15 para tratar los cambios del Senado al Presupuesto y al Súper RIGI, además de otros proyectos. El lunes 21 se reúnen las comisiones de Presupuesto e Industria para dictaminar.",
-      "angulo": "Es la última sesión del año y de ella depende el marco presupuestario de 2027 para universidades y salud.",
+      "resumen": "La central obrera endureció la medida con protestas en accesos y rutas nacionales y presentó un balance crítico de tres años de gestión. Habrá servicios afectados en transporte, bancos y recolección.",
+      "angulo": "Afecta la movilidad en la Ciudad el lunes; útil para reprogramar consultas o actividades.",
       "fuentes": [
-        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/diputados-sesionara-el-martes-para-tratar-el-presupuesto-2027-y-el-super-rigi_a6b25bbc9384cc2f57cd39b47"},
-        {"n": "Parlamentario", "u": "https://www.parlamentario.com/2026/12/18/con-los-cambios-en-el-presupuesto-y-el-super-rigi-diputados-va-al-recinto-por-ultima-vez-en-el-ano/"}
+        {
+          "n": "La Nación",
+          "u": "https://www.lanacion.com.ar/sociedad/la-cgt-endurece-el-paro-del-21-de-diciembre-habra-demoras-en-accesos-de-la-ciudad-y-rutas-nacionales-nid18122026/"
+        },
+        {
+          "n": "Perfil",
+          "u": "https://www.perfil.com/politica/paro-de-cuatro-horas-el-lunes-21-la-cgt-presento-un-balance-critico-de-los-tres-anos-del-gobierno-de-milei-azq2i2t0nfM3"
+        }
       ]
     },
     {
-      "id": "milei-cadena-nacional-paro-cgt",
-      "titulo": "Paro de la CGT el lunes 21 y cadena nacional de Milei el martes 22",
+      "id": "caba-subte-colectivos-enero",
+      "titulo": "Ciudad: subte y colectivos porteños suben entre 3,2% y 3,8% desde enero",
       "categoria": "Política",
-      "fecha": "18/12",
-      "intensidad": "alta",
-      "cercania": "media",
-      "resumen": "La CGT hará un paro nacional de cuatro horas el lunes y ATE uno de 24 horas, en rechazo a la política económica. Milei hablará en cadena nacional el martes a las 20.30, el mismo día en que Diputados vota el Presupuesto.",
-      "angulo": "Dos días que pueden alterar traslados y actividades, y marcar el tono político del cierre de año.",
-      "fuentes": [
-        {"n": "La Nación", "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-defender-la-propiedad-es-terminar-con-la-inflacion-dijo-el-nid18122026/"},
-        {"n": "Ámbito", "u": "https://www.ambito.com/politica/caba-intimo-los-gremios-que-garanticen-los-servicios-minimos-el-paro-la-cgt-n6357601"}
-      ]
-    },
-    {
-      "id": "caba-servicios-minimos-paro",
-      "titulo": "Ciudad: Jorge Macri intimó a los gremios a garantizar servicios mínimos durante el paro",
-      "categoria": "Política",
-      "fecha": "18/12",
+      "fecha": "17/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "Una resolución porteña exige cubrir el 50% del servicio en cada línea de subte, premetro y colectivos que circulan solo en la Ciudad, y el 75% de la recolección de residuos. La medida se apoya en el decreto 230/2026 y en la ley de modernización laboral.",
-      "angulo": "Afecta cómo se moverá el lunes en la Ciudad y muestra la aplicación local de la nueva normativa laboral.",
+      "resumen": "El Gobierno porteño ajustará las tarifas por inflación más un 2% adicional; el subte pasaría de $1966 a $2034 con SUBE registrada. El porcentaje final se define la semana de Navidad.",
+      "angulo": "Agenda de la Ciudad que impacta en traslados cotidianos de estudiantes y docentes.",
       "fuentes": [
-        {"n": "Ámbito", "u": "https://www.ambito.com/politica/caba-intimo-los-gremios-que-garanticen-los-servicios-minimos-el-paro-la-cgt-n6357601"},
-        {"n": "Minuto Uno", "u": "https://www.minutouno.com/sociedad/paro-del-lunes-la-ciudad-intimo-los-gremios-garantizar-servicios-minimos-subtes-y-colectivos-n6357591"}
+        {
+          "n": "La Nación",
+          "u": "https://www.lanacion.com.ar/sociedad/aumentan-los-colectivos-y-el-subte-en-el-amba-cuanto-costara-viajar-desde-enero-de-2027-nid17122026/"
+        },
+        {
+          "n": "Infoban",
+          "u": "https://www.infoban.com.ar/16/12/2026/subas-de-enero-2027-en-la-ciudad-subte-arriba-de-2-000-y-multas-de-hasta-150-000-sin-telepase/"
+        }
       ]
     },
     {
-      "id": "caba-subte-f-adjudicacion",
-      "titulo": "Ciudad: la línea F del subte se adjudicaría a un consorcio argentino-chino",
-      "categoria": "Política",
-      "fecha": "18/12",
-      "intensidad": "media",
-      "cercania": "baja",
-      "resumen": "La oferta ganadora ronda los u$s1.590 millones, por encima del presupuesto oficial original, y el Gobierno porteño busca firmar el contrato antes de fin de año. La obra, de 9,8 km entre Barracas y Palermo, empezaría a comienzos de 2027 y demandaría unos siete años.",
-      "angulo": "Obra emblemática de la gestión de Jorge Macri de cara a las elecciones porteñas de 2027.",
-      "fuentes": [
-        {"n": "Ámbito", "u": "https://www.ambito.com/informacion-general/caba-adjudicara-la-construccion-del-subte-f-un-consorcio-argentino-chino-mas-us1580-millones-n6357171"}
-      ]
-    },
-    {
-      "id": "onu-abstencion-violencia-mujeres",
-      "titulo": "Argentina se abstuvo en la ONU en una resolución contra la violencia hacia mujeres y niñas",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "18/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "En la Asamblea General, Argentina fue uno de siete países que se abstuvieron en la resolución para prevenir y eliminar la violencia contra mujeres y niñas. La Cancillería había objetado la definición de \"género\" incluida en el texto.",
-      "angulo": "Cierra el debate de esta semana sobre la posición argentina en agenda de género a nivel internacional.",
-      "fuentes": [
-        {"n": "Página/12", "u": "https://www.pagina12.com.ar/2026/12/17/argentina-no-apoyo-una-resolucion-en-la-onu-para-prevenir-y-eliminar-la-violencia-contra-las-mujeres/"},
-        {"n": "El Argentino", "u": "https://elargentino.com.ar/politica/16/12/2026/violencia-contra-las-mujeres-la-argentina-quiso-acotar-genero-y-no-pudo/"}
-      ]
-    },
-    {
-      "id": "ahora-que-si-nos-ven-281-victimas",
-      "titulo": "Ahora Que Sí Nos Ven: 281 víctimas fatales de violencia de género en once meses",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "18/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "El observatorio, junto con UNDelta, registró 281 muertes entre enero y noviembre, una cada 29 horas, cifra que ya supera la de todo el año anterior. Casi 300 niñas y niños quedaron sin su madre.",
-      "angulo": "Dato actualizado para clases o intervenciones sobre violencia de género y sus efectos en infancias.",
-      "fuentes": [
-        {"n": "Página/12", "u": "https://www.pagina12.com.ar/2026/12/18/la-violencia-machista-se-profundiza-en-11-meses/"}
-      ]
-    },
-    {
-      "id": "catamarca-colegio-psicologos-presidenta",
-      "titulo": "Catamarca: Romina Olmos asumió como presidenta del Colegio de Psicólogos",
+      "id": "wcd-premio-ejecutiva-del-ano",
+      "titulo": "WCD Argentina distinguió a Marcela Romero como Ejecutiva del Año en su décima edición",
       "categoria": "Liderazgo de mujeres",
       "fecha": "16/12",
       "intensidad": "baja",
       "cercania": "media",
-      "resumen": "La licenciada Romina Olmos reemplaza a Javier Godoy al frente del colegio profesional catamarqueño. Se comprometió a sostener una gestión de puertas abiertas, en línea con la Ley de Salud Mental y los derechos humanos, y a sumar convenios para la matrícula.",
-      "angulo": "Una mujer asume la conducción de una entidad de su propia profesión; posible contacto o caso para hablar de liderazgo.",
+      "resumen": "Women Corporate Directors premió a la CEO de Schneider Electric para la región y dio menciones a Laura Gé por su trayectoria y a María Julia Bearzi por equidad de género en el ámbito empresarial.",
+      "angulo": "Referentes y redes de mentoría femenina en puestos de decisión, útiles para su línea de liderazgo de mujeres.",
       "fuentes": [
-        {"n": "El Esquiú", "u": "https://www.elesquiu.com/sociedad/2026/12/16/el-colegio-de-psicologos-cuenta-con-nueva-presidenta-607316.html"}
+        {
+          "n": "KhanList (nota de La Nación)",
+          "u": "https://khanlist.com/story/wcd-2026-las-mujeres-elegidas-en-la-10-edicion-del-66c091ac"
+        }
       ]
     },
     {
-      "id": "jujuy-hospitales-demanda-40",
-      "titulo": "Jujuy: la demanda en hospitales públicos subió hasta 40% en el año",
-      "categoria": "Salud",
-      "fecha": "18/12",
+      "id": "femicidios-2026-mumala",
+      "titulo": "Femicidios: un caso cada 29 horas en 2026 y preocupación por la Línea 144 en el Presupuesto",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "16/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "El ministro de Salud jujeño, José Manzur, atribuyó el aumento a la crisis económica, a recortes en programas nacionales como Remediar e Incluir y a pacientes con obra social o PAMI que terminan en el sistema público. La provincia destina unos $400 millones mensuales a cubrir esos faltantes.",
-      "angulo": "Ejemplo concreto de cómo la presión sobre el sistema público se traslada a las provincias.",
+      "resumen": "El observatorio de MuMaLá contabilizó 266 femicidios hasta el 20 de noviembre, la cifra más alta desde 2020, y la mayoría ocurrió en la vivienda de la víctima. Organizaciones alertan por los fondos para la asistencia en 2027.",
+      "angulo": "Dato de contexto sobre violencia de género y recursos de asistencia, cruzado con su práctica clínica.",
       "fuentes": [
-        {"n": "El Tribuno de Jujuy", "u": "https://eltribunodejujuy.com/informacion-general/2026-12-18-0-0-0-la-demanda-en-los-hospitales-subio-entre-38-y-40"}
+        {
+          "n": "NEA Hoy",
+          "u": "https://neahoy.com/2026/12/16/argentina-registro-un-femicidio-cada-29-horas-en-2026-la-violencia-de-genero-no-da-tregua/"
+        },
+        {
+          "n": "C5N",
+          "u": "https://www.c5n.com/sociedad/alarmante-2026-hubo-un-femicidio-cada-29-horas-y-ya-son-266-las-victimas-violencia-genero-n254989"
+        },
+        {
+          "n": "El Destape",
+          "u": "http://www.eldestapeweb.com/sociedad/dato-2026-encendio-alarmas-femicidios-pasa-linea-144-presupuesto-2027-20261214161349"
+        }
       ]
     },
     {
-      "id": "ops-balance-salud-americas-2026",
-      "titulo": "La OPS repasó los hechos de salud de 2026 en las Américas: sarampión, dengue y suicidio juvenil",
+      "id": "paro-ate-hospitales-guardias",
+      "titulo": "Paro del lunes: hospitales públicos con guardias mínimas y atención de urgencias",
       "categoria": "Salud",
-      "fecha": "18/12",
+      "fecha": "17/12",
       "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "El balance destaca que Bolivia, México y Estados Unidos perdieron el estatus de eliminación del sarampión, la caída regional del dengue con focos en la región andina y un estudio que muestra un aumento del 38% en la tasa de suicidio de 10 a 24 años entre 2000 y 2021.",
-      "angulo": "Contexto regional útil que cruza salud pública y salud mental adolescente.",
+      "cercania": "media",
+      "resumen": "ATE se suma a la medida de la CGT del 21 de diciembre, por lo que los hospitales funcionarán con esquema de guardia y prioridad para urgencias.",
+      "angulo": "Útil para anticipar demoras en derivaciones o turnos de pacientes en el sistema público.",
       "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/salud/2026/12/18/los-10-acontecimientos-que-marcaron-la-salud-de-las-americas-en-2026-del-brote-de-sarampion-a-la-prevencion-del-vih/"},
-        {"n": "ConsultorSalud", "u": "https://consultorsalud.com/salud-en-las-americas-2026-balance-ops"}
+        {
+          "n": "El Destape",
+          "u": "http://www.eldestapeweb.com/sociedad/paro-ate-21-diciembre-pasara-hospitales-20261217103005"
+        }
       ]
     },
     {
-      "id": "posadas-vacunacion-dengue-fiebre-amarilla",
-      "titulo": "Posadas abre puntos de vacunación contra dengue y fiebre amarilla para el verano",
+      "id": "vacunas-2027-donacion-organos",
+      "titulo": "Salud distribuye las vacunas del primer trimestre 2027 y celebra un récord de donación de órganos",
       "categoria": "Salud",
-      "fecha": "18/12",
-      "intensidad": "baja",
-      "cercania": "baja",
-      "resumen": "El municipio habilitó tres centros para la vacuna contra el dengue y diez para fiebre amarilla, con DNI y carnet de vacunación. Recomienda combinarla con la eliminación de criaderos y el uso de repelente.",
-      "angulo": "Señal de cómo las provincias del norte se preparan para una temporada con alerta por El Niño.",
+      "fecha": "16/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "El Ministerio informó que las provincias recibirán entre diciembre y la primera semana de enero las dosis del Calendario Nacional para el arranque de 2027 y que avanza la compra de antigripales. También destacó una tasa récord de donantes por segundo año.",
+      "angulo": "Contexto de programas sanitarios y vacunación para el verano.",
       "fuentes": [
-        {"n": "Prensa Mercosur", "u": "https://prensamercosur.org/2026/12/18/argentina-posadas-habilita-centros-de-salud-para-vacunarse-contra-el-dengue-y-la-fiebre-amarilla/"}
+        {
+          "n": "BAE Negocios",
+          "u": "https://www.baenegocios.com/saludybienestar/salud-confirmo-un-record-historico-de-donacion-de-organos-y-anuncio-la-distribucion-de-vacunas-para-2027/"
+        }
+      ]
+    },
+    {
+      "id": "desinformacion-salud-redes",
+      "titulo": "Desinformación sanitaria: alertan por curas milagrosas y consejos de IA en redes",
+      "categoria": "Salud",
+      "fecha": "19/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "Especialistas advierten que influencers y chatbots difunden promesas absolutas y tratamientos sin evidencia, que apelan al miedo y la ansiedad y pueden demorar consultas.",
+      "angulo": "Se cruza con la salud mental: ansiedad, alimentación rígida y búsqueda de soluciones rápidas.",
+      "fuentes": [
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/salud/2026/12/19/la-salud-se-volvio-viral-los-riesgos-de-los-consejos-y-las-curas-milagrosas-en-redes/"
+        }
+      ]
+    },
+    {
+      "id": "sarampion-dengue-vigilancia",
+      "titulo": "Sarampión y dengue: nuevos casos confirmados y pedido de completar esquemas de vacunación",
+      "categoria": "Salud",
+      "fecha": "15/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "El Ministerio de Salud confirmó dos nuevos casos de sarampión, con foco en Neuquén, y casos de dengue mayormente importados, y reforzó la vigilancia antes del verano.",
+      "angulo": "Tema sanitario de temporada con impacto en escuelas y universidades.",
+      "fuentes": [
+        {
+          "n": "Misiones Online",
+          "u": "https://misionesonline.net/2026/12/15/dos-nuevos-casos-de-sarampion/"
+        },
+        {
+          "n": "El Destape",
+          "u": "http://www.eldestapeweb.com/sociedad/alerta-sanitaria-confirman-nuevos-casos-dengue-argentina-encienden-alarmas-brote-sarampion-neuquen-20261215143009"
+        }
       ]
     }
   ],
   "menciones": [],
   "sinMenciones": "No encontré menciones nuevas de Karen Borensztein en medios ni redes públicas en los últimos días.",
   "busquedas": [
-    {"t": "andoni", "v": 100000},
-    {"t": "néstor lópez periodista", "v": 50000},
-    {"t": "kick", "v": 50000},
-    {"t": "asignación universal por hijo", "v": 50000},
-    {"t": "lecce - inter", "v": 20000},
-    {"t": "tagliafico", "v": 10000},
-    {"t": "brian sarmiento", "v": 10000},
-    {"t": "pensión", "v": 10000},
-    {"t": "bayern - werder bremen", "v": 10000},
-    {"t": "momo", "v": 5000}
+    {
+      "t": "river plate - belgrano",
+      "v": 1000000
+    },
+    {
+      "t": "deportivo madryn - colón",
+      "v": 200000
+    },
+    {
+      "t": "luis landriscina",
+      "v": 100000
+    },
+    {
+      "t": "posiciones de fc barcelona contra real sociedad",
+      "v": 50000
+    },
+    {
+      "t": "boda",
+      "v": 20000
+    },
+    {
+      "t": "manchester city - hull city",
+      "v": 20000
+    },
+    {
+      "t": "liverpool - tottenham",
+      "v": 20000
+    },
+    {
+      "t": "villa crespo",
+      "v": 10000
+    },
+    {
+      "t": "river vs boca",
+      "v": 10000
+    },
+    {
+      "t": "a que hora es la despedida de tevez",
+      "v": 5000
+    }
   ],
   "cobertura": {
     "incluye": [
-      "Medios nacionales (La Nación, Infobae, Página/12, Ámbito, Noticias Argentinas, Parlamentario, Minuto Uno) y regionales (El Liberal, El Tribuno de Jujuy, APF Digital, El Esquiú, Rosario3)",
+      "Medios nacionales (La Nación, Infobae, Página/12, Perfil, El Destape, elDiarioAR, C5N, MDZ, BAE Negocios, Parlamentario) y regionales (Misiones Online, NEA Hoy, BVC Noticias, El Diario del Fin del Mundo)",
       "Fuentes oficiales y universitarias",
       "Búsquedas en alza de Google Argentina",
       "Menciones públicas de tu nombre"
