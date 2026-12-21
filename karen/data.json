@@ -1,324 +1,194 @@
 {
-  "fecha": "2026-12-20",
-  "actualizado": "Domingo 20 de diciembre de 2026, 06:55",
+  "fecha": "2026-12-21",
+  "actualizado": "Lunes 21 de diciembre de 2026, 06:55",
   "temas": [
     {
-      "id": "universidades-recomposicion-34-enero",
-      "titulo": "Universidades: si Diputados sanciona el martes, los salarios docentes podrían subir hasta 34% en enero",
-      "categoria": "Psicología y docencia",
-      "fecha": "18/12",
-      "intensidad": "alta",
-      "cercania": "alta",
-      "resumen": "El acuerdo entre el Gobierno y el CIN fija $9,3 billones para las universidades dentro del Presupuesto 2027. Los gremios esperan una recomposición de entre 30% y 34% para docentes y nodocentes desde enero, a definirse en paritarias.",
-      "angulo": "Impacta directo en su salario como docente de la UBA; la votación definitiva es el martes 22.",
-      "fuentes": [
-        {
-          "n": "MDZ",
-          "u": "https://www.mdzol.com/politica/2026/12/18/el-acuerdo-por-el-presupuesto-2027-abrio-la-expectativa-de-una-recomposicion-salarial-universitaria-2003063.html"
-        },
-        {
-          "n": "FM 89.9",
-          "u": "https://fm899.com.ar/los-salarios-de-los-docentes-universitarios-tendran-una-recomposicion-del-34-si-se-aprueba-el-presupuesto-2027/"
-        }
-      ]
-    },
-    {
-      "id": "gremios-universitarios-critican-acuerdo-cin",
-      "titulo": "Gremios docentes cuestionan que el acuerdo universitario se cerró sin los sindicatos",
-      "categoria": "Psicología y docencia",
-      "fecha": "17/12",
-      "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "Docentes y nodocentes hicieron un paro nacional contra el Presupuesto 2027 y sectores gremiales objetan que el CIN pactó con el Gobierno sin su participación. Sostienen que la partida queda por debajo del piso de $11 billones que pedían los rectores.",
-      "angulo": "Anticipa el clima de las paritarias de enero y posibles medidas al inicio del ciclo lectivo 2027.",
-      "fuentes": [
-        {
-          "n": "Examedia",
-          "u": "https://www.examedia.com.ar/portada/post/88431435"
-        },
-        {
-          "n": "MDZ",
-          "u": "https://www.mdzol.com/politica/2026/12/18/el-acuerdo-por-el-presupuesto-2027-abrio-la-expectativa-de-una-recomposicion-salarial-universitaria-2003063.html"
-        }
-      ]
-    },
-    {
-      "id": "mesa-navidena-limites-asertivos",
-      "titulo": "Mesa navideña: psiquiatras recomiendan límites breves y asertivos ante preguntas incómodas",
+      "id": "cbc-uba-ingresantes-poco-preparados",
+      "titulo": "CBC de la UBA: el 56% de los ingresantes encuestados se siente poco o nada preparado",
       "categoria": "Psicología y docencia",
       "fecha": "20/12",
       "intensidad": "media",
       "cercania": "alta",
-      "resumen": "Especialistas de INECO explican que el cansancio, el alcohol, el calor y los balances de fin de año bajan la regulación emocional. Proponen detectar la activación, no responder en caliente y sostener frases cortas para poner límites.",
-      "angulo": "Tema típico de consulta en diciembre; sirve como disparador para pacientes o para divulgación.",
+      "resumen": "Un informe del Laboratorio de Futuros del CBC, basado en una encuesta a más de 2.600 estudiantes, muestra que la mayoría de los ingresantes duda de su preparación y que su mayor desafío es organizar el tiempo y adaptarse a nuevas formas de estudio. También registra un uso extendido de la inteligencia artificial para estudiar y brechas de experiencia práctica entre egresados de escuelas públicas y privadas.",
+      "angulo": "Datos propios de la UBA sobre ansiedad por el rendimiento, expectativas y hábitos de estudio de los ingresantes, útiles para la docencia y para pensar el acompañamiento en el primer año.",
       "fuentes": [
-        {
-          "n": "Infobae",
-          "u": "https://www.infobae.com/salud/2026/12/20/como-evitar-discusiones-en-la-mesa-navidena-que-hacer-ante-preguntas-incomodas/"
-        }
+        {"n": "El Argentino", "u": "https://elargentino.com.ar/comunidad/sociedad/20/12/2026/cbc-de-la-uba-el-56-de-los-ingresantes-encuestados-se-siente-poco-preparado"}
       ]
     },
     {
-      "id": "salud-mental-reforma-queda-para-2027",
-      "titulo": "La reforma de la Ley de Salud Mental, con media sanción del Senado, queda para 2027",
+      "id": "silla-vacia-fiestas-duelo",
+      "titulo": "Fiestas y duelo: psicólogas explican el \"síndrome de la silla vacía\"",
+      "categoria": "Psicología y docencia",
+      "fecha": "20/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "Especialistas consultadas describen el dolor por la ausencia de un ser querido en Navidad y Año Nuevo, que no es un diagnóstico clínico, y advierten que la presión social por estar felices puede intensificarlo. Recomiendan respetar los tiempos de quien está de duelo y evitar frases que minimicen lo que siente.",
+      "angulo": "Tema de consulta frecuente en diciembre; sirve como insumo para la práctica clínica y para intervenciones de divulgación en fechas de alta demanda emocional.",
+      "fuentes": [
+        {"n": "Canal 26", "u": "https://www.canal26.com/bienestar-y-salud/2026/12/20/el-sindrome-de-la-silla-vacia-en-navidad-y-ano-nuevo-psicologas-nos-explican-como-afrontar-la-ausencia-de-un-ser-querido-durante-las-fiestas/"},
+        {"n": "Examedia", "u": "https://www.examedia.com.ar/portada/post/88464100"}
+      ]
+    },
+    {
+      "id": "reforma-salud-mental-2027-rechazo-profesional",
+      "titulo": "Reforma de la Ley de Salud Mental: sin tratamiento en Diputados este año y con rechazo de colegios profesionales",
       "categoria": "Psicología y docencia",
       "fecha": "18/12",
       "intensidad": "media",
       "cercania": "alta",
-      "resumen": "El proyecto que flexibiliza criterios de internación no entró en la última sesión del año de Diputados. Colegios y trabajadores de salud mental mantienen su rechazo y reclaman recursos para aplicar la ley vigente.",
-      "angulo": "Afecta de lleno la práctica clínica; conviene seguir si el Gobierno lo incluye en extraordinarias.",
+      "resumen": "La reforma impulsada por el Gobierno, con media sanción del Senado, no figura en la última sesión de Diputados del año, por lo que su debate pasa a 2027. Federaciones y colegios de psicólogos de distintas provincias sostienen su rechazo y organizan jornadas de discusión.",
+      "angulo": "Afecta directamente el marco legal de la práctica clínica; conviene seguir el calendario legislativo de 2027 y las posiciones de las entidades profesionales.",
       "fuentes": [
-        {
-          "n": "Parlamentario",
-          "u": "https://www.parlamentario.com/2026/12/18/con-los-cambios-en-el-presupuesto-y-el-super-rigi-diputados-va-al-recinto-por-ultima-vez-en-el-ano/"
-        },
-        {
-          "n": "El Diario del Fin del Mundo",
-          "u": "https://www.eldiariodelfindelmundo.com/noticias/2026/12/17/119133-preocupacion-por-la-reforma-de-la-ley-de-salud-mental"
-        },
-        {
-          "n": "BVC Noticias",
-          "u": "https://bvcnoticias.com.ar/2026/12/profesionales-de-la-salud-mental-rechazan-la-reforma-de-la-ley-y-convocan-a-una-jornada-en-plaza-rivadavia/"
-        }
+        {"n": "Parlamentario", "u": "https://www.parlamentario.com/2026/12/18/con-los-cambios-en-el-presupuesto-y-el-super-rigi-diputados-va-al-recinto-por-ultima-vez-en-el-ano/"},
+        {"n": "FEPRA", "u": "https://fepra.org.ar/manifestamos-nuestro-rechazo-a-la-reforma-de-la-ley-nacional-de-salud-mental/"},
+        {"n": "BVC Noticias", "u": "https://bvcnoticias.com.ar/2026/12/profesionales-de-la-salud-mental-rechazan-la-reforma-de-la-ley-y-convocan-a-una-jornada-en-plaza-rivadavia/"}
       ]
     },
     {
-      "id": "diputados-martes-presupuesto-super-rigi",
-      "titulo": "Diputados vota el martes 22 la sanción definitiva del Presupuesto 2027 y el Súper RIGI",
-      "categoria": "Política",
-      "fecha": "18/12",
-      "intensidad": "alta",
-      "cercania": "alta",
-      "resumen": "Ambos proyectos volvieron del Senado con cambios, entre ellos el pacto con los rectores. El oficialismo confía en cerrar el año con la sanción definitiva en la sesión de las 15.",
-      "angulo": "Es la ley que define los fondos universitarios y sanitarios de 2027.",
-      "fuentes": [
-        {
-          "n": "Infobae",
-          "u": "https://www.infobae.com/politica/2026/12/18/el-oficialismo-busca-sancionar-el-presupuesto-2027-y-el-super-rigi-en-diputados-el-martes/"
-        },
-        {
-          "n": "elDiarioAR",
-          "u": "https://www.eldiarioar.com/politica/senado-aprobo-presupuesto-2027-pacto-universidades-ley-regresa-diputados_1_13745428.html"
-        }
-      ]
-    },
-    {
-      "id": "milei-cadena-nacional-martes",
-      "titulo": "Milei prepara una cadena nacional de cierre de año para el martes a las 20:30",
+      "id": "paro-cgt-ate-21-diciembre",
+      "titulo": "Hoy paro de la CGT de 10 a 14 y paro de ATE de 24 horas; la Ciudad exige servicios mínimos",
       "categoria": "Política",
       "fecha": "20/12",
       "intensidad": "alta",
       "cercania": "media",
-      "resumen": "El Gobierno mantiene en reserva el contenido del mensaje, que buscaría destacar la baja de la inflación y las reformas aprobadas, en medio de internas en el oficialismo. Desde la oposición se remarcan el empleo y los resultados del año.",
-      "angulo": "Puede traer anuncios con impacto en educación o salud; coincide con la votación del Presupuesto.",
+      "resumen": "La CGT realiza un cese de actividades de cuatro horas y ATE un paro nacional de todo el día, con anuncios de nuevas medidas desde el martes. El gobierno porteño intimó por resolución a garantizar al menos la mitad del transporte público y tres cuartos de la recolección de residuos.",
+      "angulo": "Impacta en la movilidad y la agenda del día en la Ciudad, y marca el clima de conflicto gremial de cierre de año.",
       "fuentes": [
-        {
-          "n": "Infobae",
-          "u": "https://www.infobae.com/politica/2026/12/20/entre-el-misterio-el-revanchismo-y-las-internas-milei-prepara-su-ultimo-mensaje-del-ano/"
-        },
-        {
-          "n": "El Destape",
-          "u": "http://www.eldestapeweb.com/politica/arbolito-tape-bosque-milei-cierra-buenas-noticias-ano-gran-fracaso-20261220000530"
-        }
+        {"n": "Filo.news", "u": "https://www.filo.news/noticia/2026/12/20/el-gobierno-porteno-intimo-a-garantizar-servicios-minimos-durante-el-paro-de-la-cgt-y-ate-anuncio-una-huelga-de-24-horas"},
+        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/paro-de-la-cgt--el-gobierno-porteno-exigio-mantener-el-50--del-transporte-y-el-75--de-la-recoleccion_a6b27f097ce720c7505bfdced"},
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/sociedad/la-cgt-endurece-el-paro-del-21-de-diciembre-habra-demoras-en-accesos-de-la-ciudad-y-rutas-nacionales-nid18122026/"}
       ]
     },
     {
-      "id": "paro-cgt-lunes-21",
-      "titulo": "Paro de la CGT de cuatro horas el lunes 21, con demoras en accesos a la Ciudad",
+      "id": "diputados-sesion-martes-presupuesto-rigi",
+      "titulo": "Diputados sesiona el martes a las 15 para cerrar el Presupuesto 2027 y el Súper RIGI",
       "categoria": "Política",
-      "fecha": "18/12",
+      "fecha": "20/12",
+      "intensidad": "alta",
+      "cercania": "alta",
+      "resumen": "La sesión especial tratará los cambios que el Senado introdujo al Presupuesto 2027, que incluyen el aumento de fondos para universidades, y al Súper RIGI. En el temario también figuran la ley contra el juego ilegal, el mercado de carbono y un régimen de cabotaje.",
+      "angulo": "De la sanción depende la recomposición del financiamiento universitario y de los salarios docentes para 2027.",
+      "fuentes": [
+        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/diputados-sesionara-el-martes-para-tratar-el-presupuesto-2027-y-el-super-rigi_a6b25bbc9384cc2f57cd39b47"},
+        {"n": "Parlamentario", "u": "https://www.parlamentario.com/2026/12/18/con-los-cambios-en-el-presupuesto-y-el-super-rigi-diputados-va-al-recinto-por-ultima-vez-en-el-ano/"}
+      ]
+    },
+    {
+      "id": "agenda-cierre-ano-gobierno-cadena",
+      "titulo": "Semana de cierre: entrevistas de Milei, Senado con el acuerdo comercial con EE.UU. y cadena nacional el martes",
+      "categoria": "Política",
+      "fecha": "20/12",
       "intensidad": "alta",
       "cercania": "media",
-      "resumen": "La central obrera endureció la medida con protestas en accesos y rutas nacionales y presentó un balance crítico de tres años de gestión. Habrá servicios afectados en transporte, bancos y recolección.",
-      "angulo": "Afecta la movilidad en la Ciudad el lunes; útil para reprogramar consultas o actividades.",
+      "resumen": "El Presidente da hoy una entrevista televisiva y el martes, mientras el Senado trata el acuerdo comercial con Estados Unidos y Diputados el Presupuesto, emitirá a las 20:30 una cadena nacional de balance cuyo contenido no se anticipó. El miércoles tiene prevista otra entrevista en streaming.",
+      "angulo": "Concentra las definiciones políticas nacionales de la semana y puede incluir anuncios con impacto en educación y salud.",
       "fuentes": [
-        {
-          "n": "La Nación",
-          "u": "https://www.lanacion.com.ar/sociedad/la-cgt-endurece-el-paro-del-21-de-diciembre-habra-demoras-en-accesos-de-la-ciudad-y-rutas-nacionales-nid18122026/"
-        },
-        {
-          "n": "Perfil",
-          "u": "https://www.perfil.com/politica/paro-de-cuatro-horas-el-lunes-21-la-cgt-presento-un-balance-critico-de-los-tres-anos-del-gobierno-de-milei-azq2i2t0nfM3"
-        }
+        {"n": "Perfil", "u": "https://www.perfil.com/politica/el-gobierno-cierra-el-ano-con-cadena-nacional-dos-entrevistas-y-el-presupuesto-en-diputados-aZBDm3A6BU6M"},
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/19/milei-cierra-el-ano-con-un-escenario-favorable-y-quiere-sumar-electorado-pero-aun-debe-resolver-un-factor-clave/"}
       ]
     },
     {
-      "id": "caba-subte-colectivos-enero",
-      "titulo": "Ciudad: subte y colectivos porteños suben entre 3,2% y 3,8% desde enero",
-      "categoria": "Política",
-      "fecha": "17/12",
+      "id": "femicidios-mumala-282",
+      "titulo": "MuMaLá contabiliza 282 femicidios en el país en lo que va de 2026",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "19/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "El Gobierno porteño ajustará las tarifas por inflación más un 2% adicional; el subte pasaría de $1966 a $2034 con SUBE registrada. El porcentaje final se define la semana de Navidad.",
-      "angulo": "Agenda de la Ciudad que impacta en traslados cotidianos de estudiantes y docentes.",
+      "resumen": "El observatorio de MuMaLá registró 282 femicidios entre enero y mediados de diciembre, incluidos femicidios vinculados, transtravesticidios y casos en contextos de crimen organizado. Las armas de fuego y las armas blancas son las modalidades más frecuentes.",
+      "angulo": "Dato actualizado para el debate sobre violencia de género y políticas de prevención, relevante tanto en la agenda de equidad como en la clínica.",
       "fuentes": [
-        {
-          "n": "La Nación",
-          "u": "https://www.lanacion.com.ar/sociedad/aumentan-los-colectivos-y-el-subte-en-el-amba-cuanto-costara-viajar-desde-enero-de-2027-nid17122026/"
-        },
-        {
-          "n": "Infoban",
-          "u": "https://www.infoban.com.ar/16/12/2026/subas-de-enero-2027-en-la-ciudad-subte-arriba-de-2-000-y-multas-de-hasta-150-000-sin-telepase/"
-        }
+        {"n": "Diario Chaco", "u": "https://www.diariochaco.com/701148-la-violencia-de-genero-en-cifras-siete-femicidios-en-chaco-y-282-muertes-violentas-en-el-pais"},
+        {"n": "C5N", "u": "https://www.c5n.com/sociedad/alarmante-2026-hubo-un-femicidio-cada-29-horas-y-ya-son-266-las-victimas-violencia-genero-n254989"}
       ]
     },
     {
-      "id": "wcd-premio-ejecutiva-del-ano",
-      "titulo": "WCD Argentina distinguió a Marcela Romero como Ejecutiva del Año en su décima edición",
+      "id": "paridad-tierra-del-fuego",
+      "titulo": "Tierra del Fuego: sigue sin dictamen la ley de paridad política y el colectivo de mujeres pide definirla antes de 2027",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "18/12",
+      "intensidad": "baja",
+      "cercania": "media",
+      "resumen": "La Legislatura fueguina no logra consenso para dictaminar un proyecto de paridad de género en cargos políticos, una deuda que lleva décadas. El colectivo que impulsa la ley busca que rija para las elecciones del año próximo y se esperaba un tratamiento en comisión este lunes.",
+      "angulo": "Muestra que la paridad en la representación política todavía no está garantizada en todas las provincias.",
+      "fuentes": [
+        {"n": "Página/12", "u": "https://www.pagina12.com.ar/2026/12/18/hasta-que-sea-ley/"},
+        {"n": "Ushuaia Noticias", "u": "https://www.ushuaianoticias.com/2026/12/21/paridad-de-genero-reclaman-a-la-legislatura-una-definicion-antes-de-las-elecciones-de-2027/"}
+      ]
+    },
+    {
+      "id": "wcd-decada-mujeres-directorios",
+      "titulo": "A diez años de WCD en el país, las mujeres pasaron del 9% a más del 18% en directorios",
       "categoria": "Liderazgo de mujeres",
       "fecha": "16/12",
       "intensidad": "baja",
-      "cercania": "media",
-      "resumen": "Women Corporate Directors premió a la CEO de Schneider Electric para la región y dio menciones a Laura Gé por su trayectoria y a María Julia Bearzi por equidad de género en el ámbito empresarial.",
-      "angulo": "Referentes y redes de mentoría femenina en puestos de decisión, útiles para su línea de liderazgo de mujeres.",
+      "cercania": "alta",
+      "resumen": "Women Corporate Directors repasó su primera década en la Argentina: la presencia femenina en directorios titulares se duplicó y su red pasó de una docena a más de 160 integrantes. También creció la participación masculina en sus capacitaciones.",
+      "angulo": "Cifras y experiencia de mentoría útiles para hablar de mujeres en puestos de decisión y de las brechas que persisten.",
       "fuentes": [
-        {
-          "n": "KhanList (nota de La Nación)",
-          "u": "https://khanlist.com/story/wcd-2026-las-mujeres-elegidas-en-la-10-edicion-del-66c091ac"
-        }
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/economia/negocios/cumplieron-una-decada-de-trabajo-para-que-mas-mujeres-lleguen-a-los-puestos-de-decision-de-las-nid16122026/"}
       ]
     },
     {
-      "id": "femicidios-2026-mumala",
-      "titulo": "Femicidios: un caso cada 29 horas en 2026 y preocupación por la Línea 144 en el Presupuesto",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "16/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "El observatorio de MuMaLá contabilizó 266 femicidios hasta el 20 de noviembre, la cifra más alta desde 2020, y la mayoría ocurrió en la vivienda de la víctima. Organizaciones alertan por los fondos para la asistencia en 2027.",
-      "angulo": "Dato de contexto sobre violencia de género y recursos de asistencia, cruzado con su práctica clínica.",
-      "fuentes": [
-        {
-          "n": "NEA Hoy",
-          "u": "https://neahoy.com/2026/12/16/argentina-registro-un-femicidio-cada-29-horas-en-2026-la-violencia-de-genero-no-da-tregua/"
-        },
-        {
-          "n": "C5N",
-          "u": "https://www.c5n.com/sociedad/alarmante-2026-hubo-un-femicidio-cada-29-horas-y-ya-son-266-las-victimas-violencia-genero-n254989"
-        },
-        {
-          "n": "El Destape",
-          "u": "http://www.eldestapeweb.com/sociedad/dato-2026-encendio-alarmas-femicidios-pasa-linea-144-presupuesto-2027-20261214161349"
-        }
-      ]
-    },
-    {
-      "id": "paro-ate-hospitales-guardias",
-      "titulo": "Paro del lunes: hospitales públicos con guardias mínimas y atención de urgencias",
-      "categoria": "Salud",
-      "fecha": "17/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "ATE se suma a la medida de la CGT del 21 de diciembre, por lo que los hospitales funcionarán con esquema de guardia y prioridad para urgencias.",
-      "angulo": "Útil para anticipar demoras en derivaciones o turnos de pacientes en el sistema público.",
-      "fuentes": [
-        {
-          "n": "El Destape",
-          "u": "http://www.eldestapeweb.com/sociedad/paro-ate-21-diciembre-pasara-hospitales-20261217103005"
-        }
-      ]
-    },
-    {
-      "id": "vacunas-2027-donacion-organos",
-      "titulo": "Salud distribuye las vacunas del primer trimestre 2027 y celebra un récord de donación de órganos",
-      "categoria": "Salud",
-      "fecha": "16/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "El Ministerio informó que las provincias recibirán entre diciembre y la primera semana de enero las dosis del Calendario Nacional para el arranque de 2027 y que avanza la compra de antigripales. También destacó una tasa récord de donantes por segundo año.",
-      "angulo": "Contexto de programas sanitarios y vacunación para el verano.",
-      "fuentes": [
-        {
-          "n": "BAE Negocios",
-          "u": "https://www.baenegocios.com/saludybienestar/salud-confirmo-un-record-historico-de-donacion-de-organos-y-anuncio-la-distribucion-de-vacunas-para-2027/"
-        }
-      ]
-    },
-    {
-      "id": "desinformacion-salud-redes",
-      "titulo": "Desinformación sanitaria: alertan por curas milagrosas y consejos de IA en redes",
+      "id": "vacunas-covid-remediar-2027",
+      "titulo": "Nación deja de comprar vacunas contra el COVID y extiende un año el botiquín del Remediar",
       "categoria": "Salud",
       "fecha": "19/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "Especialistas advierten que influencers y chatbots difunden promesas absolutas y tratamientos sin evidencia, que apelan al miedo y la ansiedad y pueden demorar consultas.",
-      "angulo": "Se cruza con la salud mental: ansiedad, alimentación rígida y búsqueda de soluciones rápidas.",
+      "resumen": "Según MDZ, en el último COFESA se informó que las provincias que quieran seguir vacunando contra el coronavirus deberán comprar dosis con fondos propios. Al mismo tiempo, el botiquín de transición del Remediar, con unos 22 medicamentos esenciales, se mantendrá durante 2027.",
+      "angulo": "Cambios concretos en programas sanitarios nacionales que trasladan costos a las provincias y afectan la atención primaria.",
       "fuentes": [
-        {
-          "n": "Infobae",
-          "u": "https://www.infobae.com/salud/2026/12/19/la-salud-se-volvio-viral-los-riesgos-de-los-consejos-y-las-curas-milagrosas-en-redes/"
-        }
+        {"n": "MDZ", "u": "https://www.mdzol.com/politica/2026/12/19/el-gobierno-ya-no-comprara-vacunas-contra-el-coronavirus-y-sostendra-por-un-ano-el-botiquin-del-remediar-2003379.html"},
+        {"n": "Ministerio de Salud", "u": "https://www.argentina.gob.ar/noticias/se-celebro-el-ultimo-encuentro-del-consejo-federal-de-salud-de-2026"}
       ]
     },
     {
-      "id": "sarampion-dengue-vigilancia",
-      "titulo": "Sarampión y dengue: nuevos casos confirmados y pedido de completar esquemas de vacunación",
+      "id": "paro-ate-hospitales-pami",
+      "titulo": "Paro de ATE: hospitales con guardias mínimas y PAMI y ANSES limitados a emergencias",
       "categoria": "Salud",
-      "fecha": "15/12",
-      "intensidad": "media",
+      "fecha": "20/12",
+      "intensidad": "alta",
       "cercania": "media",
-      "resumen": "El Ministerio de Salud confirmó dos nuevos casos de sarampión, con foco en Neuquén, y casos de dengue mayormente importados, y reforzó la vigilancia antes del verano.",
-      "angulo": "Tema sanitario de temporada con impacto en escuelas y universidades.",
+      "resumen": "Durante el paro de 24 horas de los estatales, los hospitales adheridos garantizarán guardias mínimas y algunos centros solo atenderán urgencias. PAMI y ANSES reducirán su atención a casos de emergencia.",
+      "angulo": "Útil para anticipar demoras en turnos y trámites de salud de pacientes durante la jornada.",
       "fuentes": [
-        {
-          "n": "Misiones Online",
-          "u": "https://misionesonline.net/2026/12/15/dos-nuevos-casos-de-sarampion/"
-        },
-        {
-          "n": "El Destape",
-          "u": "http://www.eldestapeweb.com/sociedad/alerta-sanitaria-confirman-nuevos-casos-dengue-argentina-encienden-alarmas-brote-sarampion-neuquen-20261215143009"
-        }
+        {"n": "El Destape", "u": "https://www.eldestapeweb.com/sociedad/paro-ate-lunes-21-transporte-vuelos-atencion-organismos-confirmaciones-20261220130028"},
+        {"n": "Ámbito", "u": "https://www.ambito.com/politica/paro-la-cgt-del-lunes-21-diciembre-que-servicios-se-veran-afectados-cuales-funcionaran-y-los-gremios-que-no-adhieren-la-medida-fuerza-n6357816"}
+      ]
+    },
+    {
+      "id": "ola-calor-cuidados-ninos",
+      "titulo": "Nueva ola de calor: pediatras recuerdan cómo prevenir y reconocer el golpe de calor en niños",
+      "categoria": "Salud",
+      "fecha": "21/12",
+      "intensidad": "media",
+      "cercania": "baja",
+      "resumen": "Ante el aumento de temperaturas, profesionales de la salud describen la diferencia entre agotamiento y golpe de calor y señalan como más vulnerables a los menores de cinco años y a quienes tienen enfermedades crónicas. Aconsejan hidratación y evitar el sol en las horas centrales del día.",
+      "angulo": "Mensaje de salud pública de temporada, con alerta meteorológica entre las búsquedas en alza.",
+      "fuentes": [
+        {"n": "El Liberal", "u": "https://www.elliberal.com.ar/nota/101770/2026/12/nueva-ola-de-calor--recomendaciones-para-cuidar-la-salud-de-los-ninos-en-estos-dias"},
+        {"n": "Ministerio de Salud PBA", "u": "https://www.gba.gob.ar/saludprovincia/noticias/salud_emite_recomendaciones_frente_la_ola_de_calor"}
       ]
     }
   ],
   "menciones": [],
   "sinMenciones": "No encontré menciones nuevas de Karen Borensztein en medios ni redes públicas en los últimos días.",
   "busquedas": [
-    {
-      "t": "river plate - belgrano",
-      "v": 1000000
-    },
-    {
-      "t": "deportivo madryn - colón",
-      "v": 200000
-    },
-    {
-      "t": "luis landriscina",
-      "v": 100000
-    },
-    {
-      "t": "posiciones de fc barcelona contra real sociedad",
-      "v": 50000
-    },
-    {
-      "t": "boda",
-      "v": 20000
-    },
-    {
-      "t": "manchester city - hull city",
-      "v": 20000
-    },
-    {
-      "t": "liverpool - tottenham",
-      "v": 20000
-    },
-    {
-      "t": "villa crespo",
-      "v": 10000
-    },
-    {
-      "t": "river vs boca",
-      "v": 10000
-    },
-    {
-      "t": "a que hora es la despedida de tevez",
-      "v": 5000
-    }
+    {"t": "tiempo de mañana", "v": 500000},
+    {"t": "carlos tevez", "v": 100000},
+    {"t": "asignación universal por hijo", "v": 100000},
+    {"t": "raul padovani", "v": 50000},
+    {"t": "posiciones de deportivo la coruña contra real madrid", "v": 50000},
+    {"t": "arsenal - manchester united", "v": 50000},
+    {"t": "alerta meteorológica", "v": 20000},
+    {"t": "quini 6", "v": 20000},
+    {"t": "paro 21 de diciembre", "v": 10000},
+    {"t": "hijos de tevez", "v": 10000}
   ],
   "cobertura": {
     "incluye": [
-      "Medios nacionales (La Nación, Infobae, Página/12, Perfil, El Destape, elDiarioAR, C5N, MDZ, BAE Negocios, Parlamentario) y regionales (Misiones Online, NEA Hoy, BVC Noticias, El Diario del Fin del Mundo)",
-      "Fuentes oficiales y universitarias",
+      "Medios nacionales (La Nación, Infobae, Página/12, Perfil, El Destape, Ámbito, Noticias Argentinas, Filo.news, Canal 26, C5N, MDZ, El Argentino, Parlamentario) y regionales (Diario Chaco, El Liberal, BVC Noticias, Ushuaia Noticias)",
+      "Fuentes oficiales y universitarias (Ministerio de Salud, Ministerio de Salud PBA, CBC-UBA, FEPRA)",
       "Búsquedas en alza de Google Argentina",
       "Menciones públicas de tu nombre"
     ],
