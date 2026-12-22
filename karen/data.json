@@ -1,201 +1,188 @@
 {
-  "fecha": "2026-12-21",
-  "actualizado": "Lunes 21 de diciembre de 2026, 06:55",
+  "fecha": "2026-12-22",
+  "actualizado": "Martes 22 de diciembre de 2026, 06:55",
   "temas": [
     {
-      "id": "cbc-uba-ingresantes-poco-preparados",
-      "titulo": "CBC de la UBA: el 56% de los ingresantes encuestados se siente poco o nada preparado",
+      "id": "ley-ludopatia-vigencia-juego-ilegal",
+      "titulo": "Entra en vigencia la ley de ludopatía y Diputados trata hoy una ley complementaria contra el juego ilegal",
       "categoria": "Psicología y docencia",
-      "fecha": "20/12",
+      "fecha": "22/12",
       "intensidad": "media",
       "cercania": "alta",
-      "resumen": "Un informe del Laboratorio de Futuros del CBC, basado en una encuesta a más de 2.600 estudiantes, muestra que la mayoría de los ingresantes duda de su preparación y que su mayor desafío es organizar el tiempo y adaptarse a nuevas formas de estudio. También registra un uso extendido de la inteligencia artificial para estudiar y brechas de experiencia práctica entre egresados de escuelas públicas y privadas.",
-      "angulo": "Datos propios de la UBA sobre ansiedad por el rendimiento, expectativas y hábitos de estudio de los ingresantes, útiles para la docencia y para pensar el acompañamiento en el primer año.",
+      "resumen": "Desde hoy rige la Ley 27.834 de prevención de la ludopatía y regulación del juego online, que prohíbe la publicidad de apuestas, exige verificación de identidad y crea un registro nacional de autoexclusión; varios de sus ejes dependen de una reglamentación que el Ejecutivo todavía no dictó. En la sesión de hoy, Diputados incluye un proyecto complementario contra el juego ilegal.",
+      "angulo": "Marco legal nuevo para la prevención y el abordaje clínico de las adicciones al juego, especialmente en adolescentes; útil para la práctica y para trabajar el tema en clase.",
       "fuentes": [
-        {"n": "El Argentino", "u": "https://elargentino.com.ar/comunidad/sociedad/20/12/2026/cbc-de-la-uba-el-56-de-los-ingresantes-encuestados-se-siente-poco-preparado"}
+        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/congreso-hoy--presupuesto-2027--super-rigi-y-acuerdo-con-ee-uu-_a6b2a4325eb91485e96843a24"},
+        {"n": "Conclusión", "u": "https://www.conclusion.com.ar/politica/ludopatia-a-la-espera-de-su-reglamentacionexigen-que-se-respete-el-espiritu-de-la-norma/12/2026/"}
       ]
     },
     {
-      "id": "silla-vacia-fiestas-duelo",
-      "titulo": "Fiestas y duelo: psicólogas explican el \"síndrome de la silla vacía\"",
+      "id": "presupuesto-2027-universidades-diputados",
+      "titulo": "Universidades: Diputados define hoy el Presupuesto 2027 con unos $9,3 billones para las nacionales",
       "categoria": "Psicología y docencia",
-      "fecha": "20/12",
-      "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "Especialistas consultadas describen el dolor por la ausencia de un ser querido en Navidad y Año Nuevo, que no es un diagnóstico clínico, y advierten que la presión social por estar felices puede intensificarlo. Recomiendan respetar los tiempos de quien está de duelo y evitar frases que minimicen lo que siente.",
-      "angulo": "Tema de consulta frecuente en diciembre; sirve como insumo para la práctica clínica y para intervenciones de divulgación en fechas de alta demanda emocional.",
-      "fuentes": [
-        {"n": "Canal 26", "u": "https://www.canal26.com/bienestar-y-salud/2026/12/20/el-sindrome-de-la-silla-vacia-en-navidad-y-ano-nuevo-psicologas-nos-explican-como-afrontar-la-ausencia-de-un-ser-querido-durante-las-fiestas/"},
-        {"n": "Examedia", "u": "https://www.examedia.com.ar/portada/post/88464100"}
-      ]
-    },
-    {
-      "id": "reforma-salud-mental-2027-rechazo-profesional",
-      "titulo": "Reforma de la Ley de Salud Mental: sin tratamiento en Diputados este año y con rechazo de colegios profesionales",
-      "categoria": "Psicología y docencia",
-      "fecha": "18/12",
-      "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "La reforma impulsada por el Gobierno, con media sanción del Senado, no figura en la última sesión de Diputados del año, por lo que su debate pasa a 2027. Federaciones y colegios de psicólogos de distintas provincias sostienen su rechazo y organizan jornadas de discusión.",
-      "angulo": "Afecta directamente el marco legal de la práctica clínica; conviene seguir el calendario legislativo de 2027 y las posiciones de las entidades profesionales.",
-      "fuentes": [
-        {"n": "Parlamentario", "u": "https://www.parlamentario.com/2026/12/18/con-los-cambios-en-el-presupuesto-y-el-super-rigi-diputados-va-al-recinto-por-ultima-vez-en-el-ano/"},
-        {"n": "FEPRA", "u": "https://fepra.org.ar/manifestamos-nuestro-rechazo-a-la-reforma-de-la-ley-nacional-de-salud-mental/"},
-        {"n": "BVC Noticias", "u": "https://bvcnoticias.com.ar/2026/12/profesionales-de-la-salud-mental-rechazan-la-reforma-de-la-ley-y-convocan-a-una-jornada-en-plaza-rivadavia/"}
-      ]
-    },
-    {
-      "id": "paro-cgt-ate-21-diciembre",
-      "titulo": "Hoy paro de la CGT de 10 a 14 y paro de ATE de 24 horas; la Ciudad exige servicios mínimos",
-      "categoria": "Política",
-      "fecha": "20/12",
-      "intensidad": "alta",
-      "cercania": "media",
-      "resumen": "La CGT realiza un cese de actividades de cuatro horas y ATE un paro nacional de todo el día, con anuncios de nuevas medidas desde el martes. El gobierno porteño intimó por resolución a garantizar al menos la mitad del transporte público y tres cuartos de la recolección de residuos.",
-      "angulo": "Impacta en la movilidad y la agenda del día en la Ciudad, y marca el clima de conflicto gremial de cierre de año.",
-      "fuentes": [
-        {"n": "Filo.news", "u": "https://www.filo.news/noticia/2026/12/20/el-gobierno-porteno-intimo-a-garantizar-servicios-minimos-durante-el-paro-de-la-cgt-y-ate-anuncio-una-huelga-de-24-horas"},
-        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/paro-de-la-cgt--el-gobierno-porteno-exigio-mantener-el-50--del-transporte-y-el-75--de-la-recoleccion_a6b27f097ce720c7505bfdced"},
-        {"n": "La Nación", "u": "https://www.lanacion.com.ar/sociedad/la-cgt-endurece-el-paro-del-21-de-diciembre-habra-demoras-en-accesos-de-la-ciudad-y-rutas-nacionales-nid18122026/"}
-      ]
-    },
-    {
-      "id": "diputados-sesion-martes-presupuesto-rigi",
-      "titulo": "Diputados sesiona el martes a las 15 para cerrar el Presupuesto 2027 y el Súper RIGI",
-      "categoria": "Política",
-      "fecha": "20/12",
+      "fecha": "22/12",
       "intensidad": "alta",
       "cercania": "alta",
-      "resumen": "La sesión especial tratará los cambios que el Senado introdujo al Presupuesto 2027, que incluyen el aumento de fondos para universidades, y al Súper RIGI. En el temario también figuran la ley contra el juego ilegal, el mercado de carbono y un régimen de cabotaje.",
-      "angulo": "De la sanción depende la recomposición del financiamiento universitario y de los salarios docentes para 2027.",
+      "resumen": "El Presupuesto vuelve a Diputados con los cambios del Senado, que acordó con aliados y el CIN cerca de $9,3 billones para las universidades nacionales (Diputados había votado 11 billones), con un 90% destinado a salarios y la prohibición de recortar o reasignar esos fondos durante el año. El Ministerio de Capital Humano deberá transferir trimestralmente e informar al Congreso.",
+      "angulo": "Define el financiamiento de la UBA y los salarios docentes para 2027; clave para anticipar el clima del próximo ciclo lectivo.",
       "fuentes": [
-        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/diputados-sesionara-el-martes-para-tratar-el-presupuesto-2027-y-el-super-rigi_a6b25bbc9384cc2f57cd39b47"},
-        {"n": "Parlamentario", "u": "https://www.parlamentario.com/2026/12/18/con-los-cambios-en-el-presupuesto-y-el-super-rigi-diputados-va-al-recinto-por-ultima-vez-en-el-ano/"}
+        {"n": "Parlamentario", "u": "https://www.parlamentario.com/2026/12/17/senado-se-aprobo-el-presupuesto-2027-que-regresara-con-cambios-a-diputados/"},
+        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/congreso-hoy--presupuesto-2027--super-rigi-y-acuerdo-con-ee-uu-_a6b2a4325eb91485e96843a24"}
       ]
     },
     {
-      "id": "agenda-cierre-ano-gobierno-cadena",
-      "titulo": "Semana de cierre: entrevistas de Milei, Senado con el acuerdo comercial con EE.UU. y cadena nacional el martes",
-      "categoria": "Política",
-      "fecha": "20/12",
-      "intensidad": "alta",
-      "cercania": "media",
-      "resumen": "El Presidente da hoy una entrevista televisiva y el martes, mientras el Senado trata el acuerdo comercial con Estados Unidos y Diputados el Presupuesto, emitirá a las 20:30 una cadena nacional de balance cuyo contenido no se anticipó. El miércoles tiene prevista otra entrevista en streaming.",
-      "angulo": "Concentra las definiciones políticas nacionales de la semana y puede incluir anuncios con impacto en educación y salud.",
-      "fuentes": [
-        {"n": "Perfil", "u": "https://www.perfil.com/politica/el-gobierno-cierra-el-ano-con-cadena-nacional-dos-entrevistas-y-el-presupuesto-en-diputados-aZBDm3A6BU6M"},
-        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/19/milei-cierra-el-ano-con-un-escenario-favorable-y-quiere-sumar-electorado-pero-aun-debe-resolver-un-factor-clave/"}
-      ]
-    },
-    {
-      "id": "femicidios-mumala-282",
-      "titulo": "MuMaLá contabiliza 282 femicidios en el país en lo que va de 2026",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "19/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "El observatorio de MuMaLá registró 282 femicidios entre enero y mediados de diciembre, incluidos femicidios vinculados, transtravesticidios y casos en contextos de crimen organizado. Las armas de fuego y las armas blancas son las modalidades más frecuentes.",
-      "angulo": "Dato actualizado para el debate sobre violencia de género y políticas de prevención, relevante tanto en la agenda de equidad como en la clínica.",
-      "fuentes": [
-        {"n": "Diario Chaco", "u": "https://www.diariochaco.com/701148-la-violencia-de-genero-en-cifras-siete-femicidios-en-chaco-y-282-muertes-violentas-en-el-pais"},
-        {"n": "C5N", "u": "https://www.c5n.com/sociedad/alarmante-2026-hubo-un-femicidio-cada-29-horas-y-ya-son-266-las-victimas-violencia-genero-n254989"}
-      ]
-    },
-    {
-      "id": "paridad-tierra-del-fuego",
-      "titulo": "Tierra del Fuego: sigue sin dictamen la ley de paridad política y el colectivo de mujeres pide definirla antes de 2027",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "18/12",
+      "id": "salud-mental-presupuesto-2027-acij",
+      "titulo": "Salud mental: el Presupuesto 2027 le asigna el 1,35% del gasto en salud, lejos del 10% que fija la ley",
+      "categoria": "Psicología y docencia",
+      "fecha": "17/12",
       "intensidad": "baja",
-      "cercania": "media",
-      "resumen": "La Legislatura fueguina no logra consenso para dictaminar un proyecto de paridad de género en cargos políticos, una deuda que lleva décadas. El colectivo que impulsa la ley busca que rija para las elecciones del año próximo y se esperaba un tratamiento en comisión este lunes.",
-      "angulo": "Muestra que la paridad en la representación política todavía no está garantizada en todas las provincias.",
+      "cercania": "alta",
+      "resumen": "Un informe de ACIJ calcula que el Presupuesto 2027 destina a salud mental el 1,35% del gasto sanitario nacional, frente al piso del 10% del artículo 32 de la Ley 26.657, y que el monto queda por debajo de lo ejecutado en 2025 y 2023 en términos reales. Casi la mitad de la partida va a los hospitales monovalentes Carrillo y Bonaparte.",
+      "angulo": "Dato concreto para el debate sobre la implementación de la Ley Nacional de Salud Mental y el modelo de atención comunitaria.",
       "fuentes": [
-        {"n": "Página/12", "u": "https://www.pagina12.com.ar/2026/12/18/hasta-que-sea-ley/"},
-        {"n": "Ushuaia Noticias", "u": "https://www.ushuaianoticias.com/2026/12/21/paridad-de-genero-reclaman-a-la-legislatura-una-definicion-antes-de-las-elecciones-de-2027/"}
+        {"n": "Realidad SM", "u": "https://realidadsm.com/2026/12/17/salud-mental-presupuesto-2027/"}
       ]
     },
     {
-      "id": "wcd-decada-mujeres-directorios",
-      "titulo": "A diez años de WCD en el país, las mujeres pasaron del 9% a más del 18% en directorios",
+      "id": "diputados-sesion-presupuesto-super-rigi",
+      "titulo": "Diputados sesiona a las 14 para sancionar el Presupuesto 2027 y el Súper RIGI",
+      "categoria": "Política",
+      "fecha": "22/12",
+      "intensidad": "alta",
+      "cercania": "media",
+      "resumen": "La Cámara baja adelantó una hora su sesión especial y amplió el temario a once expedientes: el Presupuesto 2027 y el Súper RIGI con los cambios del Senado, además de cabotaje, marina mercante, mercado de carbono y un régimen de incentivo a inversiones. La Libertad Avanza busca la sanción definitiva antes del cierre del año.",
+      "angulo": "Es la votación que cierra el año legislativo y fija el marco de gasto público, incluidos salud y educación.",
+      "fuentes": [
+        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/congreso-hoy--presupuesto-2027--super-rigi-y-acuerdo-con-ee-uu-_a6b2a4325eb91485e96843a24"}
+      ]
+    },
+    {
+      "id": "senado-acuerdo-comercial-eeuu",
+      "titulo": "El Senado retoma al mediodía el acuerdo de comercio e inversión con Estados Unidos",
+      "categoria": "Política",
+      "fecha": "22/12",
+      "intensidad": "media",
+      "cercania": "baja",
+      "resumen": "El Senado vuelve a tratar desde las 12 el acuerdo de comercio e inversión recíproca firmado con Estados Unidos en febrero, que había quedado pendiente la semana pasada; si se aprueba, pasa a Diputados. Sectores sindicales convocaron a protestas en contra.",
+      "angulo": "Tema central de la agenda nacional del día, con impacto en el debate político de fin de año.",
+      "fuentes": [
+        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/congreso-hoy--presupuesto-2027--super-rigi-y-acuerdo-con-ee-uu-_a6b2a4325eb91485e96843a24"},
+        {"n": "Noticias de Bariloche", "u": "https://www.noticiasdebariloche.com.ar/la-cta-bonaerense-convoca-a-un-banderazo-en-contra-del-acuerdo-de-argentina-con-ee-uu/"}
+      ]
+    },
+    {
+      "id": "milei-cadena-nacional",
+      "titulo": "Milei habla esta noche por cadena nacional a las 20.30",
+      "categoria": "Política",
+      "fecha": "22/12",
+      "intensidad": "alta",
+      "cercania": "baja",
+      "resumen": "El Presidente dará un mensaje por cadena nacional antes de Navidad, en el mismo día en que el Congreso define el Presupuesto y el acuerdo con Estados Unidos. No se adelantó si habrá anuncios económicos.",
+      "angulo": "Conviene seguirlo para estar al tanto de posibles anuncios que afecten salud, universidades o programas sociales.",
+      "fuentes": [
+        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/milei-hablara-hoy-por-cadena-nacional--hora-y-agenda-del-gobierno_a6b2a43c7eb91485e9684485e"}
+      ]
+    },
+    {
+      "id": "santilli-candidato-gobernador",
+      "titulo": "Milei confirmó a Diego Santilli como candidato a gobernador bonaerense para 2027",
+      "categoria": "Política",
+      "fecha": "22/12",
+      "intensidad": "media",
+      "cercania": "baja",
+      "resumen": "En una entrevista televisiva, el Presidente dijo que el jefe de Gabinete Diego Santilli será el candidato oficialista en la provincia de Buenos Aires. En el peronismo también se suman aspirantes, como Victoria Tolosa Paz y Juan Grabois.",
+      "angulo": "Primer movimiento fuerte hacia 2027 en el distrito más grande del país, con efectos sobre la agenda política nacional.",
+      "fuentes": [
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-hay-que-tener-una-personalidad-de-titanio-para-hacer-las-cosas-nid21122026/"}
+      ]
+    },
+    {
+      "id": "tolosa-paz-carrera-gobernacion",
+      "titulo": "Victoria Tolosa Paz se suma a la carrera por la gobernación bonaerense",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "18/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "La diputada nacional, impulsada por el Peronismo Federal, recorrerá la Costa Atlántica en el verano y se lanzaría formalmente en enero, en una interna peronista con muchos aspirantes. Es una de las pocas mujeres en una disputa dominada por candidatos varones.",
+      "angulo": "Sirve para observar la presencia de mujeres en las candidaturas ejecutivas de 2027, donde la paridad de listas no alcanza a los cargos unipersonales.",
+      "fuentes": [
+        {"n": "Letra P", "u": "https://www.letrap.com.ar/politica/victoria-tolosa-paz-tambien-se-sube-la-carrera-la-gobernacion-y-camina-la-costa-la-paso-la-mira-n5429142"},
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-hay-que-tener-una-personalidad-de-titanio-para-hacer-las-cosas-nid21122026/"}
+      ]
+    },
+    {
+      "id": "onu-violencia-mujeres-enmienda-genero",
+      "titulo": "ONU: Argentina intentó restringir la definición de \"género\" en una resolución sobre violencia contra las mujeres y no prosperó",
       "categoria": "Liderazgo de mujeres",
       "fecha": "16/12",
-      "intensidad": "baja",
-      "cercania": "alta",
-      "resumen": "Women Corporate Directors repasó su primera década en la Argentina: la presencia femenina en directorios titulares se duplicó y su red pasó de una docena a más de 160 integrantes. También creció la participación masculina en sus capacitaciones.",
-      "angulo": "Cifras y experiencia de mentoría útiles para hablar de mujeres en puestos de decisión y de las brechas que persisten.",
-      "fuentes": [
-        {"n": "La Nación", "u": "https://www.lanacion.com.ar/economia/negocios/cumplieron-una-decada-de-trabajo-para-que-mas-mujeres-lleguen-a-los-puestos-de-decision-de-las-nid16122026/"}
-      ]
-    },
-    {
-      "id": "vacunas-covid-remediar-2027",
-      "titulo": "Nación deja de comprar vacunas contra el COVID y extiende un año el botiquín del Remediar",
-      "categoria": "Salud",
-      "fecha": "19/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "Según MDZ, en el último COFESA se informó que las provincias que quieran seguir vacunando contra el coronavirus deberán comprar dosis con fondos propios. Al mismo tiempo, el botiquín de transición del Remediar, con unos 22 medicamentos esenciales, se mantendrá durante 2027.",
-      "angulo": "Cambios concretos en programas sanitarios nacionales que trasladan costos a las provincias y afectan la atención primaria.",
+      "resumen": "En la Asamblea General, la Cancillería propuso una enmienda para que \"género\" refiriera solo a varones y mujeres, pero una moción de no acción impidió debatirla. En noviembre, la resolución había sido aprobada en comisión con 175 votos y la abstención argentina.",
+      "angulo": "Muestra la posición oficial en foros internacionales sobre género, un insumo para discusiones sobre equidad y políticas públicas.",
       "fuentes": [
-        {"n": "MDZ", "u": "https://www.mdzol.com/politica/2026/12/19/el-gobierno-ya-no-comprara-vacunas-contra-el-coronavirus-y-sostendra-por-un-ano-el-botiquin-del-remediar-2003379.html"},
-        {"n": "Ministerio de Salud", "u": "https://www.argentina.gob.ar/noticias/se-celebro-el-ultimo-encuentro-del-consejo-federal-de-salud-de-2026"}
+        {"n": "El Argentino", "u": "https://elargentino.com.ar/politica/16/12/2026/violencia-contra-las-mujeres-la-argentina-quiso-acotar-genero-y-no-pudo/"}
       ]
     },
     {
-      "id": "paro-ate-hospitales-pami",
-      "titulo": "Paro de ATE: hospitales con guardias mínimas y PAMI y ANSES limitados a emergencias",
-      "categoria": "Salud",
-      "fecha": "20/12",
-      "intensidad": "alta",
-      "cercania": "media",
-      "resumen": "Durante el paro de 24 horas de los estatales, los hospitales adheridos garantizarán guardias mínimas y algunos centros solo atenderán urgencias. PAMI y ANSES reducirán su atención a casos de emergencia.",
-      "angulo": "Útil para anticipar demoras en turnos y trámites de salud de pacientes durante la jornada.",
-      "fuentes": [
-        {"n": "El Destape", "u": "https://www.eldestapeweb.com/sociedad/paro-ate-lunes-21-transporte-vuelos-atencion-organismos-confirmaciones-20261220130028"},
-        {"n": "Ámbito", "u": "https://www.ambito.com/politica/paro-la-cgt-del-lunes-21-diciembre-que-servicios-se-veran-afectados-cuales-funcionaran-y-los-gremios-que-no-adhieren-la-medida-fuerza-n6357816"}
-      ]
-    },
-    {
-      "id": "ola-calor-cuidados-ninos",
-      "titulo": "Nueva ola de calor: pediatras recuerdan cómo prevenir y reconocer el golpe de calor en niños",
+      "id": "obras-sociales-fondo-solidario",
+      "titulo": "El Gobierno habilitó unos $426.000 millones del Fondo Solidario para cubrir déficits de las obras sociales",
       "categoria": "Salud",
       "fecha": "21/12",
       "intensidad": "media",
-      "cercania": "baja",
-      "resumen": "Ante el aumento de temperaturas, profesionales de la salud describen la diferencia entre agotamiento y golpe de calor y señalan como más vulnerables a los menores de cinco años y a quienes tienen enfermedades crónicas. Aconsejan hidratación y evitar el sol en las horas centrales del día.",
-      "angulo": "Mensaje de salud pública de temporada, con alerta meteorológica entre las búsquedas en alza.",
+      "cercania": "media",
+      "resumen": "Una resolución del Ministerio de Salud permite a la Superintendencia de Servicios de Salud usar una reserva acumulada del Fondo Solidario de Redistribución para cubrir los déficits proyectados de 2026 y 2027, sin cuotas fijas por entidad. La CGT reclamaba esos fondos desde hacía meses.",
+      "angulo": "Afecta el financiamiento de las prestaciones de las obras sociales, incluidas las de salud mental, con las que trabajan muchos profesionales.",
       "fuentes": [
-        {"n": "El Liberal", "u": "https://www.elliberal.com.ar/nota/101770/2026/12/nueva-ola-de-calor--recomendaciones-para-cuidar-la-salud-de-los-ninos-en-estos-dias"},
-        {"n": "Ministerio de Salud PBA", "u": "https://www.gba.gob.ar/saludprovincia/noticias/salud_emite_recomendaciones_frente_la_ola_de_calor"}
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/21/en-otra-senal-de-distension-con-la-cgt-el-gobierno-destrabo-426000-millones-para-financiar-las-obras-sociales/"},
+        {"n": "La Brújula 24", "u": "https://www.labrujula24.com/notas/2026/12/22/gesto-hacia-la-cgt-el-gobierno-habilito-mas-de-426-mil-millones-para-las-obras-sociales-n536616/"}
+      ]
+    },
+    {
+      "id": "sarampion-dengue-nuevos-casos",
+      "titulo": "Sarampión y dengue: confirman nuevos casos y refuerzan la vacunación",
+      "categoria": "Salud",
+      "fecha": "15/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "El Ministerio de Salud confirmó dos nuevos casos de sarampión, con foco en Neuquén, y el país ya suma 19 casos de dengue al inicio de la temporada. Se reforzaron las recomendaciones de vacunación antes de las vacaciones.",
+      "angulo": "Contexto epidemiológico de verano para conversaciones sobre prevención y cobertura de vacunas.",
+      "fuentes": [
+        {"n": "Misiones Online", "u": "https://misionesonline.net/2026/12/15/dos-nuevos-casos-de-sarampion/"},
+        {"n": "Mendovoz", "u": "https://www.mendovoz.com/actualidad/nacionales/2026/12/15/confirman-nuevos-casos-de-sarampion-y-ya-suman-19-contagios-de-dengue-en-el-pais-171606.html"}
+      ]
+    },
+    {
+      "id": "cofesa-donacion-organos-vacunas-2027",
+      "titulo": "COFESA: récord de donación de órganos y distribución de vacunas para el primer trimestre de 2027",
+      "categoria": "Salud",
+      "fecha": "16/12",
+      "intensidad": "baja",
+      "cercania": "baja",
+      "resumen": "En el último Consejo Federal de Salud del año, Nación informó que el país alcanzó por segundo año consecutivo la tasa más alta de donantes de órganos de su historia. También anunció que entre diciembre y comienzos de enero las provincias recibirán las vacunas del calendario para el primer trimestre de 2027.",
+      "angulo": "Panorama de programas sanitarios nacionales y de la logística de vacunación para el año próximo.",
+      "fuentes": [
+        {"n": "BAE Negocios", "u": "https://www.baenegocios.com/saludybienestar/salud-confirmo-un-record-historico-de-donacion-de-organos-y-anuncio-la-distribucion-de-vacunas-para-2027/"}
+      ]
+    },
+    {
+      "id": "garrahan-denuncia-sabotaje",
+      "titulo": "Garrahan: las autoridades denuncian un posible sabotaje y los gremios lo rechazan",
+      "categoria": "Salud",
+      "fecha": "14/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "Tras roturas de caños e inundaciones, la conducción del hospital denunció posibles sabotajes internos y el ministro Lugones anunció sanciones si se comprueban; ATE y APyT negaron la acusación. El conflicto incluye un reclamo por la negativa de acceso a una psiquiatra infantojuvenil con larga trayectoria en el hospital.",
+      "angulo": "Sigue el conflicto en el principal hospital pediátrico del país, con un capítulo que toca a la salud mental infantojuvenil.",
+      "fuentes": [
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/14/nuevo-conflicto-en-el-hospital-garrahan-las-autoridades-denunciaron-un-posible-sabotaje-contra-las-instalaciones/"}
       ]
     }
   ],
   "menciones": [],
   "sinMenciones": "No encontré menciones nuevas de Karen Borensztein en medios ni redes públicas en los últimos días.",
-  "busquedas": [
-    {"t": "tiempo de mañana", "v": 500000},
-    {"t": "carlos tevez", "v": 100000},
-    {"t": "asignación universal por hijo", "v": 100000},
-    {"t": "raul padovani", "v": 50000},
-    {"t": "posiciones de deportivo la coruña contra real madrid", "v": 50000},
-    {"t": "arsenal - manchester united", "v": 50000},
-    {"t": "alerta meteorológica", "v": 20000},
-    {"t": "quini 6", "v": 20000},
-    {"t": "paro 21 de diciembre", "v": 10000},
-    {"t": "hijos de tevez", "v": 10000}
-  ],
+  "busquedas": [],
   "cobertura": {
-    "incluye": [
-      "Medios nacionales (La Nación, Infobae, Página/12, Perfil, El Destape, Ámbito, Noticias Argentinas, Filo.news, Canal 26, C5N, MDZ, El Argentino, Parlamentario) y regionales (Diario Chaco, El Liberal, BVC Noticias, Ushuaia Noticias)",
-      "Fuentes oficiales y universitarias (Ministerio de Salud, Ministerio de Salud PBA, CBC-UBA, FEPRA)",
-      "Búsquedas en alza de Google Argentina",
-      "Menciones públicas de tu nombre"
-    ],
-    "falta": [
-      "Tendencias de X por hora",
-      "Tus redes propias (Instagram, LinkedIn, X)",
-      "TikTok"
-    ]
+    "incluye": ["Medios nacionales (La Nación, Infobae, Noticias Argentinas, Letra P, Parlamentario, El Argentino, BAE Negocios)", "Fuentes oficiales y universitarias (Congreso, Ministerio de Salud)", "Menciones públicas de tu nombre"],
+    "falta": ["Búsquedas en alza de Google Argentina (hoy no se pudieron leer)", "Tendencias de X por hora", "Tus redes propias (Instagram, LinkedIn, X)", "TikTok"]
   }
 }
