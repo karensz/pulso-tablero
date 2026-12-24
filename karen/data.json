@@ -1,173 +1,169 @@
 {
-  "fecha": "2026-12-23",
-  "actualizado": "Miércoles 23 de diciembre de 2026, 06:55",
+  "fecha": "2026-12-24",
+  "actualizado": "Jueves 24 de diciembre de 2026, 06:55",
   "temas": [
     {
-      "id": "presupuesto-2027-ley-universidades",
-      "titulo": "Ya es ley: el Presupuesto 2027 fija $9,3 billones para las universidades nacionales",
+      "id": "onu-pide-retirar-reforma-salud-mental",
+      "titulo": "Dos relatoras de la ONU piden al Gobierno retirar la reforma de la Ley de Salud Mental",
       "categoria": "Psicología y docencia",
       "fecha": "22/12",
-      "intensidad": "alta",
+      "intensidad": "media",
       "cercania": "alta",
-      "resumen": "Diputados aceptó los cambios del Senado y sancionó el Presupuesto 2027, con una partida universitaria de $9,3 billones acordada entre el Gobierno y los rectores, por debajo de los $11 billones que la Cámara había votado en noviembre. El CIN dijo que da previsibilidad, mientras que otros sectores advierten que no compensa la pérdida salarial acumulada ni resuelve becas e investigación.",
-      "angulo": "Define el marco de financiamiento con el que la UBA y el resto de las nacionales arrancan el ciclo 2027, incluidos salarios docentes y presupuesto de cátedras.",
+      "resumen": "Las relatoras especiales sobre discapacidad y sobre derecho a la salud enviaron una comunicación al Estado argentino en la que cuestionan el proyecto con media sanción del Senado, en especial la habilitación de nuevos hospitales psiquiátricos, el cambio en el criterio de internación involuntaria y la salida de organizaciones de usuarios del Órgano de Revisión. Proponen, en cambio, evaluar cómo se aplica la Ley 26.657; el proyecto sigue pendiente en Diputados.",
+      "angulo": "Suma un argumento de derecho internacional al debate que vuelve a Diputados en 2027 y que impacta directamente en la práctica clínica y en la formación de profesionales.",
       "fuentes": [
-        {"n": "Diario Río Negro", "u": "https://www.rionegro.com.ar/politica/diputados-aprobo-el-presupuesto-2027-el-super-rigi-el-cabotaje-y-un-paquete-de-proyectos-4846032/"},
-        {"n": "A24", "u": "https://www.a24.com/politica/diputados-aprobo-el-presupuesto-2027-el-aumento-fondos-las-universidades-n1628437"},
-        {"n": "Perfil", "u": "https://www.perfil.com/politica/el-oficialismo-consiguio-aprobar-el-presupuesto-2027-en-diputados-pero-perdio-un-articulo-clave-vinculado-a-las-universidades-aMsXP9X6HTdR"}
+        {"n": "ABC Diario", "u": "https://www.abcdiario.com.ar/nacionales/2026/12/22/manicomios-por-la-puerta-de-atras-a-onu-pide-frenar-la-reforma-de-salud-mental-en-argentina-91059.html"},
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/sociedad/ley-de-salud-mental-cuales-son-los-cambios-aprobados-en-el-senado-nid30102026/"}
       ]
     },
     {
-      "id": "ludopatia-ii-vuelve-senado",
-      "titulo": "Ley contra el juego online ilegal: Diputados la modificó y vuelve al Senado",
+      "id": "salarios-universitarios-caida-real-fedun",
+      "titulo": "Informe FEDUN: los salarios universitarios acumulan una caída real del 24,8% desde 2023",
+      "categoria": "Psicología y docencia",
+      "fecha": "21/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "Un informe de FEDUN y el CIICTI calcula que los sueldos docentes universitarios perdieron casi un cuarto de su poder adquisitivo frente a noviembre de 2023 y que harían falta subas del 33% para recuperarlo. También registra una baja real del financiamiento universitario y fuertes recortes en ciencia y en el CONICET.",
+      "angulo": "Pone cifras al deterioro salarial de la docencia universitaria justo cuando se sancionó el Presupuesto 2027; útil para dimensionar la discusión paritaria que se viene.",
+      "fuentes": [
+        {"n": "El Ancasti", "u": "https://www.elancasti.com.ar/politica-y-economia/los-salarios-universitarios-acumulan-una-caida-real-del-248-el-gobierno-milei-n628366"}
+      ]
+    },
+    {
+      "id": "fiestas-soledad-personas-mayores",
+      "titulo": "Fiestas y soledad: una psicóloga explica por qué diciembre hace más visibles las ausencias",
       "categoria": "Psicología y docencia",
       "fecha": "23/12",
       "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "Diputados aprobó con cambios la llamada Ludopatía II, complementaria de la Ley 27.834: prevé bloqueo rápido de plataformas ilegales por ENACOM, baja de dominios y la prohibición de procesar pagos hacia esos sitios. Se retocaron artículos para que no recorte la ley vigente, y por eso deberá volver a la Cámara alta.",
-      "angulo": "Complementa el marco de prevención de la adicción al juego en adolescentes; sirve para la práctica clínica y para trabajarlo en clase.",
+      "cercania": "media",
+      "resumen": "En una entrevista, la psicóloga Ileana Mateo distingue entre estar solo y sentirse solo, y plantea que las fiestas no crean la soledad en las personas mayores sino que la exponen. Advierte sobre los efectos del aislamiento sostenido en la salud y destaca la necesidad de espacios comunitarios y vínculos intergeneracionales.",
+      "angulo": "Tema de consulta frecuente en estas fechas; sirve como disparador para intervenciones clínicas o de divulgación sobre duelo y aislamiento.",
       "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/23/diputados-hizo-modificaciones-a-la-ley-de-ludopatia-ii-y-debera-volver-al-senado/"},
-        {"n": "Diario Río Negro", "u": "https://www.rionegro.com.ar/politica/diputados-aprobo-el-presupuesto-2027-el-super-rigi-el-cabotaje-y-un-paquete-de-proyectos-4846032/"}
+        {"n": "Infobae", "u": "https://www.infobae.com/generacion-silver/2026/12/23/ileana-mateo-psicologa-la-navidad-y-el-ano-nuevo-no-producen-la-soledad-muchas-veces-la-hacen-visible/"},
+        {"n": "Infobae", "u": "https://www.infobae.com/salud/2026/12/10/diciembre-abrumador-diez-recomendaciones-para-frenar-el-estres-antes-de-las-fiestas/"}
       ]
     },
     {
-      "id": "salud-mental-fiestas-emergencia",
-      "titulo": "Diciembre y salud mental: alertan por el malestar en las fiestas y la falta de respuesta estatal",
-      "categoria": "Psicología y docencia",
-      "fecha": "07/12",
-      "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "Una columna en Tiempo Argentino plantea que la exigencia de celebrar en diciembre agrava el sufrimiento de quienes atraviesan crisis económicas o personales, y describe la salud mental como en condiciones de emergencia, con preocupación por el suicidio juvenil y los consumos. Sostiene que la respuesta debe ser colectiva y con presupuesto público.",
-      "angulo": "Tema estacional que suele llegar a consulta en estas semanas; útil para psicoeducación y para la mirada comunitaria que propone la Ley de Salud Mental.",
-      "fuentes": [
-        {"n": "Tiempo Argentino", "u": "https://www.tiempoar.com.ar/ta_article/la-indiferencia-tambien-enferma-diciembre-la-emergencia-en-salud-mental-y-el-festejo-como-una-forma-de-construir-lazos"}
-      ]
-    },
-    {
-      "id": "presupuesto-super-rigi-sancion",
-      "titulo": "El Congreso cerró el año con Presupuesto 2027, Súper RIGI y cabotaje sancionados",
+      "id": "corte-frena-noveno-mandato-insfran",
+      "titulo": "La Corte Suprema le cerró a Gildo Insfrán la puerta a un noveno mandato en Formosa",
       "categoria": "Política",
       "fecha": "22/12",
       "intensidad": "alta",
       "cercania": "media",
-      "resumen": "En la última sesión del año, Diputados convirtió en ley el Presupuesto 2027 (144 votos a favor, con 85 abstenciones) y el Súper RIGI para grandes inversiones (134 a 96). También salieron la ley de cabotaje y el marco del mercado de carbono, en un paquete que el oficialismo celebra como cierre legislativo favorable.",
-      "angulo": "Es la hoja de ruta fiscal de 2027 que condiciona partidas de educación, salud y programas sociales.",
+      "resumen": "Por unanimidad, la Corte declaró inconstitucional la cláusula transitoria de la Constitución formoseña reformada en 2025 que habilitaba a Insfrán a competir otra vez en 2027. El tribunal sostuvo que la reelección indefinida contradice el principio republicano.",
+      "angulo": "Reordena el mapa electoral rumbo a 2027 y reabre el debate sobre límites a las reelecciones en las provincias.",
       "fuentes": [
-        {"n": "Diario Río Negro", "u": "https://www.rionegro.com.ar/politica/diputados-aprobo-el-presupuesto-2027-el-super-rigi-el-cabotaje-y-un-paquete-de-proyectos-4846032/"},
-        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/diputados-sesiona-para-tratar-el-presupuesto-2027-y-el-super-rigi_a6b2aad03eb91485e968c6ec0"}
+        {"n": "La Nación", "u": "https://lanacion.com.ar/politica/la-corte-freno-el-intento-de-gildo-insfran-de-ir-por-su-noveno-mandato-en-formosa-nid22122026"},
+        {"n": "Perfil", "u": "https://www.perfil.com/politica/formosa-la-corte-suprema-le-cerro-a-insfran-la-puerta-a-un-noveno-mandato-aPBHx3z0cvK2"},
+        {"n": "Tiempo Argentino", "u": "https://www.tiempoar.com.ar/ta_article/la-corte-suprema-fallo-contra-insfran-y-le-impidio-postularse-para-un-noveno-mandato-como-gobernador-de-formosa"}
       ]
     },
     {
-      "id": "senado-arti-sin-quorum",
-      "titulo": "Se cayó en el Senado el acuerdo comercial con Estados Unidos por falta de quórum",
-      "categoria": "Política",
-      "fecha": "22/12",
-      "intensidad": "alta",
-      "cercania": "baja",
-      "resumen": "La Libertad Avanza no logró reunir quórum para tratar el ARTI con Estados Unidos: sin mayoría propia, no consiguió el respaldo de PRO, la UCR ni los bloques provinciales, y el peronismo no bajó al recinto. El acuerdo, que el Senado solo puede aprobar o rechazar sin cambios, quedaría para el año próximo.",
-      "angulo": "Señal de los límites del oficialismo en la Cámara alta de cara a la agenda legislativa de 2027.",
-      "fuentes": [
-        {"n": "Perfil", "u": "https://www.perfil.com/politica/el-gobierno-no-logro-quorum-para-votar-en-el-senado-el-cuestionado-acuerdo-comercial-con-estados-unidos-a5aq02L4yIfS"},
-        {"n": "Chequeado", "u": "https://chequeado.com/el-explicador/que-es-el-arti-el-acuerdo-comercial-entre-argentina-y-estados-unidos-que-tratara-el-senado/"},
-        {"n": "Infobae", "u": "https://www.infobae.com/economia/2026/12/22/que-es-el-arti-los-puntos-clave-del-acuerdo-comercial-entre-argentina-y-los-eeuu-que-trata-hoy-el-senado/"}
-      ]
-    },
-    {
-      "id": "milei-cadena-nacional-balance",
-      "titulo": "Milei hizo un balance del año por cadena nacional y habló de un \"muro\" contra la inestabilidad cambiaria",
+      "id": "ciudad-paquetes-bomba-ypf-parques",
+      "titulo": "Ciudad: Jorge Macri anunció la desarticulación del grupo acusado de enviar paquetes bomba a YPF y Parques Nacionales",
       "categoria": "Política",
       "fecha": "23/12",
       "intensidad": "alta",
       "cercania": "baja",
-      "resumen": "En su mensaje de fin de año, el Presidente repasó las leyes aprobadas en 2026 y afirmó que el país llega a 2027 con un respaldo de unos US$ 120.000 millones entre swaps, reservas e inversiones previstas. Atribuyó las dificultades del año a tensiones políticas internas y a la suba del petróleo.",
-      "angulo": "Marca el tono con el que el Gobierno encara el año electoral 2027.",
+      "resumen": "El jefe de Gobierno porteño informó en conferencia de prensa que la Policía de la Ciudad, junto al juez Ariel Lijo, detuvo a un sospechoso e identificó al presunto autor principal, que tiene pedido de captura internacional. La causa sigue bajo secreto de sumario.",
+      "angulo": "Es el tema porteño del día y refuerza la agenda de seguridad que Jorge Macri busca capitalizar de cara a 2027.",
       "fuentes": [
-        {"n": "Examedia / Derf", "u": "https://www.examedia.com.ar/portada/post/88481444"},
-        {"n": "Perfil", "u": "https://www.perfil.com/politica/milei-anuncio-una-cadena-nacional-para-el-martes-y-su-agenda-de-entrevistas-aYBpx8y2JVZX"}
+        {"n": "MDZ", "u": "https://www.mdzol.com/politica/2026/12/23/jorge-macri-anuncio-la-caida-de-una-banda-acusada-del-atentado-bomba-en-ypf-y-parques-nacionales-2004182.html"},
+        {"n": "Infobae", "u": "https://www.infobae.com/judiciales/2026/12/23/paquetes-bomba-en-ypf-y-parques-nacionales-ordenaron-la-captura-del-principal-sospechoso/"}
       ]
     },
     {
-      "id": "caba-regimen-penal-juvenil",
-      "titulo": "Ciudad: la Legislatura porteña aprobó un régimen procesal penal juvenil y la justicia laboral propia",
+      "id": "pobreza-di-tella-y-agenda-del-23",
+      "titulo": "Un informe privado ubica la pobreza urbana en 33,1% y Milei designó jueces por decreto",
       "categoria": "Política",
-      "fecha": "13/12",
-      "intensidad": "baja",
+      "fecha": "23/12",
+      "intensidad": "media",
       "cercania": "media",
-      "resumen": "En su última sesión ordinaria, la Legislatura sancionó un régimen para adolescentes de 14 a 17 años con defensa desde el inicio, intervención de la Asesoría Tutelar, mediaciones y programas socioeducativos, además de crear la justicia laboral porteña. La prisión preventiva queda limitada y con plazos máximos.",
-      "angulo": "Abre un campo de intervención para equipos psicosociales y de salud mental con adolescentes en conflicto con la ley en CABA.",
+      "resumen": "Según un relevamiento de la Universidad Torcuato Di Tella citado por Noticias Argentinas, la pobreza urbana subió 4,6 puntos interanuales. En la misma jornada, el Boletín Oficial publicó la designación de tres jueces y una defensora pública oficial.",
+      "angulo": "Dato social que contrasta con el balance oficial de fin de año y que alimentará la discusión política del verano.",
       "fuentes": [
-        {"n": "Prensa Libre", "u": "https://prensalibreonline.com.ar/buenos-aires/legislatura-portena-aprobo-justicia-laboral-regimen-penal-juvenil"},
-        {"n": "Examedia", "u": "https://www.examedia.com.ar/portada/post/88403494"}
+        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-23-de-diciembre-de-2026_a6b2b93fbedb09bb1838b4f71"}
       ]
     },
     {
-      "id": "cepal-onu-mujeres-brechas-2030",
-      "titulo": "CEPAL y ONU Mujeres: las mujeres ocupan el 36,6% de las bancas parlamentarias de la región",
+      "id": "catherine-pollard-onu-interina",
+      "titulo": "Catherine Pollard será la primera mujer al frente de la ONU, como secretaria general interina",
       "categoria": "Liderazgo de mujeres",
-      "fecha": "17/12",
+      "fecha": "23/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "La Asamblea General aprobó por aclamación que la funcionaria guyanesa asuma de forma interina desde el 1 de enero, por dos meses, ante la falta de acuerdo en el Consejo de Seguridad para elegir al sucesor de Guterres. Será la primera vez en 81 años que una mujer conduzca la organización, aunque no puede ser candidata al cargo definitivo.",
+      "angulo": "Caso concreto para pensar el techo de cristal: una mujer llega a la cima de la ONU, pero por una vía transitoria y sin opción a quedarse.",
+      "fuentes": [
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/el-mundo/la-onu-confirma-a-la-guyanesa-catherine-pollard-como-secretaria-general-interina-nid23122026/"}
+      ]
+    },
+    {
+      "id": "wcd-decada-mujeres-directorios",
+      "titulo": "Women Corporate Directors cumplió diez años en el país: las directoras titulares pasaron del 9% al 18%",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "16/12",
       "intensidad": "baja",
       "cercania": "alta",
-      "resumen": "Un informe regional sobre la Agenda 2030 muestra que solo el 15% de las metas de género avanzan al ritmo necesario. Las mujeres tienen cerca de un tercio de los cargos en cortes supremas y apenas un 22% de las alcaldías, y dedican de tres a cinco veces más tiempo que los varones al cuidado no remunerado.",
-      "angulo": "Datos actualizados sobre mujeres en puestos de decisión y carga de cuidados para clases, charlas o mentorías.",
+      "resumen": "La red que impulsa la llegada de mujeres a los directorios hizo un balance de su década en la Argentina: la proporción de directoras titulares se duplicó, aunque sigue lejos de la paridad. Sus referentes destacaron la importancia de buscar mentoras y mentores, construir redes y ganar visibilidad.",
+      "angulo": "Aporta un dato actualizado sobre mujeres en puestos de decisión y casos de mentoría útiles para su trabajo en liderazgo.",
       "fuentes": [
-        {"n": "Cimac Noticias", "u": "https://cimacnoticias.com.mx/2026/12/17/cuidados-pobreza-y-violencias-el-informe-de-cepal-y-onu-mujeres-que-muestra-las-brechas-de-genero-hacia-2030/"}
+        {"n": "La Nación", "u": "https://www.lanacion.com.ar/economia/negocios/cumplieron-una-decada-de-trabajo-para-que-mas-mujeres-lleguen-a-los-puestos-de-decision-de-las-nid16122026/"}
       ]
     },
     {
-      "id": "femicidios-2026-mumala",
-      "titulo": "Mumalá contabiliza 282 femicidios en 2026, por encima del año anterior",
+      "id": "balance-2026-violencias-de-genero",
+      "titulo": "Balance 2026: 268 femicidios hasta noviembre y crecimiento de la violencia hacia personas LGBT+",
       "categoria": "Liderazgo de mujeres",
-      "fecha": "17/12",
+      "fecha": "23/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "El observatorio de Mumalá registró 282 femicidios entre el 1 de enero y el 16 de diciembre, más que en 2025, y entre las víctimas hubo tres docentes en las últimas semanas. Organizaciones vienen advirtiendo que la Línea 144 y el programa Acompañar no tenían partidas propias en el proyecto de Presupuesto 2027.",
-      "angulo": "Contexto de violencia de género relevante para la clínica y para el debate sobre recursos públicos de prevención.",
+      "resumen": "Un balance anual que reúne datos de distintos observatorios registra 268 femicidios entre enero y noviembre, más de 300 tentativas y un fuerte aumento de los crímenes de odio contra personas LGBT+ frente a 2024. Las organizaciones advierten que los datos son preliminares.",
+      "angulo": "Sirve como panorama de cierre de año sobre violencias de género, en un contexto de recortes a programas como la Línea 144.",
       "fuentes": [
-        {"n": "Nota al Pie", "u": "https://www.notaalpie.com.ar/2026/12/17/2026-femicidios-en-argentina/"},
-        {"n": "Ahora Que Sí Nos Ven", "u": "https://ahoraquesinosven.com.ar/articles/para-prevenir-y-erradicar-se-necesita-presupuesto-linea-144-y-programa-acompanar-sin-financiamiento-en-el-presupuesto-2027"}
+        {"n": "Agencia Presentes", "u": "https://agenciapresentes.org/2026/12/23/balance-argentina-2026-se-duplico-la-violencia-hacia-lgbt/"},
+        {"n": "Tiempo Argentino", "u": "https://www.tiempoar.com.ar/ta_article/la-violencia-machista-no-baja-y-en-una-semana-hubo-cuatro-femicidios-en-la-argentina"}
       ]
     },
     {
-      "id": "sarampion-boletin-sin-casos-nuevos",
-      "titulo": "Sarampión: el Boletín Epidemiológico no registró casos nuevos en la última semana",
+      "id": "prepagas-aumentos-enero-2027",
+      "titulo": "Prepagas: los aumentos de enero de 2027 superan la inflación de noviembre",
       "categoria": "Salud",
-      "fecha": "22/12",
-      "intensidad": "media",
+      "fecha": "23/12",
+      "intensidad": "alta",
       "cercania": "media",
-      "resumen": "El país suma cuatro casos confirmados en 2026, dos de ellos vinculados al paciente de Neuquén que volvió de México, y no hubo contagios nuevos en la semana 49. Salud insiste en notificar de inmediato los cuadros de fiebre con erupción y completar los esquemas de triple viral antes de viajar.",
-      "angulo": "Recordatorio de vacunación útil para familias, estudiantes y equipos antes de las vacaciones.",
+      "resumen": "Las principales empresas de medicina prepaga subirán sus cuotas entre 1,77% y 2,95% en enero, todas por encima del 1,5% de inflación que informó el INDEC para noviembre. No hay un tope general atado al índice de precios.",
+      "angulo": "Afecta el bolsillo de pacientes y profesionales y la demanda de atención privada en el arranque de 2027.",
       "fuentes": [
-        {"n": "El Argentino", "u": "https://elargentino.com.ar/comunidad/sociedad/22/12/2026/sarampion-no-hubo-nuevos-casos-confirmados-en-la-ultima-semana/"},
-        {"n": "Cadena 3", "u": "https://www.cadena3.com/noticia/sociedad/sin-nuevos-casos-de-sarampion-en-argentina-solo-dos-vinculados-a-un-viajero_623942"}
-      ]
-    },
-    {
-      "id": "prepagas-2027-cambio-plan",
-      "titulo": "Prepagas: casi nueve de cada diez afiliados piensan cambiar o revisar su cobertura en 2027",
-      "categoria": "Salud",
-      "fecha": "15/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "Una encuesta de un cotizador de coberturas encontró que solo el 10,8% mantendría su plan sin cambios el año próximo y que el precio es el factor decisivo para la mitad de los consultados. En paralelo, ya se conocen aumentos de cuotas para enero.",
-      "angulo": "Afecta el acceso a tratamientos psicológicos por cartilla y la demanda en el sistema público.",
-      "fuentes": [
-        {"n": "iProfesional", "u": "https://www.iprofesional.com/actualidad/471639-prepagas-9-de-cada-10-afiliados-evaluan-cambiar-de-plan-por-el-precio"},
+        {"n": "Bloomberg Línea", "u": "https://www.bloomberglinea.com/latinoamerica/argentina/aumento-de-prepagas-en-enero-de-2027-cuanto-suben-las-cuotas-y-por-que-superan-la-inflacion-de-noviembre/"},
         {"n": "El Destape", "u": "https://www.eldestapeweb.com/economia/aumentos-prepagas-enero-2027-subas-encima-inflacion-pese-fallo-corte-suprema-20261222145109"}
       ]
     },
     {
-      "id": "garrahan-camas-conflicto",
-      "titulo": "Garrahan: llegan nuevas camas de terapia intensiva mientras sigue el conflicto con los gremios",
+      "id": "fondo-solidario-obras-sociales-426000-millones",
+      "titulo": "Salud liberó $426.000 millones del Fondo Solidario para cubrir el déficit de las obras sociales",
       "categoria": "Salud",
-      "fecha": "10/12",
-      "intensidad": "baja",
+      "fecha": "21/12",
+      "intensidad": "media",
       "cercania": "media",
-      "resumen": "El hospital pediátrico incorporó 30 camas eléctricas de terapia intensiva y ya suma 340 este año, dentro de un plan de renovación de salas y quirófanos. La gestión lo presenta como fruto de un reordenamiento financiero, mientras los gremios sostienen sus críticas por el ajuste.",
-      "angulo": "Caso emblemático del debate sobre financiamiento de hospitales públicos nacionales.",
+      "resumen": "Una resolución del Ministerio de Salud habilita el uso de la reserva del Fondo Solidario de Redistribución para cubrir los déficits mensuales proyectados de las obras sociales en diciembre y durante 2027. La medida se leyó como un gesto de distensión con la CGT.",
+      "angulo": "Incide en la cobertura de prestaciones de alta complejidad y discapacidad, incluidas las de salud mental, para los afiliados a obras sociales.",
       "fuentes": [
-        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/el-garrahan-recibio-30-camas-electricas-de-terapia-intensiva-y-ya-suma-340-unidades-incorporadas_a6b1b0968326e2e861e44904a"},
-        {"n": "Hospital Garrahan", "u": "https://garrahan.gov.ar/prensa/el-garrahan-recibe-un-nuevo-lote-de-30-camas-de-internacion"}
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/21/en-otra-senal-de-distension-con-la-cgt-el-gobierno-destrabo-426000-millones-para-financiar-las-obras-sociales/"}
+      ]
+    },
+    {
+      "id": "inundaciones-corrientes-sarna-dermatitis",
+      "titulo": "Crecida del Paraná: detectan casos de sarna y dermatitis en centros de evacuados de Corrientes",
+      "categoria": "Salud",
+      "fecha": "22/12",
+      "intensidad": "baja",
+      "cercania": "baja",
+      "resumen": "El ministro de Salud correntino informó casos de escabiosis y dermatitis entre personas evacuadas por la crecida del río, asociados al hacinamiento en escuelas y refugios. Aclaró que por ahora no hay un brote epidémico y que los hospitales de las zonas afectadas están en alerta.",
+      "angulo": "Muestra el impacto sanitario de la emergencia hídrica ligada a El Niño, que también condiciona la temporada de dengue.",
+      "fuentes": [
+        {"n": "Radio Sudamericana", "u": "https://www.radiosudamericana.com/nota/sociedad/354350-Salud--detectaron-casos-de-sarna-y-dermatitis-en-zonas-inundadas.htm"},
+        {"n": "Examedia", "u": "https://www.examedia.com.ar/portada/post/88478960"}
       ]
     }
   ],
@@ -176,8 +172,8 @@
   "busquedas": [],
   "cobertura": {
     "incluye": [
-      "Medios nacionales (Infobae, Perfil, Chequeado, El Destape, Noticias Argentinas, A24, Diario Río Negro, Tiempo Argentino, iProfesional, El Argentino)",
-      "Fuentes oficiales y universitarias (Congreso, Ministerio de Salud, Hospital Garrahan)",
+      "Medios nacionales (La Nación, Infobae, Perfil, Tiempo Argentino, El Destape, Noticias Argentinas, MDZ, Bloomberg Línea, El Ancasti, ABC Diario, Agencia Presentes)",
+      "Fuentes oficiales y universitarias (Corte Suprema, Ministerio de Salud, FEDUN/CIICTI, Universidad Torcuato Di Tella)",
       "Menciones públicas de tu nombre"
     ],
     "falta": [
