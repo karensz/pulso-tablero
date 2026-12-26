@@ -1,167 +1,327 @@
 {
-  "fecha": "2026-12-25",
-  "actualizado": "Viernes 25 de diciembre de 2026, 07:00",
+  "fecha": "2026-12-26",
+  "actualizado": "Sábado 26 de diciembre de 2026, 06:49",
   "temas": [
     {
-      "id": "presupuesto-2027-universidades-ley",
-      "titulo": "El Presupuesto 2027 ya es ley, con más fondos para las universidades nacionales",
+      "id": "onu-reforma-salud-mental",
+      "titulo": "Relatoras de la ONU piden al Gobierno retirar la reforma de la Ley de Salud Mental",
       "categoria": "Psicología y docencia",
-      "fecha": "23/12",
-      "intensidad": "alta",
-      "cercania": "alta",
-      "resumen": "Diputados sancionó el Presupuesto 2027 con 144 votos a favor y 85 abstenciones; prevé unos $9,7 billones para el sistema universitario, con el 90% de las partidas destinado a salarios. El CIN lo celebró como un paso que da previsibilidad, aunque aclaró que no resuelve los problemas de fondo y pidió paritarias para actualizar sueldos.",
-      "angulo": "Define el marco salarial y de funcionamiento de la UBA para 2027; falta la promulgación y la discusión paritaria docente de enero.",
-      "fuentes": [
-        {"n": "Perfil", "u": "https://www.perfil.com/politica/diputados-convirtio-en-ley-el-proyecto-de-presupuesto-2027-que-establece-con-respecto-a-las-universidades-asyT09j4pMrz"},
-        {"n": "Ámbito", "u": "https://ambito.com/politica/presupuesto-2027-las-universidades-celebraron-la-sancion-y-destaco-el-aumento-fondos-n6359207"},
-        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/22/la-camara-de-diputados-aprobo-el-super-rigi-y-el-presupuesto-2027-con-mas-fondos-para-las-universidades/"}
-      ]
-    },
-    {
-      "id": "no-disfrutar-navidad-psicologia",
-      "titulo": "Qué puede haber detrás de no querer festejar la Nochebuena, según especialistas",
-      "categoria": "Psicología y docencia",
-      "fecha": "24/12",
-      "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "Una nota con la psicóloga Soledad Dawson (Universidad Hospital Italiano) plantea que el rechazo a las fiestas puede expresar duelos, soledad, estrés o rituales ajenos, y que diciembre funciona como amplificador emocional. Enumera señales de alerta como insomnio, aislamiento marcado o desesperanza.",
-      "angulo": "Tema que suele aparecer en consulta estos días; sirve como insumo para comunicar o trabajar con pacientes la presión de fin de año.",
-      "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/salud/2026/12/24/que-significa-no-te-guste-festejar-la-nochebuena-ni-la-navidad-segun-los-especialistas-en-psicologia/"}
-      ]
-    },
-    {
-      "id": "milei-entrevista-rosemblat",
-      "titulo": "La entrevista de Pedro Rosemblat a Milei: jubilados, $LIBRA, ANDIS y un cierre tenso",
-      "categoria": "Política",
-      "fecha": "23/12",
-      "intensidad": "alta",
-      "cercania": "media",
-      "resumen": "En más de dos horas desde Casa Rosada, Milei negó la represión a jubilados, defendió a Karina Milei en el caso ANDIS y repitió que no cobró por la promoción de $LIBRA; la charla terminó de forma abrupta tras una discusión por sus insultos a Lali Espósito. La transmisión marcó récord de audiencia y generó pedidos opositores para sumar sus dichos a las causas abiertas.",
-      "angulo": "Es el hecho político más comentado de la semana y marca el tono del oficialismo de cara a 2027.",
-      "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/23/entrevista-a-milei-de-pedro-rosemblat-en-vivo-a-que-hora-es-como-verla-y-que-temas-abordara/"},
-        {"n": "La Gaceta", "u": "https://www.lagaceta.com.ar/nota/1168238/politica/entrevista-milei-rosemblat-claves-nueva-estrategia-segun-analistas-politicos.html"},
-        {"n": "El Destape", "u": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-jueves-24-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261224065416"}
-      ]
-    },
-    {
-      "id": "macri-mensaje-fin-de-ano-pro",
-      "titulo": "Macri cerró el año con respaldo a Milei: el PRO será \"garante del cambio\"",
-      "categoria": "Política",
-      "fecha": "24/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "En su mensaje de fin de año, Mauricio Macri dijo que el PRO acompañará las reformas del Gobierno pero señalará lo que haya que corregir. No anunció un acuerdo electoral con La Libertad Avanza para 2027, que sigue sin definirse.",
-      "angulo": "Anticipa cómo se ordenará la competencia en la Ciudad de Buenos Aires en 2027, donde gobierna el PRO.",
-      "fuentes": [
-        {"n": "MDZ", "u": "https://www.mdzol.com/politica/2026/12/24/macri-en-su-saludo-de-fin-de-ano-el-pro-sera-garante-del-cambio-2004471.html"},
-        {"n": "Noticias Argentinas", "u": "https://noticiasargentinas.com/politica/macri---hoy-tenemos-una-responsabilidad--defender-el-cambio--el-rumbo-y-ser-garantes-de-que-siga-adelante-_a6b2d30a9646f63353c815991"},
-        {"n": "El Destape", "u": "http://www.eldestapeweb.com/politica/mauricio-macri-cerro-ano-respaldo-rumbo-milei-mientras-acuerdo-lla-sigue-stand-by-acompanar-reformas-20261224154415"}
-      ]
-    },
-    {
-      "id": "indec-desigualdad-tercer-trimestre",
-      "titulo": "INDEC: la desigualdad de ingresos volvió a subir en el tercer trimestre",
-      "categoria": "Política",
-      "fecha": "23/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "El coeficiente de Gini pasó a 0,435, frente a 0,428 del trimestre anterior, y el decil más rico percibe 15 veces más que el más pobre. El dato se suma a mediciones privadas que registraron un alza de la pobreza en el último bimestre.",
-      "angulo": "Contexto socioeconómico que atraviesa el debate político de fin de año y la demanda en salud y salud mental.",
-      "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/economia/2026/12/23/aumento-la-desigualdad-en-el-tercer-trimestre-cual-es-la-brecha-de-ingresos-entre-el-10-mas-rico-y-el-mas-pobre/"},
-        {"n": "Rosario3", "u": "https://www.rosario3.com/informaciongeneral/la-desigualdad-en-argentina-volvio-a-crecer-el-10-mas-rico-concentra-el-324-de-los-ingresos-20261223-0058.html"}
-      ]
-    },
-    {
-      "id": "indec-brecha-ingresos-genero",
-      "titulo": "Los varones ganan en promedio un 43% más que las mujeres, según la EPH del INDEC",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "23/12",
-      "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "Con datos del tercer trimestre, el ingreso individual promedio fue de $1.510.092 para varones y $1.055.764 para mujeres. Si se mira solo la ocupación principal, la diferencia es del 29,3%.",
-      "angulo": "Dato oficial y reciente para fundamentar charlas, clases o proyectos sobre brechas de género y acceso a puestos de decisión.",
-      "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/economia/2026/12/23/aumento-la-desigualdad-en-el-tercer-trimestre-cual-es-la-brecha-de-ingresos-entre-el-10-mas-rico-y-el-mas-pobre/"},
-        {"n": "Cholila Online", "u": "https://cholilaonline.ar/2026/12/brecha-de-ingresos.html"}
-      ]
-    },
-    {
-      "id": "pollard-onu-asume-enero",
-      "titulo": "Catherine Pollard asumirá el 1 de enero como la primera mujer al frente de la ONU",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "24/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "La Asamblea General aprobó por aclamación a la diplomática guyanesa como secretaria general interina por dos meses, ante la falta de consenso en el Consejo de Seguridad para suceder a Guterres. La resolución le impide ser candidata al cargo permanente.",
-      "angulo": "Caso simbólico y a la vez acotado: útil para pensar techos de cristal y liderazgos de transición.",
-      "fuentes": [
-        {"n": "Agencia Comunas", "u": "https://agenciacomunas.com.ar/catherine-pollard-asumio-como-la-primera-mujer-al-frente-de-la-onu/"}
-      ]
-    },
-    {
-      "id": "pami-medicamentos-validacion-digital",
-      "titulo": "PAMI: desde el 1 de enero cambia la forma de retirar medicamentos en farmacias",
-      "categoria": "Salud",
-      "fecha": "24/12",
-      "intensidad": "alta",
-      "cercania": "media",
-      "resumen": "Por la Resolución 638/2026, las farmacias registrarán electrónicamente las entregas y el afiliado podrá identificarse con credencial digital, token o DNI; quien retire por otra persona necesitará una delegación digital. Habrá convivencia con el papel hasta el 30 de junio y los psicofármacos pueden tener requisitos adicionales.",
-      "angulo": "Afecta a pacientes mayores con tratamientos psicofarmacológicos y a sus familias, que pueden consultar por el trámite.",
-      "fuentes": [
-        {"n": "Ámbito", "u": "https://www.ambito.com/informacion-general/pami-cambia-la-forma-retirar-medicamentos-enero-que-deberan-presentar-los-jubilados-n6359520"},
-        {"n": "Canal 26", "u": "https://www.canal26.com/general/2026/12/12/con-dni-y-validacion-digital-asi-retiraran-los-jubilados-sus-medicamentos-de-pami-tras-la-resolucion-6382026/"}
-      ]
-    },
-    {
-      "id": "sarampion-boletin-semana-49",
-      "titulo": "Sarampión: sin casos nuevos, el país suma cuatro en el año y refuerza la vigilancia",
-      "categoria": "Salud",
       "fecha": "22/12",
-      "intensidad": "baja",
-      "cercania": "media",
-      "resumen": "El Boletín Epidemiológico Nacional mantiene cuatro casos confirmados en 2026, entre ellos dos contagios asociados al caso importado de Neuquén (uno en la Ciudad). Las notificaciones de cuadros febriles con erupción subieron desde la semana 45, y Salud recuerda que dos dosis de vacuna protegen en torno al 97%.",
-      "angulo": "Relevante por los viajes de verano y la consigna de revisar esquemas de vacunación.",
+      "intensidad": "alta",
+      "cercania": "alta",
+      "resumen": "Dos relatoras especiales de la ONU (discapacidad y derecho a la salud) enviaron una comunicación formal pidiendo retirar el proyecto que modifica la Ley 26.657, que ya tiene media sanción del Senado y espera tratamiento en Diputados. Cuestionan, entre otros puntos, que se habiliten nuevos hospitales psiquiátricos, que cambie el criterio de riesgo para internar y que se flexibilicen los controles judiciales.",
+      "angulo": "Toca de lleno la práctica clínica y la formación en salud mental; el debate en Diputados probablemente se reactive en 2027.",
       "fuentes": [
-        {"n": "Canal de las Noticias", "u": "https://www.canaldelasnoticias.com/sociedad/2026/12/22/sarampion-el-boletin-epidemiologico-no-reporto-nuevos-contagios-y-se-mantienen-e/"},
-        {"n": "Ministerio de Salud", "u": "https://www.argentina.gob.ar/salud/boletin-epidemiologico-nacional/boletines-2026"}
+        {
+          "n": "ABC Diario",
+          "u": "https://www.abcdiario.com.ar/nacionales/2026/12/22/manicomios-por-la-puerta-de-atras-a-onu-pide-frenar-la-reforma-de-salud-mental-en-argentina-91059.html"
+        },
+        {
+          "n": "Cadena 3",
+          "u": "https://www.cadena3.com/noticia/salud/dos-relatoras-de-la-onu-pidieron-retirar-el-proyecto-de-reforma-de-salud-mental_624737"
+        },
+        {
+          "n": "ACIJ",
+          "u": "https://acij.org.ar/expertas-independientes-de-la-onu-cuestionaron-la-reforma-de-la-ley-de-salud-mental-y-pidieron-al-estado-argentino-que-retire-el-proyecto/"
+        }
       ]
     },
     {
-      "id": "calor-fiestas-alimentos",
-      "titulo": "Calor en las fiestas: recomendaciones para conservar alimentos y evitar intoxicaciones",
-      "categoria": "Salud",
+      "id": "paritaria-universitaria-reclamo",
+      "titulo": "Con el Presupuesto aprobado, los gremios universitarios piden paritaria urgente",
+      "categoria": "Psicología y docencia",
       "fecha": "24/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "El Frente Sindical de las Universidades Nacionales (CONADU, CONADU Histórica, FEDUN, FATUN y otros) pidió a la Subsecretaría de Políticas Universitarias convocar ya a paritarias para saldar aumentos pendientes de 2026 y fijar una recomposición desde enero de 2027. Advierten que, si no hay respuesta, irán por la vía judicial y gremial.",
+      "angulo": "Define el salario docente universitario y el clima del arranque del ciclo lectivo 2027 en la UBA.",
+      "fuentes": [
+        {
+          "n": "Data Gremial",
+          "u": "https://www.datagremial.com/paritarias/con-presupuesto-aprobado-docentes-y-nodocentes-piden-urgente-llamado-a-la-paritaria-universitaria-20261224095300"
+        },
+        {
+          "n": "Diario Conurbano",
+          "u": "https://diarioconurbano.com.ar/principal/docentes-universitarios-reclaman-una-inmediata-convocatoria-a-paritarias/"
+        }
+      ]
+    },
+    {
+      "id": "yacobitti-rector-uba",
+      "titulo": "Emiliano Yacobitti, rector electo de la UBA para 2027-2031",
+      "categoria": "Psicología y docencia",
+      "fecha": "11/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "La Asamblea Universitaria eligió a Emiliano Yacobitti como rector, con Luis Brusco (decano de Medicina) como vicerrector. En su discurso planteó abrir diálogo con el Gobierno y que la universidad no se limite a sobrevivir sino que crezca.",
+      "angulo": "Es la nueva conducción de la universidad donde enseña; marca prioridades de gestión para los próximos cuatro años.",
+      "fuentes": [
+        {
+          "n": "Canal 26",
+          "u": "https://www.canal26.com/politica/2026/12/11/emiliano-yacobitti-fue-elegido-como-nuevo-rector-de-la-uba-no-nos-conformamos-con-que-la-universidad-sobreviva/"
+        },
+        {
+          "n": "Ushuaia Noticias",
+          "u": "https://www.ushuaianoticias.com/2026/12/15/la-uba-renovo-sus-autoridades-y-tendra-una-nueva-conduccion-hasta-2031/"
+        }
+      ]
+    },
+    {
+      "id": "diciembre-emocional",
+      "titulo": "El \"diciembre emocional\": especialistas cuestionan la felicidad obligatoria de las fiestas",
+      "categoria": "Psicología y docencia",
+      "fecha": "25/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "Notas de estos días recogen la mirada de profesionales de la salud mental sobre el malestar de fin de año, la presión por festejar y la importancia de escuchar el sufrimiento para prevenir el suicidio.",
+      "angulo": "Tema de consulta frecuente en estas semanas y buena puerta de entrada para divulgación.",
+      "fuentes": [
+        {
+          "n": "APF Digital",
+          "u": "https://www.apfdigital.com.ar/noticias/2026/12/25/484203-salud-mental-en-fin-de-ano-como-transitar-el-diciembre-emocional-sin-la-trampa-de-la-felicidad-obligatoria"
+        },
+        {
+          "n": "0223",
+          "u": "http://www.0223.com.ar/nota/2026-12-21-8-9-0-salud-mental-por-que-es-importante-escuchar-el-sufrimiento-detras-de-las-fiestas"
+        }
+      ]
+    },
+    {
+      "id": "balance-congreso-2026",
+      "titulo": "Balance legislativo: el oficialismo aprobó casi todas sus leyes clave en 2026",
+      "categoria": "Política",
+      "fecha": "26/12",
+      "intensidad": "alta",
+      "cercania": "media",
+      "resumen": "Según el repaso de Infobae, La Libertad Avanza logró sancionar reforma laboral, baja de la edad de imputabilidad, Super RIGI, reforma política (con suspensión de las PASO) y Presupuesto 2027, sin vetos presidenciales y apoyado en acuerdos con gobernadores. El principal traspié fue el acuerdo comercial con EE.UU., que quedó sin tratar en el Senado.",
+      "angulo": "Ordena el mapa de alianzas en el Congreso, clave para anticipar cómo puede avanzar la reforma de salud mental en Diputados.",
+      "fuentes": [
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/politica/2026/12/26/congreso-2026-milei-domino-la-agenda-aprobo-casi-todos-los-proyectos-clave-y-fortalecio-su-esquema-de-alianzas/"
+        }
+      ]
+    },
+    {
+      "id": "milei-mensaje-navidad-2027",
+      "titulo": "Milei cierra el año entre el triunfalismo y el reconocimiento de un 2026 \"muy duro\"",
+      "categoria": "Política",
+      "fecha": "26/12",
+      "intensidad": "alta",
+      "cercania": "baja",
+      "resumen": "En su mensaje navideño el Presidente admitió que la economía cotidiana está mal pero anticipó que 2027 será un año decisivo; en paralelo ya se discuten candidaturas y estrategia electoral, como el rol de Patricia Bullrich y Diego Santilli. Desde medios críticos se lo leyó como una nueva promesa de que lo peor ya pasó.",
+      "angulo": "Contexto general del clima político hacia el año electoral 2027.",
+      "fuentes": [
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/politica/2026/12/26/las-dos-caras-del-triunfalismo-libertario-y-el-juego-electoral-que-complejiza-milei/"
+        },
+        {
+          "n": "Página/12",
+          "u": "https://www.pagina12.com.ar/2026/12/26/milei-otra-vez-con-el-cuento-de-que-lo-peor-ya-paso/"
+        },
+        {
+          "n": "Buenos Aires Times",
+          "u": "https://www.batimes.com.ar/news/argentina/2026-has-been-a-very-tough-year-admits-milei.phtml"
+        }
+      ]
+    },
+    {
+      "id": "caba-paquetes-explosivos",
+      "titulo": "Ciudad: Jorge Macri anunció la caída de un grupo acusado de enviar paquetes explosivos",
+      "categoria": "Política",
+      "fecha": "23/12",
       "intensidad": "media",
       "cercania": "baja",
-      "resumen": "Con máximas de hasta 35 °C y tormentas en el pronóstico, autoridades sanitarias recomendaron no dejar comida fuera de la heladera más de una hora, separar crudos de cocidos y no descongelar a temperatura ambiente. Las indicaciones vuelven a valer para Año Nuevo.",
-      "angulo": "Prevención básica de salud pública para la semana de Año Nuevo.",
+      "resumen": "El jefe de Gobierno porteño informó la desarticulación de un presunto grupo vinculado a los paquetes explosivos enviados al presidente de YPF y al titular de Parques Nacionales, ambos neutralizados sin daños. Hay un detenido y un prófugo con pedido de captura internacional.",
+      "angulo": "Agenda de seguridad porteña que domina la conversación política local en el cierre del año.",
       "fuentes": [
-        {"n": "La Gaceta", "u": "https://www.lagaceta.com.ar/nota/1168320/sociedad/ola-calor-navidad-como-conservar-alimentos-evitar-intoxicaciones-este-jueves.html"}
+        {
+          "n": "elDiarioAR",
+          "u": "https://www.eldiarioar.com/politica/jorge-macri-anuncio-desarticulacion-presunto-grupo-anarcoterrorista-vinculado-envio-paquetes-explosivos_1_13757250.html"
+        },
+        {
+          "n": "Noticias Argentinas",
+          "u": "https://noticiasargentinas.com/politica/jorge-macri-anuncio-que-desarticularon-un-grupo-anarcoterrorista-vinculado-a-los-paquetes-explosivos_a6b2bfa17edb09bb183920d23"
+        },
+        {
+          "n": "MDZ",
+          "u": "https://www.mdzol.com/politica/2026/12/23/jorge-macri-anuncio-la-caida-de-una-banda-acusada-del-atentado-bomba-en-ypf-y-parques-nacionales-2004182.html"
+        }
       ]
     },
     {
-      "id": "caba-brecha-barrios-salud-educacion",
-      "titulo": "Ciudad: en la Comuna 8, casi la mitad depende solo del sistema público de salud",
+      "id": "legislatura-regimen-penal-juvenil",
+      "titulo": "Legislatura porteña: régimen penal juvenil local y ampliación de la Justicia laboral",
+      "categoria": "Política",
+      "fecha": "10/12",
+      "intensidad": "baja",
+      "cercania": "media",
+      "resumen": "En su última sesión ordinaria, la Legislatura adecuó el régimen penal juvenil (14 a 17 años) a la nueva ley nacional, limitando la prisión preventiva a casos excepcionales y creando una secretaría judicial de infancias, y aprobó la ampliación gradual del fuero laboral porteño.",
+      "angulo": "El régimen penal juvenil abre preguntas sobre abordajes psicosociales con adolescentes en la Ciudad.",
+      "fuentes": [
+        {
+          "n": "Parlamentario",
+          "u": "https://www.parlamentario.com/2026/12/10/la-legislatura-portena-cerro-el-ano-con-una-bateria-de-reformas-judiciales-ambientales-y-sociales/"
+        },
+        {
+          "n": "Prensa Libre",
+          "u": "https://prensalibreonline.com.ar/buenos-aires/legislatura-portena-aprobo-justicia-laboral-regimen-penal-juvenil"
+        }
+      ]
+    },
+    {
+      "id": "cepal-onu-mujeres-indicadores",
+      "titulo": "CEPAL y ONU Mujeres: las mujeres ocupan el 36,6% de las bancas en América Latina",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "17/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "La tercera edición del informe regional sobre indicadores de género muestra que en 2026 las mujeres tenían el 36,6% de los escaños parlamentarios, el 32,9% de los cargos en máximos tribunales y apenas el 21,9% de las alcaldías. También releva brechas en cuidados, pobreza y violencias.",
+      "angulo": "Datos recientes y comparables para hablar de mujeres en puestos de decisión.",
+      "fuentes": [
+        {
+          "n": "Cimac Noticias",
+          "u": "https://cimacnoticias.com.mx/2026/12/17/cuidados-pobreza-y-violencias-el-informe-de-cepal-y-onu-mujeres-que-muestra-las-brechas-de-genero-hacia-2030/"
+        }
+      ]
+    },
+    {
+      "id": "mumala-femicidios-2026",
+      "titulo": "MuMaLá: 282 femicidios en 2026, más que el año anterior",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "17/12",
+      "intensidad": "alta",
+      "cercania": "media",
+      "resumen": "El observatorio de MuMaLá contabilizó 282 femicidios entre el 1 de enero y el 16 de diciembre, con un aumento interanual; las armas de fuego fueron el medio más usado y 13 agresores pertenecían a fuerzas de seguridad. El informe registra además tres femicidios de trabajadoras de la educación en las últimas semanas.",
+      "angulo": "Cifra de referencia en la agenda de género para el cierre del año.",
+      "fuentes": [
+        {
+          "n": "Nota al Pie",
+          "u": "https://www.notaalpie.com.ar/2026/12/17/2026-femicidios-en-argentina/"
+        },
+        {
+          "n": "Libres del Sur",
+          "u": "https://libresdelsur.org.ar/noticias/2026-crecieron-los-femicidios-en-argentina-informe-mumala/"
+        }
+      ]
+    },
+    {
+      "id": "guardias-navidad",
+      "titulo": "Guardias en Navidad: más consultas que el año pasado en varios distritos",
       "categoria": "Salud",
-      "fecha": "24/12",
+      "fecha": "25/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "El sistema público de Quilmes atendió 280 personas en la noche del 24, un 83% más que en 2025, con siete consultas por salud mental; en Tucumán las guardias recibieron más de 2.200 pacientes. Predominaron accidentes de tránsito, heridas y descompensaciones.",
+      "angulo": "Muestra la presión sobre las guardias públicas y el peso de la salud mental en las urgencias de las fiestas.",
+      "fuentes": [
+        {
+          "n": "Prensa Mercosur",
+          "u": "https://prensamercosur.org/2026/12/25/argentina-quilmes-atendio-a-280-personas-en-la-nochebuena-un-83-mas-que-en-2025/"
+        },
+        {
+          "n": "La Gaceta",
+          "u": "https://www.lagaceta.com.ar/nota/1168465/sociedad/mas-2200-personas-fueron-atendidas-guardias-hospitales-tucuman-durante-navidad.html"
+        }
+      ]
+    },
+    {
+      "id": "cofesa-calendario-2027",
+      "titulo": "Consejo Federal de Salud: 21,3 millones de dosis para el calendario 2027 y caída de la mortalidad materna",
+      "categoria": "Salud",
+      "fecha": "15/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "En la última reunión del año del COFESA, Nación y provincias acordaron distribuir más de 21 millones de dosis del Calendario Nacional de Vacunación para 2027 y planificar la campaña antigripal desde febrero. También se presentaron estadísticas vitales 2025: la mortalidad materna bajó 27,3% y la general 6%.",
+      "angulo": "Panorama oficial de la agenda sanitaria federal y de vacunación para el año que viene.",
+      "fuentes": [
+        {
+          "n": "Ministerio de Salud",
+          "u": "https://www.argentina.gob.ar/noticias/se-celebro-el-ultimo-encuentro-del-consejo-federal-de-salud-de-2026"
+        },
+        {
+          "n": "Noticias Argentinas",
+          "u": "https://noticiasargentinas.com/sociedad/el-ministerio-de-salud-de-la-nacion-comenzo-a-distribuir-las-dosis-del-calendario-de-vacunacion-_a6949d668cbf033dd99aaa469"
+        }
+      ]
+    },
+    {
+      "id": "pba-capital-mundial-salud-mental",
+      "titulo": "La Provincia de Buenos Aires, designada Capital Mundial de la Salud Mental 2026-2029",
+      "categoria": "Salud",
+      "fecha": "03/12",
       "intensidad": "baja",
       "cercania": "alta",
-      "resumen": "Un informe del Centro Integrar con datos del IDECBA muestra que el 45,6% de los vecinos de la Comuna 8 depende exclusivamente de la salud pública, frente al 6,6% en el norte porteño. También hay casi cuatro años de diferencia en escolaridad promedio, aunque algunos indicadores del sur mejoraron desde 2021.",
-      "angulo": "Radiografía porteña útil para pensar acceso a atención en salud mental y desigualdades educativas en la Ciudad.",
+      "resumen": "El gobierno bonaerense informó que la provincia recibió la designación como Capital Mundial de la Salud Mental para el período 2026-2029, en línea con su política de abordaje comunitario.",
+      "angulo": "Contrasta con el debate nacional sobre la reforma de la ley y puede abrir espacios académicos y de intercambio.",
       "fuentes": [
-        {"n": "Infobae", "u": "https://www.infobae.com/sociedad/2026/12/17/un-informe-detalla-cuanto-ganan-que-nivel-de-estudios-tienen-y-con-que-servicios-cuentan-los-portenos-segun-la-zona-en-la-que-viven/"},
-        {"n": "El Destape", "u": "http://www.eldestapeweb.com/economia/brecha-barrios-portenos-diferencias-ingresos-educacion-salud-caba-20261224122949"}
+        {
+          "n": "Gobierno PBA",
+          "u": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/la_provincia_fue_designada_como_la_capital_mundial_de_la_salud"
+        },
+        {
+          "n": "Ministerio de Salud PBA",
+          "u": "https://www.ms.gba.gov.ar/sitios/saludmental/2026/12/03/provincia-de-buenos-aires-capital-mundial-de-la-salud-mental/"
+        }
       ]
     }
   ],
   "menciones": [],
   "sinMenciones": "No encontré menciones nuevas de Karen Borensztein en medios ni redes públicas en los últimos días.",
-  "busquedas": [],
+  "busquedas": [
+    {
+      "t": "tormenta",
+      "v": 50000
+    },
+    {
+      "t": "serie de harry potter",
+      "v": 10000
+    },
+    {
+      "t": "epec",
+      "v": 10000
+    },
+    {
+      "t": "juez",
+      "v": 5000
+    },
+    {
+      "t": "pity álvarez",
+      "v": 5000
+    },
+    {
+      "t": "lali espósito",
+      "v": 5000
+    },
+    {
+      "t": "evra",
+      "v": 5000
+    },
+    {
+      "t": "nba",
+      "v": 5000
+    },
+    {
+      "t": "secretaría de inteligencia",
+      "v": 2000
+    },
+    {
+      "t": "25 de diciembre",
+      "v": 2000
+    }
+  ],
   "cobertura": {
-    "incluye": ["Medios nacionales (Infobae, Perfil, Ámbito, El Destape, Noticias Argentinas, MDZ, La Gaceta, Rosario3, Canal 26, Agencia Comunas)", "Fuentes oficiales y universitarias (INDEC, Ministerio de Salud, CIN, IDECBA)", "Menciones públicas de tu nombre"],
-    "falta": ["Búsquedas en alza de Google Argentina (hoy no se pudo leer el feed)", "Tendencias de X por hora", "Tus redes propias (Instagram, LinkedIn, X)", "TikTok"]
+    "incluye": [
+      "Medios nacionales (Infobae, Página/12, Noticias Argentinas, elDiarioAR, MDZ, La Gaceta, Canal 26, Cadena 3, Buenos Aires Times, Parlamentario)",
+      "Fuentes oficiales y universitarias (Ministerio de Salud, COFESA, Gobierno PBA, UBA, CEPAL/ONU Mujeres)",
+      "Búsquedas en alza de Google Argentina",
+      "Menciones públicas de tu nombre"
+    ],
+    "falta": [
+      "Tendencias de X por hora",
+      "Tus redes propias (Instagram, LinkedIn, X)",
+      "TikTok"
+    ]
   }
 }
