@@ -1,320 +1,212 @@
 {
-  "fecha": "2026-12-26",
-  "actualizado": "Sábado 26 de diciembre de 2026, 06:49",
+  "fecha": "2026-12-27",
+  "actualizado": "Domingo 27 de diciembre de 2026, 07:05",
   "temas": [
     {
       "id": "onu-reforma-salud-mental",
-      "titulo": "Relatoras de la ONU piden al Gobierno retirar la reforma de la Ley de Salud Mental",
+      "titulo": "Relatoras de la ONU piden retirar la reforma de la Ley de Salud Mental",
       "categoria": "Psicología y docencia",
       "fecha": "22/12",
       "intensidad": "alta",
       "cercania": "alta",
-      "resumen": "Dos relatoras especiales de la ONU (discapacidad y derecho a la salud) enviaron una comunicación formal pidiendo retirar el proyecto que modifica la Ley 26.657, que ya tiene media sanción del Senado y espera tratamiento en Diputados. Cuestionan, entre otros puntos, que se habiliten nuevos hospitales psiquiátricos, que cambie el criterio de riesgo para internar y que se flexibilicen los controles judiciales.",
-      "angulo": "Toca de lleno la práctica clínica y la formación en salud mental; el debate en Diputados probablemente se reactive en 2027.",
+      "resumen": "Dos relatoras especiales de la ONU (discapacidad y derecho a la salud) enviaron al Gobierno una comunicación formal en la que sostienen que el proyecto que modifica la Ley 26.657 choca con la Convención sobre los Derechos de las Personas con Discapacidad. La reforma tiene media sanción del Senado desde el 30/10 y espera tratamiento en Diputados.",
+      "angulo": "Es el debate central de su campo profesional; el pronunciamiento internacional suma un argumento nuevo para clases, colegios profesionales y equipos clínicos.",
       "fuentes": [
-        {
-          "n": "ABC Diario",
-          "u": "https://www.abcdiario.com.ar/nacionales/2026/12/22/manicomios-por-la-puerta-de-atras-a-onu-pide-frenar-la-reforma-de-salud-mental-en-argentina-91059.html"
-        },
-        {
-          "n": "Cadena 3",
-          "u": "https://www.cadena3.com/noticia/salud/dos-relatoras-de-la-onu-pidieron-retirar-el-proyecto-de-reforma-de-salud-mental_624737"
-        },
-        {
-          "n": "ACIJ",
-          "u": "https://acij.org.ar/expertas-independientes-de-la-onu-cuestionaron-la-reforma-de-la-ley-de-salud-mental-y-pidieron-al-estado-argentino-que-retire-el-proyecto/"
-        }
-      ]
-    },
-    {
-      "id": "paritaria-universitaria-reclamo",
-      "titulo": "Con el Presupuesto aprobado, los gremios universitarios piden paritaria urgente",
-      "categoria": "Psicología y docencia",
-      "fecha": "24/12",
-      "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "El Frente Sindical de las Universidades Nacionales (CONADU, CONADU Histórica, FEDUN, FATUN y otros) pidió a la Subsecretaría de Políticas Universitarias convocar ya a paritarias para saldar aumentos pendientes de 2026 y fijar una recomposición desde enero de 2027. Advierten que, si no hay respuesta, irán por la vía judicial y gremial.",
-      "angulo": "Define el salario docente universitario y el clima del arranque del ciclo lectivo 2027 en la UBA.",
-      "fuentes": [
-        {
-          "n": "Data Gremial",
-          "u": "https://www.datagremial.com/paritarias/con-presupuesto-aprobado-docentes-y-nodocentes-piden-urgente-llamado-a-la-paritaria-universitaria-20261224095300"
-        },
-        {
-          "n": "Diario Conurbano",
-          "u": "https://diarioconurbano.com.ar/principal/docentes-universitarios-reclaman-una-inmediata-convocatoria-a-paritarias/"
-        }
-      ]
-    },
-    {
-      "id": "yacobitti-rector-uba",
-      "titulo": "Emiliano Yacobitti, rector electo de la UBA para 2027-2031",
-      "categoria": "Psicología y docencia",
-      "fecha": "11/12",
-      "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "La Asamblea Universitaria eligió a Emiliano Yacobitti como rector, con Luis Brusco (decano de Medicina) como vicerrector. En su discurso planteó abrir diálogo con el Gobierno y que la universidad no se limite a sobrevivir sino que crezca.",
-      "angulo": "Es la nueva conducción de la universidad donde enseña; marca prioridades de gestión para los próximos cuatro años.",
-      "fuentes": [
-        {
-          "n": "Canal 26",
-          "u": "https://www.canal26.com/politica/2026/12/11/emiliano-yacobitti-fue-elegido-como-nuevo-rector-de-la-uba-no-nos-conformamos-con-que-la-universidad-sobreviva/"
-        },
-        {
-          "n": "Ushuaia Noticias",
-          "u": "https://www.ushuaianoticias.com/2026/12/15/la-uba-renovo-sus-autoridades-y-tendra-una-nueva-conduccion-hasta-2031/"
-        }
+        {"n": "ABC Diario", "u": "https://www.abcdiario.com.ar/nacionales/2026/12/22/manicomios-por-la-puerta-de-atras-a-onu-pide-frenar-la-reforma-de-salud-mental-en-argentina-91059.html"},
+        {"n": "Cadena 3", "u": "https://www.cadena3.com/noticia/salud/dos-relatoras-de-la-onu-pidieron-retirar-el-proyecto-de-reforma-de-salud-mental_624737"},
+        {"n": "DeQuéSeTrata (proyecto PE-99/26)", "u": "https://dequesetrata.org/nacional/congreso/proyectos/8aedde5c-2be8-4f7b-8f3b-58c5b240266a"}
       ]
     },
     {
       "id": "diciembre-emocional",
-      "titulo": "El \"diciembre emocional\": especialistas cuestionan la felicidad obligatoria de las fiestas",
+      "titulo": "El \"diciembre emocional\": psicólogos advierten sobre el agotamiento y la felicidad obligatoria",
       "categoria": "Psicología y docencia",
       "fecha": "25/12",
       "intensidad": "media",
       "cercania": "alta",
-      "resumen": "Notas de estos días recogen la mirada de profesionales de la salud mental sobre el malestar de fin de año, la presión por festejar y la importancia de escuchar el sufrimiento para prevenir el suicidio.",
-      "angulo": "Tema de consulta frecuente en estas semanas y buena puerta de entrada para divulgación.",
+      "resumen": "Especialistas describen las fiestas como un amplificador de malestares previos y señalan más consultas por ansiedad e irritabilidad; recuerdan las señales de alarma y los recursos de asistencia gratuitos, como la línea 135.",
+      "angulo": "Tema de consulta clínica estacional y buena oportunidad para divulgación o intervenciones en medios durante la última semana del año.",
       "fuentes": [
-        {
-          "n": "APF Digital",
-          "u": "https://www.apfdigital.com.ar/noticias/2026/12/25/484203-salud-mental-en-fin-de-ano-como-transitar-el-diciembre-emocional-sin-la-trampa-de-la-felicidad-obligatoria"
-        },
-        {
-          "n": "0223",
-          "u": "http://www.0223.com.ar/nota/2026-12-21-8-9-0-salud-mental-por-que-es-importante-escuchar-el-sufrimiento-detras-de-las-fiestas"
-        }
+        {"n": "APF Digital", "u": "https://www.apfdigital.com.ar/noticias/2026/12/25/484203-salud-mental-en-fin-de-ano-como-transitar-el-diciembre-emocional-sin-la-trampa-de-la-felicidad-obligatoria"},
+        {"n": "Tiempo Argentino", "u": "https://www.tiempoar.com.ar/ta_article/la-indiferencia-tambien-enferma-diciembre-la-emergencia-en-salud-mental-y-el-festejo-como-una-forma-de-construir-lazos"},
+        {"n": "0223", "u": "http://www.0223.com.ar/nota/2026-12-21-8-9-0-salud-mental-por-que-es-importante-escuchar-el-sufrimiento-detras-de-las-fiestas"}
+      ]
+    },
+    {
+      "id": "presupuesto-universidades",
+      "titulo": "El Presupuesto 2027 ya es ley, con $9,3 billones para las universidades",
+      "categoria": "Psicología y docencia",
+      "fecha": "22/12",
+      "intensidad": "alta",
+      "cercania": "alta",
+      "resumen": "Diputados aceptó la versión del Senado (144 votos a favor, 6 en contra y 85 abstenciones) con una partida universitaria de unos $9,3 billones, menor a los $11 billones que había aprobado en primera vuelta. El rector electo de la UBA, Emiliano Yacobitti, había pedido ratificarlo y admitió que infraestructura y ciencia quedaron afuera.",
+      "angulo": "Define los recursos con los que la UBA y el resto de las universidades arrancan 2027, incluidos salarios docentes.",
+      "fuentes": [
+        {"n": "El Liberal", "u": "https://www.elliberal.com.ar/nota/101929/2026/12/el-presupuesto-2027-ya-es-ley--diputados-lo-sanciono-con-144-votos-y-cambios-en-universidades"},
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/21/el-rector-de-la-uba-pidio-que-diputados-ratifique-el-presupuesto-con-el-aumento-en-el-financiamiento-universitario/"},
+        {"n": "Perfil", "u": "https://www.perfil.com/politica/el-oficialismo-consiguio-aprobar-el-presupuesto-2027-en-diputados-pero-perdio-un-articulo-clave-vinculado-a-las-universidades-aMsXP9X6HTdR"}
+      ]
+    },
+    {
+      "id": "conadu-inicio-clases-2027",
+      "titulo": "Gremios docentes universitarios advierten que el inicio de clases 2027 está en riesgo",
+      "categoria": "Psicología y docencia",
+      "fecha": "14/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "CONADU Histórica reclama que se convoque a paritaria en enero, ya que no hubo aumento en noviembre ni negociación para diciembre, y advierte que el ciclo lectivo podría no empezar con normalidad. Hubo paros en varias universidades del interior.",
+      "angulo": "Impacta directamente en su trabajo como docente universitaria y en el calendario del primer cuatrimestre.",
+      "fuentes": [
+        {"n": "Radio EME", "u": "https://www.radioeme.com/2026/12/conadu-historica-advierte-que-el-inicio-de-clases-en-2027-esta-en-riesgo/"},
+        {"n": "Uno Entre Ríos", "u": "https://www.unoentrerios.com.ar/docentes-y-nodocentes-universitarios-paran-contra-el-ajuste-presupuestario-n10298076.html"}
+      ]
+    },
+    {
+      "id": "inundaciones-litoral-gabinete",
+      "titulo": "Inundaciones en el Litoral: Karina Milei y parte del Gabinete viajan hoy a Corrientes",
+      "categoria": "Política",
+      "fecha": "27/12",
+      "intensidad": "alta",
+      "cercania": "media",
+      "resumen": "La secretaria general de la Presidencia encabeza una comitiva con el jefe de Gabinete y las ministras y ministros de Seguridad y Defensa para reunirse con los gobernadores de Corrientes y Chaco y sobrevolar las zonas afectadas. Las crecidas asociadas a El Niño dejaron miles de evacuados en el Litoral.",
+      "angulo": "Es la agenda política del día y abre temas de salud mental en emergencias y asistencia a población desplazada.",
+      "fuentes": [
+        {"n": "Canal 26", "u": "https://www.canal26.com/politica/2026/12/27/karina-milei-viajara-a-corrientes-con-parte-del-gabinete-para-evaluar-el-impacto-de-las-inundaciones/"},
+        {"n": "Infobae", "u": "https://www.infobae.com/sociedad/2026/12/23/siguen-los-operativos-por-las-inundaciones-que-golpean-al-litoral-hay-miles-de-evacuados-y-crece-la-preocupacion/"}
       ]
     },
     {
       "id": "balance-congreso-2026",
-      "titulo": "Balance legislativo: el oficialismo aprobó casi todas sus leyes clave en 2026",
+      "titulo": "Balance del Congreso 2026: el oficialismo aprobó casi todos sus proyectos clave",
       "categoria": "Política",
       "fecha": "26/12",
-      "intensidad": "alta",
+      "intensidad": "media",
       "cercania": "media",
-      "resumen": "Según el repaso de Infobae, La Libertad Avanza logró sancionar reforma laboral, baja de la edad de imputabilidad, Super RIGI, reforma política (con suspensión de las PASO) y Presupuesto 2027, sin vetos presidenciales y apoyado en acuerdos con gobernadores. El principal traspié fue el acuerdo comercial con EE.UU., que quedó sin tratar en el Senado.",
-      "angulo": "Ordena el mapa de alianzas en el Congreso, clave para anticipar cómo puede avanzar la reforma de salud mental en Diputados.",
+      "resumen": "Los análisis de fin de año coinciden en que el Gobierno manejó la agenda legislativa con un esquema de alianzas que le permitió sancionar el Presupuesto, la reforma electoral y otras leyes prioritarias, mientras la situación económica sigue siendo su frente más difícil.",
+      "angulo": "Sirve de marco para anticipar qué temas, como la reforma de salud mental, pueden avanzar en 2027.",
       "fuentes": [
-        {
-          "n": "Infobae",
-          "u": "https://www.infobae.com/politica/2026/12/26/congreso-2026-milei-domino-la-agenda-aprobo-casi-todos-los-proyectos-clave-y-fortalecio-su-esquema-de-alianzas/"
-        }
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/26/congreso-2026-milei-domino-la-agenda-aprobo-casi-todos-los-proyectos-clave-y-fortalecio-su-esquema-de-alianzas/"},
+        {"n": "El Esquiú", "u": "https://www.elesquiu.com/nacionales/2026/12/26/milei-cierra-2026-fortalecido-en-la-politica-pero-con-dificultades-economicas-608630.html"}
       ]
     },
     {
-      "id": "milei-mensaje-navidad-2027",
-      "titulo": "Milei cierra el año entre el triunfalismo y el reconocimiento de un 2026 \"muy duro\"",
+      "id": "reforma-electoral-sin-paso",
+      "titulo": "Es ley la reforma electoral: no habrá PASO nacionales en 2027",
       "categoria": "Política",
-      "fecha": "26/12",
-      "intensidad": "alta",
-      "cercania": "baja",
-      "resumen": "En su mensaje navideño el Presidente admitió que la economía cotidiana está mal pero anticipó que 2027 será un año decisivo; en paralelo ya se discuten candidaturas y estrategia electoral, como el rol de Patricia Bullrich y Diego Santilli. Desde medios críticos se lo leyó como una nueva promesa de que lo peor ya pasó.",
-      "angulo": "Contexto general del clima político hacia el año electoral 2027.",
-      "fuentes": [
-        {
-          "n": "Infobae",
-          "u": "https://www.infobae.com/politica/2026/12/26/las-dos-caras-del-triunfalismo-libertario-y-el-juego-electoral-que-complejiza-milei/"
-        },
-        {
-          "n": "Página/12",
-          "u": "https://www.pagina12.com.ar/2026/12/26/milei-otra-vez-con-el-cuento-de-que-lo-peor-ya-paso/"
-        },
-        {
-          "n": "Buenos Aires Times",
-          "u": "https://www.batimes.com.ar/news/argentina/2026-has-been-a-very-tough-year-admits-milei.phtml"
-        }
-      ]
-    },
-    {
-      "id": "caba-paquetes-explosivos",
-      "titulo": "Ciudad: Jorge Macri anunció la caída de un grupo acusado de enviar paquetes explosivos",
-      "categoria": "Política",
-      "fecha": "23/12",
+      "fecha": "16/12",
       "intensidad": "media",
       "cercania": "baja",
-      "resumen": "El jefe de Gobierno porteño informó la desarticulación de un presunto grupo vinculado a los paquetes explosivos enviados al presidente de YPF y al titular de Parques Nacionales, ambos neutralizados sin daños. Hay un detenido y un prófugo con pedido de captura internacional.",
-      "angulo": "Agenda de seguridad porteña que domina la conversación política local en el cierre del año.",
+      "resumen": "Diputados convirtió en ley la reforma impulsada por el Ejecutivo, que suspende las primarias para 2027 e incorpora Ficha Limpia, entre otros cambios al régimen electoral.",
+      "angulo": "Cambia el calendario y la dinámica de la campaña del año próximo, también en la Ciudad.",
       "fuentes": [
-        {
-          "n": "elDiarioAR",
-          "u": "https://www.eldiarioar.com/politica/jorge-macri-anuncio-desarticulacion-presunto-grupo-anarcoterrorista-vinculado-envio-paquetes-explosivos_1_13757250.html"
-        },
-        {
-          "n": "Noticias Argentinas",
-          "u": "https://noticiasargentinas.com/politica/jorge-macri-anuncio-que-desarticularon-un-grupo-anarcoterrorista-vinculado-a-los-paquetes-explosivos_a6b2bfa17edb09bb183920d23"
-        },
-        {
-          "n": "MDZ",
-          "u": "https://www.mdzol.com/politica/2026/12/23/jorge-macri-anuncio-la-caida-de-una-banda-acusada-del-atentado-bomba-en-ypf-y-parques-nacionales-2004182.html"
-        }
+        {"n": "Parlamentario", "u": "https://www.parlamentario.com/2026/12/16/diputados-se-sanciono-la-reforma-electoral-con-la-suspension-de-las-paso-en-2027/"},
+        {"n": "La Capital", "u": "https://www.lacapital.com.ar/politica/diputados-aprobo-y-convirtio-ley-la-reforma-electoral-que-suspende-las-paso-2027-n10297969.html"}
       ]
     },
     {
-      "id": "legislatura-regimen-penal-juvenil",
-      "titulo": "Legislatura porteña: régimen penal juvenil local y ampliación de la Justicia laboral",
+      "id": "presupuesto-caba-2027",
+      "titulo": "Ciudad: la Legislatura aprobó el Presupuesto 2027 de Jorge Macri con apoyo de LLA",
       "categoria": "Política",
-      "fecha": "10/12",
+      "fecha": "03/12",
       "intensidad": "baja",
       "cercania": "media",
-      "resumen": "En su última sesión ordinaria, la Legislatura adecuó el régimen penal juvenil (14 a 17 años) a la nueva ley nacional, limitando la prisión preventiva a casos excepcionales y creando una secretaría judicial de infancias, y aprobó la ampliación gradual del fuero laboral porteño.",
-      "angulo": "El régimen penal juvenil abre preguntas sobre abordajes psicosociales con adolescentes en la Ciudad.",
+      "resumen": "El PRO consiguió aprobar el presupuesto porteño con votos de La Libertad Avanza, la UCR y el bloque de Larreta, con rebajas en Patentes y cambios en el ABL; la oposición cuestionó recortes en vivienda y comedores.",
+      "angulo": "Marca las prioridades de gasto de la Ciudad, incluidas salud y educación, para el año próximo.",
       "fuentes": [
-        {
-          "n": "Parlamentario",
-          "u": "https://www.parlamentario.com/2026/12/10/la-legislatura-portena-cerro-el-ano-con-una-bateria-de-reformas-judiciales-ambientales-y-sociales/"
-        },
-        {
-          "n": "Prensa Libre",
-          "u": "https://prensalibreonline.com.ar/buenos-aires/legislatura-portena-aprobo-justicia-laboral-regimen-penal-juvenil"
-        }
+        {"n": "Infobae", "u": "https://www.infobae.com/politica/2026/12/03/con-el-apoyo-de-la-libertad-avanza-jorge-macri-logro-aprobar-el-presupuesto-2027-que-ajustes-tiene/"},
+        {"n": "elDiarioAR", "u": "https://www.eldiarioar.com/sociedad/mano-dura-abajo-alivio-aprueban-presupuesto-recorta-vivienda-suma-beneficios-bancos-desarrolladores-grandes-empresas_1_13717258.html"},
+        {"n": "Ámbito", "u": "https://www.ambito.com/politica/jorge-macri-se-encamina-conseguir-la-aprobacion-del-presupuesto-2027-caba-n6351881"}
       ]
     },
     {
-      "id": "cepal-onu-mujeres-indicadores",
-      "titulo": "CEPAL y ONU Mujeres: las mujeres ocupan el 36,6% de las bancas en América Latina",
+      "id": "brecha-ingresos-indec",
+      "titulo": "INDEC: los varones ganan en promedio 43% más que las mujeres",
       "categoria": "Liderazgo de mujeres",
-      "fecha": "17/12",
+      "fecha": "24/12",
       "intensidad": "media",
       "cercania": "alta",
-      "resumen": "La tercera edición del informe regional sobre indicadores de género muestra que en 2026 las mujeres tenían el 36,6% de los escaños parlamentarios, el 32,9% de los cargos en máximos tribunales y apenas el 21,9% de las alcaldías. También releva brechas en cuidados, pobreza y violencias.",
-      "angulo": "Datos recientes y comparables para hablar de mujeres en puestos de decisión.",
+      "resumen": "Según el informe de distribución del ingreso del tercer trimestre, el ingreso individual promedio de los varones supera en alrededor de 43% al de las mujeres; si se toma solo la ocupación principal, la diferencia ronda el 29%. El mismo relevamiento muestra que volvió a crecer la desigualdad general.",
+      "angulo": "Dato oficial reciente y citable sobre brechas de género, útil para clases, charlas o mentorías.",
       "fuentes": [
-        {
-          "n": "Cimac Noticias",
-          "u": "https://cimacnoticias.com.mx/2026/12/17/cuidados-pobreza-y-violencias-el-informe-de-cepal-y-onu-mujeres-que-muestra-las-brechas-de-genero-hacia-2030/"
-        }
+        {"n": "Mundo Poder", "u": "https://www.mundopoder.com/2026/12/24/la-desigualdad-volvio-a-crecer-en-la-argentina-el-10--mas-rico-gana-15-veces-mas-que-el-mas-pobre"},
+        {"n": "Cholila Online", "u": "https://cholilaonline.ar/2026/12/brecha-de-ingresos.html"}
       ]
     },
     {
-      "id": "mumala-femicidios-2026",
-      "titulo": "MuMaLá: 282 femicidios en 2026, más que el año anterior",
+      "id": "femicidios-mumala-2026",
+      "titulo": "MuMaLá contabiliza 282 femicidios en 2026, más que el año anterior",
       "categoria": "Liderazgo de mujeres",
       "fecha": "17/12",
-      "intensidad": "alta",
-      "cercania": "media",
-      "resumen": "El observatorio de MuMaLá contabilizó 282 femicidios entre el 1 de enero y el 16 de diciembre, con un aumento interanual; las armas de fuego fueron el medio más usado y 13 agresores pertenecían a fuerzas de seguridad. El informe registra además tres femicidios de trabajadoras de la educación en las últimas semanas.",
-      "angulo": "Cifra de referencia en la agenda de género para el cierre del año.",
-      "fuentes": [
-        {
-          "n": "Nota al Pie",
-          "u": "https://www.notaalpie.com.ar/2026/12/17/2026-femicidios-en-argentina/"
-        },
-        {
-          "n": "Libres del Sur",
-          "u": "https://libresdelsur.org.ar/noticias/2026-crecieron-los-femicidios-en-argentina-informe-mumala/"
-        }
-      ]
-    },
-    {
-      "id": "guardias-navidad",
-      "titulo": "Guardias en Navidad: más consultas que el año pasado en varios distritos",
-      "categoria": "Salud",
-      "fecha": "25/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "El sistema público de Quilmes atendió 280 personas en la noche del 24, un 83% más que en 2025, con siete consultas por salud mental; en Tucumán las guardias recibieron más de 2.200 pacientes. Predominaron accidentes de tránsito, heridas y descompensaciones.",
-      "angulo": "Muestra la presión sobre las guardias públicas y el peso de la salud mental en las urgencias de las fiestas.",
+      "resumen": "El observatorio de MuMaLá registró 282 femicidios entre el 1 de enero y el 16 de diciembre, con un aumento interanual; entre las víctimas hubo tres docentes asesinadas entre octubre y diciembre.",
+      "angulo": "Contexto de la agenda de género de fin de año, con cruce entre violencia, salud mental y ámbito educativo.",
       "fuentes": [
-        {
-          "n": "Prensa Mercosur",
-          "u": "https://prensamercosur.org/2026/12/25/argentina-quilmes-atendio-a-280-personas-en-la-nochebuena-un-83-mas-que-en-2025/"
-        },
-        {
-          "n": "La Gaceta",
-          "u": "https://www.lagaceta.com.ar/nota/1168465/sociedad/mas-2200-personas-fueron-atendidas-guardias-hospitales-tucuman-durante-navidad.html"
-        }
+        {"n": "Nota al Pie", "u": "https://www.notaalpie.com.ar/2026/12/17/2026-femicidios-en-argentina/"},
+        {"n": "Libres del Sur", "u": "https://libresdelsur.org.ar/noticias/2026-crecieron-los-femicidios-en-argentina-informe-mumala/"}
       ]
     },
     {
-      "id": "cofesa-calendario-2027",
-      "titulo": "Consejo Federal de Salud: 21,3 millones de dosis para el calendario 2027 y caída de la mortalidad materna",
+      "id": "prepagas-enero-2027",
+      "titulo": "Prepagas suben hasta 2,95% en enero y crece la demanda en el sistema público",
+      "categoria": "Salud",
+      "fecha": "26/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "Las empresas de medicina prepaga informaron aumentos de entre 1,7% y 2,95% para enero, mientras distintos informes muestran que en los últimos años cayó la cobertura privada y aumentó la población que se atiende en hospitales públicos.",
+      "angulo": "Afecta a pacientes y profesionales que trabajan con obras sociales y prepagas, y a la presión sobre el sistema público.",
+      "fuentes": [
+        {"n": "Cholila Online", "u": "https://cholilaonline.ar/2026/12/aumento-prepagas-enero-2027-subas-salud-publica.html"},
+        {"n": "MiObraSocial", "u": "https://www.miobrasocial.com.ar/blog/precios-prepagas-obras-sociales-aumentos/"}
+      ]
+    },
+    {
+      "id": "boletin-sarampion-dengue",
+      "titulo": "Boletín epidemiológico: nuevos casos de sarampión y vigilancia de dengue antes del verano",
       "categoria": "Salud",
       "fecha": "15/12",
       "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "En la última reunión del año del COFESA, Nación y provincias acordaron distribuir más de 21 millones de dosis del Calendario Nacional de Vacunación para 2027 y planificar la campaña antigripal desde febrero. También se presentaron estadísticas vitales 2025: la mortalidad materna bajó 27,3% y la general 6%.",
-      "angulo": "Panorama oficial de la agenda sanitaria federal y de vacunación para el año que viene.",
+      "cercania": "media",
+      "resumen": "El Boletín Epidemiológico Nacional confirmó dos casos de sarampión vinculados a un caso detectado en Neuquén, uno de ellos en CABA, y Nación envió dosis de triple viral a esa provincia. El dengue registra casos confirmados, todos con antecedente de viaje y sin transmisión local sostenida.",
+      "angulo": "Relevante para la agenda de vacunación y prevención del verano, con un caso en la Ciudad.",
       "fuentes": [
-        {
-          "n": "Ministerio de Salud",
-          "u": "https://www.argentina.gob.ar/noticias/se-celebro-el-ultimo-encuentro-del-consejo-federal-de-salud-de-2026"
-        },
-        {
-          "n": "Noticias Argentinas",
-          "u": "https://noticiasargentinas.com/sociedad/el-ministerio-de-salud-de-la-nacion-comenzo-a-distribuir-las-dosis-del-calendario-de-vacunacion-_a6949d668cbf033dd99aaa469"
-        }
+        {"n": "Reconquista Hoy", "u": "https://www.reconquistahoy.com/94587-sarampion-dengue-y-virus-respiratorios-que-revela-el-ultimo-boletin-epidemiologico-nacional"},
+        {"n": "Ministerio de Salud (boletines 2026)", "u": "https://www.argentina.gob.ar/salud/boletin-epidemiologico-nacional/boletines-2026"}
       ]
     },
     {
       "id": "pba-capital-mundial-salud-mental",
-      "titulo": "La Provincia de Buenos Aires, designada Capital Mundial de la Salud Mental 2026-2029",
+      "titulo": "La Provincia de Buenos Aires, Capital Mundial de la Salud Mental 2026-2029",
       "categoria": "Salud",
       "fecha": "03/12",
       "intensidad": "baja",
       "cercania": "alta",
-      "resumen": "El gobierno bonaerense informó que la provincia recibió la designación como Capital Mundial de la Salud Mental para el período 2026-2029, en línea con su política de abordaje comunitario.",
-      "angulo": "Contrasta con el debate nacional sobre la reforma de la ley y puede abrir espacios académicos y de intercambio.",
+      "resumen": "La Federación Mundial para la Salud Mental designó a la provincia como capital mundial por su modelo comunitario e interdisciplinario, en un acto encabezado por Axel Kicillof y el ministro Nicolás Kreplak.",
+      "angulo": "Contrasta con el debate nacional sobre la reforma de la Ley 26.657 y sirve como caso de política pública para docencia.",
       "fuentes": [
-        {
-          "n": "Gobierno PBA",
-          "u": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/la_provincia_fue_designada_como_la_capital_mundial_de_la_salud"
-        },
-        {
-          "n": "Ministerio de Salud PBA",
-          "u": "https://www.ms.gba.gov.ar/sitios/saludmental/2026/12/03/provincia-de-buenos-aires-capital-mundial-de-la-salud-mental/"
-        }
+        {"n": "Gobierno de la Provincia de Buenos Aires", "u": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/la_provincia_fue_designada_como_la_capital_mundial_de_la_salud"},
+        {"n": "Ministerio de Salud PBA", "u": "https://www.ms.gba.gov.ar/sitios/saludmental/2026/12/03/provincia-de-buenos-aires-capital-mundial-de-la-salud-mental/"}
       ]
     }
   ],
   "menciones": [],
   "sinMenciones": "No encontré menciones nuevas de Karen Borensztein en medios ni redes públicas en los últimos días.",
   "busquedas": [
-    {
-      "t": "tormenta",
-      "v": 50000
-    },
-    {
-      "t": "serie de harry potter",
-      "v": 10000
-    },
-    {
-      "t": "epec",
-      "v": 10000
-    },
-    {
-      "t": "juez",
-      "v": 5000
-    },
-    {
-      "t": "pity álvarez",
-      "v": 5000
-    },
-    {
-      "t": "lali espósito",
-      "v": 5000
-    },
-    {
-      "t": "evra",
-      "v": 5000
-    },
-    {
-      "t": "nba",
-      "v": 5000
-    },
-    {
-      "t": "secretaría de inteligencia",
-      "v": 2000
-    },
-    {
-      "t": "25 de diciembre",
-      "v": 2000
-    }
+    {"t": "newcastle - manchester city", "v": 50000},
+    {"t": "alerta roja", "v": 20000},
+    {"t": "jimena barón", "v": 20000},
+    {"t": "anses", "v": 20000},
+    {"t": "nancy dupláa", "v": 10000},
+    {"t": "samuel esposito", "v": 10000},
+    {"t": "terremoto", "v": 10000},
+    {"t": "26 de diciembre", "v": 10000},
+    {"t": "hull city - liverpool", "v": 10000},
+    {"t": "mocoretá", "v": 2000}
   ],
   "cobertura": {
     "incluye": [
-      "Medios nacionales (Infobae, Página/12, Noticias Argentinas, elDiarioAR, MDZ, La Gaceta, Canal 26, Cadena 3, Buenos Aires Times, Parlamentario)",
-      "Fuentes oficiales y universitarias (Ministerio de Salud, COFESA, Gobierno PBA, UBA, CEPAL/ONU Mujeres)",
+      "Medios nacionales (Infobae, Perfil, Ámbito, elDiarioAR, Parlamentario, La Capital, Canal 26, Cadena 3, Tiempo Argentino, Nota al Pie, El Liberal, El Esquiú y medios regionales)",
+      "Fuentes oficiales y universitarias (Ministerio de Salud, Gobierno PBA, UBA)",
       "Búsquedas en alza de Google Argentina",
       "Menciones públicas de tu nombre"
     ],
