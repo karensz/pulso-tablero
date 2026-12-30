@@ -1,200 +1,276 @@
 {
-  "fecha": "2026-12-29",
-  "actualizado": "Martes 29 de diciembre de 2026, 06:50",
+  "fecha": "2026-12-30",
+  "actualizado": "Miércoles 30 de diciembre de 2026, 07:10",
   "temas": [
     {
-      "id": "reforma-salud-mental-sin-extraordinarias",
-      "titulo": "Reforma de la Ley de Salud Mental: queda afuera de las extraordinarias y se repasan los cambios que objeta la ONU",
+      "id": "amparo-universitario-abstracto",
+      "titulo": "La Cámara declaró abstracto el amparo de la UBA y el CIN por el financiamiento universitario",
+      "categoria": "Psicología y docencia",
+      "fecha": "29/12",
+      "intensidad": "alta",
+      "cercania": "alta",
+      "resumen": "La Sala III del fuero Contencioso Administrativo Federal dio por terminado el reclamo de las universidades contra el decreto que condicionaba la Ley de Financiamiento Universitario, porque el Presupuesto 2027 ya asigna $9,3 billones al sistema. Cayeron las cautelares y el tribunal no se pronunció sobre la validez del decreto.",
+      "angulo": "Cambia el terreno para el reclamo docente en la UBA: la discusión pasa de los tribunales a la ejecución del presupuesto y a la paritaria.",
+      "fuentes": [
+        {
+          "n": "Infobae",
+          "u": "https://www.infobae.com/politica/2026/12/29/universidades-se-declaro-abstracto-el-amparo-de-los-rectores-por-mas-fondos-tras-la-sancion-del-presupuesto/"
+        },
+        {
+          "n": "MDZ",
+          "u": "https://www.mdzol.com/politica/2026/12/29/la-justicia-dio-por-terminado-el-reclamo-por-el-financiamiento-universitario-tras-la-aprobacion-del-presupuesto-2027-2005352.html"
+        }
+      ]
+    },
+    {
+      "id": "docentes-universitarios-34",
+      "titulo": "Docentes universitarios: el aumento de hasta 34% para enero sigue sin acuerdo paritario",
+      "categoria": "Psicología y docencia",
+      "fecha": "29/12",
+      "intensidad": "media",
+      "cercania": "alta",
+      "resumen": "Gremios como FEDUN y el CIN hablan de una recomposición cercana al 34% desde enero (Conadu Histórica estima 35,5%), pero esa cifra no figura en el fallo ni en el presupuesto y depende de la paritaria. Si se cierra, el aumento de enero se cobraría en febrero.",
+      "angulo": "Afecta directamente su salario como docente de la UBA y el calendario de posibles medidas gremiales al inicio del ciclo 2027.",
+      "fuentes": [
+        {
+          "n": "News Digitales",
+          "u": "https://www.newsdigitales.com/politica/353766-docentes-universitarios-que-pasa-con-el-aumento-del-34-que-esperan-tras-el-fallo/"
+        },
+        {
+          "n": "El Destape",
+          "u": "http://www.eldestapeweb.com/politica/presupuesto-2027-advertencia-universidades-javier-milei-salarios-20261223140952"
+        }
+      ]
+    },
+    {
+      "id": "diciembre-emocional",
+      "titulo": "Salud mental en las fiestas: psicólogos alertan sobre la “felicidad obligatoria” y las señales de alarma",
       "categoria": "Psicología y docencia",
       "fecha": "25/12",
       "intensidad": "media",
       "cercania": "alta",
-      "resumen": "El proyecto que modifica la Ley 26.657, con media sanción del Senado, sigue en las comisiones de Acción Social y Salud Pública y de Presupuesto de Diputados y no figura en el temario de extraordinarias. Los puntos más discutidos son el criterio de riesgo para internar sin consentimiento, el menor rol del juez, la habilitación de hospitales psiquiátricos y los cambios en el Órgano de Revisión.",
-      "angulo": "Su tratamiento se corre a 2027: da tiempo para preparar posiciones en colegios profesionales, equipos clínicos y en el aula, con un mapa claro de los artículos en disputa.",
+      "resumen": "Especialistas describen diciembre como un amplificador del malestar previo, con más consultas por angustia, duelo y soledad. Recomiendan distinguir la tristeza pasajera de señales persistentes y recuerdan que hablar del suicidio no aumenta el riesgo (Línea 135).",
+      "angulo": "Tema de consulta típico de estos días; útil como material para pacientes, redes o clases sobre prevención y acompañamiento.",
       "fuentes": [
         {
-          "n": "News Digitales",
-          "u": "https://www.newsdigitales.com/politica/353454-ley-de-salud-mental-los-6-cambios-mas-polemicos-que-expertas-de-la-onu-piden-frenar/"
+          "n": "APF Digital",
+          "u": "https://www.apfdigital.com.ar/noticias/2026/12/25/484203-salud-mental-en-fin-de-ano-como-transitar-el-diciembre-emocional-sin-la-trampa-de-la-felicidad-obligatoria"
         },
         {
-          "n": "Parlamentario (media sanción)",
-          "u": "https://www.parlamentario.com/2026/10/30/el-senado-dio-media-sancion-a-la-reforma-de-la-ley-de-salud-mental/"
+          "n": "ADNSUR",
+          "u": "https://www.adnsur.com.ar/ambiente-y-salud-/estres-de-las-fiestas--consejos-de-psicologos-para-manejar-la-ansiedad--el-duelo-y-los-conflictos-familiares_a6b27e0608995d9d337dbe295"
         }
       ]
     },
     {
-      "id": "universitarios-suba-34-enero",
-      "titulo": "Docentes universitarios esperan una suba de hasta 34% desde enero, pendiente de paritaria",
-      "categoria": "Psicología y docencia",
-      "fecha": "18/12",
-      "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "Con el Presupuesto 2027 ya sancionado ($9,3 billones para universidades, 90% para salarios), los gremios proyectan una recomposición de entre 30% y 34% a partir de enero, que todavía debe formalizarse en paritarias. Rectores y sindicatos remarcan que el monto queda lejos de lo que el CIN consideraba necesario y que sigue abierta la causa judicial por la ley de financiamiento.",
-      "angulo": "Impacta directo en su salario docente en la UBA y en el clima de inicio del ciclo 2027; conviene seguir cuándo se cierra la paritaria y si se cobra con la liquidación de enero.",
+      "id": "milei-apoyo-ataque-cuba",
+      "titulo": "En Mar-a-Lago, Milei respaldó el ataque de Estados Unidos contra Cuba",
+      "categoria": "Política",
+      "fecha": "30/12",
+      "intensidad": "alta",
+      "cercania": "media",
+      "resumen": "Durante la cumbre del Escudo de las Américas, sentado junto a Donald Trump, el Presidente expresó su apoyo a la ofensiva militar estadounidense sobre la isla. La posición marca un alineamiento explícito de la política exterior argentina.",
+      "angulo": "Es el tema que domina la agenda política de hoy; conviene conocerlo para conversaciones y debates en el aula.",
       "fuentes": [
         {
-          "n": "El Día",
-          "u": "https://www.eldia.com/politica-y-economia/con-el-presupuesto-2027-aprobado-aumentan-los-sueldos-de-los-docentes-universitarios-politica-y-economia_1797595168"
-        },
-        {
-          "n": "Elonce",
-          "u": "https://www.elonce.com/politica/universitarios-esperan-un-aumento-salarial-de-hasta-el-34-en-enero.htm"
-        },
-        {
-          "n": "Perfil",
-          "u": "https://www.perfil.com/politica/diputados-convirtio-en-ley-el-proyecto-de-presupuesto-2027-que-establece-con-respecto-a-las-universidades-asyT09j4pMrz"
+          "n": "Noticias Argentinas",
+          "u": "https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-30-de-diciembre-de-2026_a6b34cf00cef1413a96eae65d"
         }
       ]
     },
     {
-      "id": "milei-mar-a-lago-cuba",
-      "titulo": "Milei viaja a Mar-a-Lago para la cumbre de Trump tras el ataque de EE.UU. a Cuba",
+      "id": "adorni-inhibicion",
+      "titulo": "La Justicia inhibió los bienes de Manuel Adorni y le prohibió salir del país",
       "categoria": "Política",
       "fecha": "29/12",
       "intensidad": "alta",
-      "cercania": "media",
-      "resumen": "El Presidente parte esta noche hacia Florida para la cena del \"Escudo de las Américas\" convocada por Trump, después de que fuerzas estadounidenses atacaran instalaciones militares en La Habana. Cancillería respaldó la postura oficial; el Gobierno descarta apoyo militar, que requeriría aval del Congreso.",
-      "angulo": "Es el eje de la agenda política de fin de año y ordena el debate opositor; útil para leer el clima político del verano.",
+      "cercania": "baja",
+      "resumen": "El juez en lo Penal Económico Javier López Biscayart ordenó la inhibición general de bienes del exjefe de Gabinete y de su esposa, y les prohibió salir del país en la causa por presunta evasión tributaria. La fiscal pidió la indagatoria y se habilitó la feria de enero.",
+      "angulo": "Causa de alto impacto en la agenda política nacional de cierre de año.",
       "fuentes": [
         {
           "n": "Infobae",
-          "u": "https://www.infobae.com/politica/2026/12/29/javier-milei-viaja-a-estados-unidos-para-respaldar-a-trump-en-medio-de-la-ofensiva-contra-cuba/"
+          "u": "https://www.infobae.com/judiciales/2026/12/29/pidieron-la-indagatoria-y-le-prohibieron-salir-del-pais-a-manuel-adorni-en-la-causa-por-evasion-tributaria/"
         },
         {
-          "n": "elDiarioAR",
-          "u": "https://www.eldiarioar.com/politica/milei-viaja-estados-unidos-cumbre-trump-medio-conflicto-cuba_1_13761136.html"
+          "n": "El Argentino",
+          "u": "https://elargentino.com.ar/politica/29/12/2026/adorni-inhibido-y-sin-poder-salir-del-pais-el-juez-activo-la-feria/"
         }
       ]
     },
     {
-      "id": "encuesta-opsa-uba-empate",
-      "titulo": "Encuesta del observatorio de psicología social de la UBA: empate Milei-Kicillof en un balotaje",
+      "id": "decreto-empleo-publico",
+      "titulo": "Nuevo decreto: una incorporación cada dos bajas en el Estado y cinco años sin reingreso tras un acuerdo de salida",
       "categoria": "Política",
-      "fecha": "28/12",
+      "fecha": "29/12",
       "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "El Observatorio de Psicología Social Aplicada (OPSA) de la UBA relevó 1.402 casos entre el 10 y el 16 de diciembre: 39% aprueba al Gobierno, 54% prefiere un cambio y un eventual balotaje Milei-Kicillof queda 44% a 44%. El 40% dice que sus ingresos de 2026 no alcanzaron.",
-      "angulo": "Cruza política y su propia casa de estudios: es un insumo de opinión pública producido desde la psicología social de la UBA, útil para clases y conversaciones sobre malestar social.",
+      "cercania": "media",
+      "resumen": "El Decreto 1540/2026 extiende sin fecha de fin la regla de una contratación por cada dos bajas en la administración nacional y exige a quienes firmen desvinculaciones por mutuo acuerdo no volver al sector público por cinco años. Las universidades siguen entre las excepciones.",
+      "angulo": "Las universidades quedan exceptuadas, pero el decreto marca el rumbo del empleo público en organismos de salud y educación nacionales.",
       "fuentes": [
         {
-          "n": "Contexto Tucumán (sobre nota de Clarín)",
-          "u": "https://www.contextotucuman.com/nota/432716/otra-nueva-encuesta-de-la-uba-muestra-un-empate-entre-javier-milei-y-axel-kicillof-y-revela-que-el-54_por_ciento-quiere-un-cambio-de-gobierno.html"
+          "n": "Diario Nuevo Día",
+          "u": "https://www.eldiarionuevodia.com.ar/nacionales/nuevo-decreto-de-milei-una-contratacion-cada-dos-bajas-y-mayores-restricciones-para-los-exempleados-estatales-1394/"
         }
       ]
     },
     {
-      "id": "mapa-judicial-vacantes",
-      "titulo": "El Gobierno cubrió más de 200 cargos judiciales en 2026 y la Corte sigue con dos vacantes",
+      "id": "kicillof-paso-reelecciones",
+      "titulo": "Kicillof ratificó las PASO bonaerenses y buscará habilitar la reelección de intendentes",
       "categoria": "Política",
-      "fecha": "27/12",
+      "fecha": "29/12",
       "intensidad": "media",
-      "cercania": "baja",
-      "resumen": "El Senado aprobó 220 pliegos y ya se publicaron 201 designaciones; el Ejecutivo prepara cerca de 100 más para 2027. Las dos vacantes de la Corte Suprema siguen sin candidatos porque requieren dos tercios del Senado, y el Ministerio Público Fiscal tiene casi 44% de cargos sin cubrir.",
-      "angulo": "Contexto institucional del año electoral; se conecta con el debate sobre paridad en la Justicia (ver tema de liderazgo de mujeres).",
+      "cercania": "media",
+      "resumen": "Ante unos 40 intendentes del MDF, el gobernador sostuvo que las primarias se mantienen en la provincia, aunque a nivel nacional se suspendieron para 2027, y anticipó que en febrero impulsará en la Legislatura quitar los límites a la reelección de intendentes.",
+      "angulo": "Anticipa el mapa electoral de 2027 en el área metropolitana, con diferencias de reglas entre Nación y Provincia.",
       "fuentes": [
         {
           "n": "MDZ",
-          "u": "https://www.mdzol.com/politica/2026/12/27/el-mapa-judicial-de-milei-las-vacantes-a-cubrir-las-designaciones-mas-encaminadas-y-que-pasara-con-la-corte-2004838.html"
+          "u": "https://www.mdzol.com/politica/2026/12/29/axel-kicillof-desafio-al-peronismo-ratifico-las-paso-en-buenos-aires-y-va-por-las-reelecciones-indefinidas-2005232.html"
         },
         {
-          "n": "Canal 26",
-          "u": "https://www.canal26.com/politica/2026/12/27/el-gobierno-cubrio-mas-de-200-vacantes-judiciales-en-2026-y-prepara-otros-100-pliegos-para-el-ano-electoral/"
+          "n": "Noticias Argentinas",
+          "u": "https://noticiasargentinas.com/politica/kicillof-reunio-a-40-intendentes--defendio-las-paso-bonaerenses-y-prometio-impulsar-las-reelecciones_a6b33979299ba6b32901ff6a9"
+        },
+        {
+          "n": "El Día",
+          "u": "https://www.eldia.com/politica-y-economia/kicillof-se-reunio-con-40-intendentes-y-confirmo-que-las-paso-en-provincia-no-se-tocan-politica-y-economia_1798555546"
         }
       ]
     },
     {
-      "id": "caba-aumentos-enero-2027",
-      "titulo": "Ciudad: suben subte y colectivos porteños desde el 1° de enero",
-      "categoria": "Política",
-      "fecha": "26/12",
-      "intensidad": "media",
-      "cercania": "media",
-      "resumen": "El Gobierno porteño actualiza las tarifas de enero: el subte pasa de $1.966 a $2.034 y el boleto mínimo de las líneas de colectivo que dependen de la Ciudad, de $996,60 a $1.031,48. Las líneas nacionales no se ajustan automáticamente.",
-      "angulo": "Agenda de la Ciudad que afecta su vida cotidiana y la de estudiantes y docentes que viajan a la facultad.",
+      "id": "femicidios-305-2026",
+      "titulo": "Cierre de 2026: 305 víctimas fatales de violencia de género, 16,4% más que en 2025",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "30/12",
+      "intensidad": "alta",
+      "cercania": "alta",
+      "resumen": "El Observatorio Ahora Que Sí Nos Ven y la UNDelta contabilizaron 305 víctimas entre el 1 de enero y el 28 de diciembre, además de 419 tentativas. La Casa del Encuentro registró 24 víctimas en diciembre y advirtió que las conductas de control pueden intensificarse en las fiestas.",
+      "angulo": "Dato clave para la clínica y la docencia sobre violencia de género, con un alerta concreta para estos días de encuentros familiares.",
       "fuentes": [
         {
           "n": "Perfil",
-          "u": "https://www.perfil.com/economia/aumentos-de-enero-2027-suben-las-prepagas-la-luz-el-gas-los-impuestos-y-las-expensas-ampDe1c1idHz"
+          "u": "https://www.perfil.com/sociedad/femicidios-en-argentina-24-victimas-en-diciembre-y-una-alerta-por-las-fiestas-de-fin-de-ano-aGkik8q8Wz8H"
         },
         {
-          "n": "BAE Negocios",
-          "u": "https://www.baenegocios.com/sociedad/desde-el-viernes-aumentan-el-colectivo-y-los-subtes-en-caba/"
-        }
-      ]
-    },
-    {
-      "id": "paridad-justicia-bonaerense",
-      "titulo": "Justicia: las nominaciones de Kicillof se acercan a la paridad, pero el fuero federal sigue rezagado",
-      "categoria": "Liderazgo de mujeres",
-      "fecha": "26/12",
-      "intensidad": "media",
-      "cercania": "alta",
-      "resumen": "De 271 postulaciones judiciales enviadas por el gobernador bonaerense, el 45,4% son mujeres, aunque la proporción cae en las cámaras de segunda instancia y no hay ninguna mujer propuesta para las cámaras penales. En la Justicia nacional, las mujeres son el 57% del personal pero ocupan cerca del 31% de los cargos máximos.",
-      "angulo": "Caso concreto de 'techo de cristal' en un espacio de decisión: sirve como ejemplo actualizado para mentorías y clases sobre brechas en puestos jerárquicos.",
-      "fuentes": [
+          "n": "El Destape",
+          "u": "http://www.eldestapeweb.com/sociedad/record-victimas-femicidio-era-milei-registro-muertes-subio-16-4-respecto-2025-20261229143753"
+        },
         {
-          "n": "Letra P",
-          "u": "https://www.letrap.com.ar/politica/justicia-axel-kicillof-achica-la-brecha-genero-pero-el-fuero-federal-sigue-rezagado-n5429263"
+          "n": "El Esquiú",
+          "u": "https://www.elesquiu.com/sociedad/2026/12/29/violencia-de-genero-en-argentina-registraron-305-victimas-fatales-en-2026-segun-un-observatorio-609030.html"
         }
       ]
     },
     {
-      "id": "balance-violencia-machista-2026",
-      "titulo": "Balance de fin de año: los observatorios coinciden en que 2026 tuvo más violencia machista",
+      "id": "mapa-deuda-mujeres",
+      "titulo": "El “Mapa de la Deuda”: casi 11 millones de mujeres endeudadas y más mora entre jóvenes y mayores de 75",
       "categoria": "Liderazgo de mujeres",
-      "fecha": "27/12",
+      "fecha": "28/12",
       "intensidad": "media",
       "cercania": "media",
-      "resumen": "Los distintos observatorios de violencia de género coinciden en que 2026 fue peor que el año anterior, con una víctima de femicidio cada 29 horas en promedio. Las organizaciones también advierten por el retroceso de las políticas de prevención.",
-      "angulo": "Dato de cierre de año para su agenda de equidad de género y para el trabajo clínico con mujeres en situación de violencia.",
+      "resumen": "Con datos del Banco Central sistematizados por ELA, el informe muestra que hay más mujeres que varones con deudas, aunque por montos menores, y que la morosidad pesa más en mujeres jóvenes y jubiladas. Lo vincula con la brecha de ingresos (26,8%) y el desempleo de mujeres jóvenes (17,1%).",
+      "angulo": "Aporta evidencia sobre autonomía económica, una de las brechas que más condicionan el acceso de mujeres a puestos de decisión.",
       "fuentes": [
         {
           "n": "Página/12",
-          "u": "https://www.pagina12.com.ar/2026/12/26/un-2026-con-mas-violencia-machista/"
+          "u": "https://www.pagina12.com.ar/2026/12/28/el-mapa-de-la-deuda-tiene-nombre-de-mujer/"
         },
         {
-          "n": "Nota al Pie (informe MuMaLá)",
-          "u": "https://www.notaalpie.com.ar/2026/12/17/2026-femicidios-en-argentina/"
+          "n": "Perfil",
+          "u": "https://www.perfil.com/economia/la-morosidad-mas-grave-en-mujeres-jovenes-y-jubiladas-aik1D5L5DCcT"
         }
       ]
     },
     {
-      "id": "ola-calor-jujuy-muertes",
-      "titulo": "Ola de calor en Jujuy: el SAME reporta 34 muertes de adultos mayores en cuatro días",
-      "categoria": "Salud",
-      "fecha": "28/12",
-      "intensidad": "alta",
-      "cercania": "media",
-      "resumen": "Entre el 24 y el 27 de diciembre, el servicio de emergencias jujeño registró 34 fallecimientos de personas mayores, contra un promedio de seis en esas fechas en años anteriores; la mayoría tenía enfermedades crónicas. También crecieron las atenciones por deshidratación, desmayos y gastroenteritis.",
-      "angulo": "Tema de salud pública con impacto en población vulnerable; abre la discusión sobre planes de calor y cuidado de personas mayores en el verano.",
+      "id": "wcd-directorios",
+      "titulo": "Diez años de Women Corporate Directors: las mujeres en directorios pasaron de 9% a 18,4%",
+      "categoria": "Liderazgo de mujeres",
+      "fecha": "16/12",
+      "intensidad": "baja",
+      "cercania": "alta",
+      "resumen": "La red que promueve la llegada de mujeres a directorios cumplió una década en la Argentina: su comunidad pasó de 12 a más de 160 integrantes y la presencia femenina en directorios titulares se duplicó, aunque sigue lejos de la paridad.",
+      "angulo": "Caso concreto de mentoría y redes para el liderazgo femenino, útil como referencia para su trabajo en el tema.",
       "fuentes": [
         {
-          "n": "Infobae",
-          "u": "https://infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas"
-        },
-        {
-          "n": "Todo Jujuy",
-          "u": "https://www.todojujuy.com/jujuy/once-personas-murieron-golpes-calor-jujuy-n300643"
+          "n": "La Nación",
+          "u": "https://www.lanacion.com.ar/economia/negocios/cumplieron-una-decada-de-trabajo-para-que-mas-mujeres-lleguen-a-los-puestos-de-decision-de-las-nid16122026/"
         }
       ]
     },
     {
-      "id": "anmat-distribucion-medicamentos",
-      "titulo": "ANMAT cambia las reglas para habilitar distribuidoras de medicamentos y productos médicos",
-      "categoria": "Salud",
+      "id": "trabajadoras-domesticas-enero",
+      "titulo": "Trabajadoras de casas particulares: enero arranca sin nuevo aumento en las escalas",
+      "categoria": "Liderazgo de mujeres",
       "fecha": "28/12",
-      "intensidad": "baja",
+      "intensidad": "media",
       "cercania": "baja",
-      "resumen": "La Disposición 8165/2026, vigente desde hoy, unifica el régimen de habilitación: quienes distribuyen solo productos médicos podrán habilitarse por declaración jurada con inspección posterior, mientras que las nuevas distribuidoras de medicamentos necesitan inspección previa. Las habilitaciones pasan a durar cinco años; no cambia nada para los pacientes en farmacias.",
-      "angulo": "Señal de la reorganización regulatoria del sistema sanitario tras la reestructuración de ANMAT; contexto útil, sin impacto directo en su práctica.",
+      "resumen": "Los valores de referencia de enero de 2027 repiten los de diciembre: unos $4.241 por hora con retiro en tareas generales. Es una de las búsquedas en alza de los últimos días en Google.",
+      "angulo": "Sector altamente feminizado: ilustra la brecha de ingresos en el trabajo de cuidados.",
+      "fuentes": [
+        {
+          "n": "La Nación",
+          "u": "https://www.lanacion.com.ar/economia/paritaria-de-servicio-domestico-cuanto-cobran-en-enero-de-2027-nid28122026/"
+        },
+        {
+          "n": "Ámbito",
+          "u": "https://www.ambito.com/salario-empleadas-domesticas-cuanto-cobraran-enero-2027-el-aumento-y-cuando-se-paga-el-aguinaldo-n6359149"
+        }
+      ]
+    },
+    {
+      "id": "pami-validacion-dni",
+      "titulo": "PAMI cambia el retiro de medicamentos: validación con DNI desde el 1° de enero",
+      "categoria": "Salud",
+      "fecha": "27/12",
+      "intensidad": "alta",
+      "cercania": "media",
+      "resumen": "Las farmacias deberán registrar el DNI de quien retira los remedios, sea la persona afiliada o un tercero autorizado con un token digital. Papel y formato digital conviven hasta el 30 de junio de 2027 y no cambian las coberturas.",
+      "angulo": "Relevante para pacientes mayores con tratamientos psicofarmacológicos, que en algunos casos siguen necesitando receta impresa.",
+      "fuentes": [
+        {
+          "n": "Noticias Argentinas",
+          "u": "https://noticiasargentinas.com/sociedad/pami-cambia-el-retiro-de-medicamentos-desde-el-1--de-enero-de-2027--como-funciona-la-validacion-digital-con-dni_a6b314a88030377e86ab88214"
+        },
+        {
+          "n": "Filo News",
+          "u": "https://www.filo.news/noticia/2026/12/27/pami-que-cambia-en-el-retiro-de-medicamentos-en-farmacias-a-partir-del-1-de-enero-de-2027"
+        }
+      ]
+    },
+    {
+      "id": "prepagas-enero-2027",
+      "titulo": "Prepagas: aumentos de entre 1,77% y 2,95% en enero, por encima de la inflación de noviembre",
+      "categoria": "Salud",
+      "fecha": "26/12",
+      "intensidad": "media",
+      "cercania": "media",
+      "resumen": "Cada empresa informó su ajuste: Medicus 2,95%, Galeno y Sancor 2%, Hospital Italiano 1,9%, OSDE y Swiss Medical 1,8%. Superan el 1,5% de inflación de noviembre.",
+      "angulo": "Impacta en el costo de su propia cobertura y en la demanda de sus pacientes hacia el sistema público o la atención particular.",
       "fuentes": [
         {
           "n": "iProfesional",
-          "u": "https://www.iprofesional.com/salud/473498-anmat-establecio-nuevas-reglas-para-distribuir-medicamentos-que-cambia"
+          "u": "https://www.iprofesional.com/economia/473374-enero-2027-aumentos-en-prepagas-luz-gas-colectivos-y-otros-servicios"
         },
         {
-          "n": "COFA",
-          "u": "https://portal.cofa.org.ar/2026/12/28/se-unifica-el-regimen-de-habilitacion-de-establecimientos-distribuidores-de-medicamentos-y-productos-medicos/"
+          "n": "ADNSUR",
+          "u": "https://www.adnsur.com.ar/sociedad/las-prepagas-ya-informaron-cuales-seran-los-aumentos-a-partir-de-enero-de-2027_a6b2fc6a5280f74872600d4c1"
+        }
+      ]
+    },
+    {
+      "id": "cofesa-vacunas-2027",
+      "titulo": "Consejo Federal de Salud: 21,3 millones de dosis del calendario y campaña antigripal adelantada en 2027",
+      "categoria": "Salud",
+      "fecha": "15/12",
+      "intensidad": "baja",
+      "cercania": "media",
+      "resumen": "En el último COFESA del año, Nación acordó distribuir más de 21 millones de dosis a las 24 jurisdicciones y repetir el adelanto de la vacunación antigripal, con entregas desde febrero. También se creó una unidad federal de emergencias sanitarias.",
+      "angulo": "Marco de la política sanitaria nacional para 2027, útil para seguir programas y vacunación.",
+      "fuentes": [
+        {
+          "n": "Ministerio de Salud",
+          "u": "https://www.argentina.gob.ar/noticias/se-celebro-el-ultimo-encuentro-del-consejo-federal-de-salud-de-2026"
         }
       ]
     }
@@ -203,50 +279,46 @@
   "sinMenciones": "No encontré menciones nuevas de Karen Borensztein en medios ni redes públicas en los últimos días.",
   "busquedas": [
     {
-      "t": "jubilación",
-      "v": 20000
-    },
-    {
-      "t": "sandra pettovello",
-      "v": 20000
-    },
-    {
-      "t": "club atlético river plate",
-      "v": 20000
-    },
-    {
-      "t": "inundación",
-      "v": 10000
-    },
-    {
-      "t": "victoria villarruel",
-      "v": 10000
-    },
-    {
-      "t": "julian quiñones",
-      "v": 10000
-    },
-    {
-      "t": "la toretto",
-      "v": 10000
-    },
-    {
-      "t": "mauro icardi",
-      "v": 5000
-    },
-    {
-      "t": "trabajador doméstico",
+      "t": "pronóstico",
       "v": 2000
     },
     {
-      "t": "masterchef celebrity argentina",
-      "v": 2000
+      "t": "pronóstico del tiempo",
+      "v": 1000
+    },
+    {
+      "t": "tiempo hoy",
+      "v": 500
+    },
+    {
+      "t": "clima caba",
+      "v": 500
+    },
+    {
+      "t": "encontraron a facundo herrera",
+      "v": 200
+    },
+    {
+      "t": "granizo en córdoba",
+      "v": 200
+    },
+    {
+      "t": "clima rosario",
+      "v": 200
+    },
+    {
+      "t": "clima bahía blanca",
+      "v": 100
+    },
+    {
+      "t": "lakers",
+      "v": 100
     }
   ],
   "cobertura": {
     "incluye": [
-      "Medios nacionales (Infobae, Perfil, Página/12, Clarín vía Contexto Tucumán, elDiarioAR, Letra P, iProfesional, MDZ, BAE Negocios, El Día, Elonce, Canal 26, Parlamentario, Todo Jujuy, News Digitales, Nota al Pie)",
-      "Fuentes oficiales y universitarias (ANMAT/Boletín Oficial vía COFA, Observatorio de Psicología Social Aplicada de la UBA)",
+      "Medios nacionales (Infobae, La Nación, Perfil, Página/12, El Destape, Ámbito, Noticias Argentinas, MDZ, iProfesional, El Día, El Argentino, El Esquiú, Filo News, ADNSUR, News Digitales, APF Digital, Diario Nuevo Día)",
+      "Fuentes oficiales y universitarias (Ministerio de Salud de la Nación, fallo de la Cámara Contencioso Administrativo Federal sobre la UBA y el CIN)",
       "Búsquedas en alza de Google Argentina",
       "Menciones públicas de tu nombre"
     ],
